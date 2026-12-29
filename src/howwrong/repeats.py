@@ -26,6 +26,19 @@ def _num(value: float) -> str:
     return f"{value:.8g}"
 
 
+def _signed(node: ast.expr) -> tuple[int, ast.expr]:
+    """Moves a minus sign to the front, so that ``-y / 3`` and ``-(y / 3)`` are the same."""
+    if isinstance(node, ast.UnaryOp) and isinstance(node.op, (ast.USub, ast.UAdd)):
+        sign, inner = _signed(node.operand)
+        return (-sign if isinstance(node.op, ast.USub) else sign), inner
+    if isinstance(node, ast.BinOp) and isinstance(node.op, (ast.Mult, ast.Div)):
+        left_sign, left = _signed(node.left)
+        right_sign, right = _signed(node.right)
+        if left is not node.left or right is not node.right:
+            return left_sign * right_sign, ast.BinOp(left, node.op, right)
+    return 1, node
+
+
 class _Norm:
     """Turns an expression into a text form that ignores names, order of terms and helper variables."""
 
@@ -67,9 +80,12 @@ class _Norm:
             return "v"
         if isinstance(node, ast.Attribute):
             return _num(CONSTANTS[node.attr]) if node.attr in CONSTANTS else "v"
-        if isinstance(node, ast.UnaryOp):
-            inner = self(node.operand)
-            return f"neg({inner})" if isinstance(node.op, ast.USub) else inner
+        if isinstance(node, (ast.UnaryOp, ast.BinOp)):
+            sign, inner = _signed(node)
+            if sign < 0 and isinstance(inner, ast.BinOp) and isinstance(inner.op, (ast.Add, ast.Sub)):
+                return self._keep("sum(" + ",".join(sorted(self._terms(inner, -1))) + ")")
+            if inner is not node:
+                return f"neg({self(inner)})" if sign < 0 else self(inner)
         if isinstance(node, ast.BinOp):
             return self._binop(node)
         if isinstance(node, ast.Call):
@@ -93,7 +109,10 @@ class _Norm:
         if isinstance(node, ast.BinOp) and isinstance(node.op, (ast.Add, ast.Sub)):
             right = sign if isinstance(node.op, ast.Add) else -sign
             return self._terms(node.left, sign) + self._terms(node.right, right)
-        return [("+" if sign > 0 else "-") + self(node)]
+        own, inner = _signed(node)
+        if isinstance(inner, ast.BinOp) and isinstance(inner.op, (ast.Add, ast.Sub)):
+            return self._terms(inner, sign * own)
+        return [("+" if sign * own > 0 else "-") + self(inner)]
 
     def _factors(self, node: ast.expr) -> list[str]:
         if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Mult):
@@ -151,7 +170,7 @@ def formulas(func: ast.AST, known: set[str] | None = None) -> set[str]:
     env = _assignments(func)
     norm = _Norm(dict(env), known)
     for node in ast.walk(func):
-        if isinstance(node, (ast.BinOp, ast.Call)):
+        if isinstance(node, (ast.BinOp, ast.Call, ast.UnaryOp)):
             norm(node)
     return norm.found
 

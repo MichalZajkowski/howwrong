@@ -55,6 +55,12 @@ def _swap_digits(value: float) -> float | None:
     return None
 
 
+def _is_text(node: ast.AST) -> bool:
+    if isinstance(node, ast.BinOp):
+        return _is_text(node.left) or _is_text(node.right)
+    return isinstance(node, ast.JoinedStr) or (isinstance(node, ast.Constant) and isinstance(node.value, (str, bytes)))
+
+
 def _slip(value: float) -> float:
     """The mistake for numbers without two digits to swap: a lost zero, the next number, a moved decimal point."""
     if isinstance(value, float):
@@ -77,6 +83,8 @@ def _skip(func: ast.FunctionDef) -> set[int]:
             nodes.append(node.test)
         elif isinstance(node, ast.match_case):
             nodes.append(node.pattern)
+        elif isinstance(node, ast.BinOp) and _is_text(node):
+            nodes.append(node)
         elif isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow) and isinstance(node.right, ast.Constant):
             nodes.append(node.right)  # changed together with the power
         elif isinstance(node, ast.Call):

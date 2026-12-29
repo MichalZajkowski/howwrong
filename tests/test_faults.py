@@ -46,6 +46,7 @@ def test_error_handling_and_plumbing_are_left_alone():
             if a < 0:
                 raise ValueError(f"{a + 45} is too small")
             assert a > 5
+            name = "f" + a + "x" * 40
             box = np.zeros((44, 3))
             return a
     ''')

@@ -9,7 +9,7 @@ NAMES = {0.001: "0.1%", 0.01: "1%", 0.1: "10%", 1.0: "100% (twice the right valu
 
 def percent(value: float | None) -> str:
     if value is None:
-        return "yes, size unknown"
+        return "changed, size unknown"
     if value >= 10:
         return f"more than {10 ** (len(str(int(value))) - 1) * 100:,}%"
     if value < 0.0001:

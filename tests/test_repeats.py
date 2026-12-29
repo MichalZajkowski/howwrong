@@ -1,7 +1,9 @@
 import ast
 from textwrap import dedent
 
-from howwrong.repeats import mentioned_functions, repeated_formulas
+import pytest
+
+from howwrong.repeats import formulas, mentioned_functions, repeated_formulas
 
 CODE = '''
 def vapour_pressure(t, rh):
@@ -55,6 +57,41 @@ def test_another_constant_is_another_formula():
         def test_other_source():
             assert vapour_pressure(20, 100) == approx(6.1078 * np.exp(17.27 * 20 / (20 + 237.3)))
     ''') == {}
+
+
+@pytest.mark.parametrize(
+    ("in_the_code", "in_the_test", "same"),
+    [
+        ("a * 2.5 - b / 3.5", "x * 2.5 - y / 3.5", True),
+        ("a * 2.5 - b / 3.5", "-y / 3.5 + 2.5 * x", True),
+        ("a * 2.5 - b / 3.5", "x * 2.5 + y / 3.5", False),
+        ("a * 2.5 - b / 3.5", "x / 3.5 - y * 2.5", False),
+        ("a * 2.5 - b / 3.5", "x * 2.5 - y / 3.6", False),
+        ("a * 2.5 - b / 3.5", "x * 2.5 - y / 3.5 - z", True),  # the whole formula, inside a longer one
+        ("a * 2.5 - b / 3.5", "-(y / 3.5 - x * 2.5)", True),
+        ("a * 2.5 - b / 3.5", "-(y / 3.5 + x * 2.5)", False),
+        ("2.5 * exp(a * b)", "2.5 * exp(x * y * z)", False),
+        ("2.5 * exp(a * b)", "np.exp(y * x) * 2.5", True),
+        ("np.sum((a - b) ** 2) / np.sum(a ** 2)", "((o - s) ** 2).sum() / (o ** 2).sum()", True),
+        ("np.sum((a - b) ** 2) / np.sum(a ** 2)", "((o - s) ** 2).sum() / (o ** 2).mean()", False),
+        ("sqrt(a ** 2 + b ** 2)", "math.sqrt(y ** 2 + x ** 2)", True),
+    ],
+)
+def test_which_expressions_are_the_same_formula(in_the_code, in_the_test, same):
+    code = ast.parse(f"def f(a, b):\n    return {in_the_code}\n").body[0]
+    whole = max(formulas(code), key=len)
+    found = repeated_formulas(f"def test_f():\n    assert f(1, 2) == {in_the_test}\n", {"f": code})
+    assert (whole in found.get("test_f", {}).get("f", [])) is same
+
+
+def test_a_variable_that_changes_is_not_replaced_by_its_first_value():
+    once = ast.parse("def f(a):\n    k = a * 2.5\n    return sqrt(k + 3.5)\n").body[0]
+    twice = ast.parse("def f(a):\n    k = a * 2.5\n    k += 1\n    return sqrt(k + 3.5)\n").body[0]
+    again = ast.parse("def f(a):\n    k = a * 2.5\n    k = k / 4.5\n    return sqrt(k + 3.5)\n").body[0]
+    whole = "sqrt(sum(+3.5,+mul(2.5,v)))"
+    assert whole in formulas(once)
+    assert whole not in formulas(twice)
+    assert whole not in formulas(again)
 
 
 def test_which_functions_a_test_is_about():

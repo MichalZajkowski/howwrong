@@ -49,3 +49,9 @@ Every number is reported whether or not it supports the proposal.
 ## Real mistakes
 
 The same two ways of working are tried on mistakes that were really published and later fixed. They are chosen from public release notes, so they are examples, not a sample, and are reported one by one.
+
+## Added on 29 December 2026 at 22:56 UTC, while the models were answering and before anyone looked at a result
+
+- The model that reads the pull request texts is `openai/gpt-6-luna`. It answers YES (ordinary results may be wrong), EDGE (only an unusual input is handled badly) or NO. `judge.py` holds the exact question. YES and EDGE both count as an alarm. The share of YES alone is reported as well.
+- Answers cut off at the length limit (9,000 tokens) are asked again once with a limit of 20,000. This is the only thing we ask twice.
+- `measure.py` and `results.py` compute everything from the files on disk.

@@ -75,7 +75,7 @@ The page appears in the summary of the job. Nothing leaves your runner.
 
 ### With an AI agent
 
-[`skill/SKILL.md`](skill/SKILL.md) tells an agent to take expected values from outside the code, to stop when the description is not enough, and never to change an expected value to match the code. [`skill/SPEC_TEMPLATE.md`](skill/SPEC_TEMPLATE.md) is the one page a researcher fills in first. `howwrong brief package.module.function` prints what a function promises without its code, for a person or an agent who writes the tests independently.
+[`skill/SKILL.md`](skill/SKILL.md) tells an agent to take expected values from outside the code, to fill gaps from the published source and not from the code, and never to change an expected value to match the code. [`skill/SPEC_TEMPLATE.md`](skill/SPEC_TEMPLATE.md) is the one page a researcher fills in first. `howwrong brief package.module.function` prints what a function promises without its code, for a person or an agent who writes the tests independently.
 
 ## How to read the page
 

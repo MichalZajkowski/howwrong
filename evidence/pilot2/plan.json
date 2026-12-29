@@ -1,0 +1,867 @@
+[
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.approximations:approximate_fdir_disc",
+  "name": "approximate_fdir_disc",
+  "inputs": [
+   "ssrd",
+   "cossza",
+   "doy"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.approximations:approximate_fdir_disc",
+   "node": 521,
+   "action": "swap_digits",
+   "kind": "constant",
+   "line": 218,
+   "before": "27.49",
+   "after": "27.94"
+  },
+  "measure": "relative",
+  "change": 0.1789,
+  "tried": 4,
+  "candidates": 137
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:scale_windspeed",
+  "name": "scale_windspeed",
+  "inputs": [
+   "va",
+   "h"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:scale_windspeed",
+   "node": 39,
+   "action": "slip",
+   "kind": "constant",
+   "line": 182,
+   "before": "10",
+   "after": "1"
+  },
+  "measure": "relative",
+  "change": 0.5,
+  "tried": 1,
+  "candidates": 15
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.approximations:approximate_fdir_erbs",
+  "name": "approximate_fdir_erbs",
+  "inputs": [
+   "ssrd",
+   "cossza"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.approximations:approximate_fdir_erbs",
+   "node": 243,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 143,
+   "before": "1.0 - kd",
+   "after": "1.0 + kd"
+  },
+  "measure": "relative",
+  "change": 0.5817,
+  "tried": 2,
+  "candidates": 51
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:calculate_saturation_vapour_pressure",
+  "name": "calculate_saturation_vapour_pressure",
+  "inputs": [
+   "t2_k"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:calculate_saturation_vapour_pressure",
+   "node": 27,
+   "action": "swap_digits",
+   "kind": "constant",
+   "line": 108,
+   "before": "19.54263612",
+   "after": "19.45263612"
+  },
+  "measure": "relative",
+  "change": 0.0861,
+  "tried": 13,
+  "candidates": 21
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:calculate_pmv",
+  "name": "calculate_pmv",
+  "inputs": [
+   "t2_k",
+   "mrt_k",
+   "var",
+   "rh"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:calculate_pmv",
+   "node": 296,
+   "action": "flip_compare",
+   "kind": "condition",
+   "line": 1361,
+   "before": "mw > 58.15",
+   "after": "mw <= 58.15"
+  },
+  "measure": "relative",
+  "change": 0.0613,
+  "tried": 4,
+  "candidates": 217
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:calculate_relative_humidity_percent",
+  "name": "calculate_relative_humidity_percent",
+  "inputs": [
+   "t2_k",
+   "td_k"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:calculate_relative_humidity_percent",
+   "node": 68,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 91,
+   "before": "237.3 + td_c",
+   "after": "237.3 - td_c"
+  },
+  "measure": "relative",
+  "change": 0.0768,
+  "tried": 3,
+  "candidates": 29
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:calculate_heat_force",
+  "name": "calculate_heat_force",
+  "inputs": [
+   "wbgt_k"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:calculate_heat_force",
+   "node": 49,
+   "action": "swap_digits",
+   "kind": "constant",
+   "line": 822,
+   "before": "14.0",
+   "after": "10.4"
+  },
+  "measure": "relative",
+  "change": 0.3333,
+  "tried": 3,
+  "candidates": 9
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:calculate_apparent_temperature_radiation",
+  "name": "calculate_apparent_temperature_radiation",
+  "inputs": [
+   "t2_k",
+   "va",
+   "rh",
+   "q"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:calculate_apparent_temperature_radiation",
+   "node": 61,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 1106,
+   "before": "0.7 * va",
+   "after": "0.7"
+  },
+  "measure": "degrees",
+  "change": 2.8804,
+  "tried": 5,
+  "candidates": 24
+ },
+ {
+  "package": "thermofeel",
+  "field": "heat and health",
+  "key": "thermofeel.thermofeel:calculate_discomfort_index",
+  "name": "calculate_discomfort_index",
+  "inputs": [
+   "t2_k",
+   "rh"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "thermofeel.thermofeel:calculate_discomfort_index",
+   "node": 28,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 937,
+   "before": "0.55 * (1.0 - 0.01 * rh) * (t2_c - 14.5)",
+   "after": "0.55 * (1.0 - 0.01 * rh)"
+  },
+  "measure": "degrees",
+  "change": 1.4009,
+  "tried": 1,
+  "candidates": 15
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:drel",
+  "name": "drel",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:drel",
+   "node": 31,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 2672,
+   "before": "1 - np.sum(a) / np.sum(e)",
+   "after": "1 + np.sum(a) / np.sum(e)"
+  },
+  "measure": "relative",
+  "change": 0.0846,
+  "tried": 1,
+  "candidates": 26
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:nse_rel",
+  "name": "nse_rel",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:nse_rel",
+   "node": 20,
+   "action": "swap_arguments",
+   "kind": "arguments",
+   "line": 3203,
+   "before": "treat_values(simulated_array, observed_array, replace_nan=replace_nan, replace_inf=repl...",
+   "after": "treat_values(observed_array, simulated_array, replace_nan=replace_nan, replace_inf=repl..."
+  },
+  "measure": "relative",
+  "change": 0.062,
+  "tried": 2,
+  "candidates": 21
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:mape",
+  "name": "mape",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:mape",
+   "node": 21,
+   "action": "swap_arguments",
+   "kind": "arguments",
+   "line": 1990,
+   "before": "treat_values(simulated_array, observed_array, replace_nan=replace_nan, replace_inf=repl...",
+   "after": "treat_values(observed_array, simulated_array, replace_nan=replace_nan, replace_inf=repl..."
+  },
+  "measure": "relative",
+  "change": 0.0944,
+  "tried": 3,
+  "candidates": 12
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:d1",
+  "name": "d1",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:d1",
+   "node": 59,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 2498,
+   "before": "simulated_array - obs_mean",
+   "after": "simulated_array + obs_mean"
+  },
+  "measure": "relative",
+  "change": 0.1292,
+  "tried": 1,
+  "candidates": 20
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:mb_r",
+  "name": "mb_r",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:mb_r",
+   "node": 62,
+   "action": "swap_call",
+   "kind": "statistic",
+   "line": 2957,
+   "before": "np.sum(np.abs(simulated_array - observed_array))",
+   "after": "np.mean(np.abs(simulated_array - observed_array))"
+  },
+  "measure": "relative",
+  "change": 0.3097,
+  "tried": 1,
+  "candidates": 20
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:lm_index",
+  "name": "lm_index",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:lm_index",
+   "node": 124,
+   "action": "swap_call",
+   "kind": "statistic",
+   "line": 3628,
+   "before": "np.sum(a)",
+   "after": "np.mean(a)"
+  },
+  "measure": "relative",
+  "change": 0.5343,
+  "tried": 2,
+  "candidates": 26
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:rmsle",
+  "name": "rmsle",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:rmsle",
+   "node": 40,
+   "action": "swap_call",
+   "kind": "statistic",
+   "line": 1148,
+   "before": "np.mean(np.power(np.log1p(simulated_array) - np.log1p(observed_array), 2))",
+   "after": "np.median(np.power(np.log1p(simulated_array) - np.log1p(observed_array), 2))"
+  },
+  "measure": "relative",
+  "change": 0.3521,
+  "tried": 4,
+  "candidates": 5
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:d1_p",
+  "name": "d1_p",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:d1_p",
+   "node": 32,
+   "action": "drop_call",
+   "kind": "function",
+   "line": 3716,
+   "before": "np.abs(observed_array - simulated_array)",
+   "after": "observed_array - simulated_array"
+  },
+  "measure": "relative",
+  "change": 0.2881,
+  "tried": 4,
+  "candidates": 36
+ },
+ {
+  "package": "HydroErr",
+  "field": "hydrology",
+  "key": "HydroErr.HydroErr:rmse",
+  "name": "rmse",
+  "inputs": [
+   "simulated_array",
+   "observed_array"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "HydroErr.HydroErr:rmse",
+   "node": 40,
+   "action": "swap_call",
+   "kind": "statistic",
+   "line": 1063,
+   "before": "np.mean((simulated_array - observed_array) ** 2)",
+   "after": "np.median((simulated_array - observed_array) ** 2)"
+  },
+  "measure": "relative",
+  "change": 0.4071,
+  "tried": 4,
+  "candidates": 6
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.clearsky:ineichen",
+  "name": "ineichen",
+  "inputs": [
+   "apparent_zenith",
+   "airmass_absolute",
+   "linke_turbidity"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.clearsky:ineichen",
+   "node": 64,
+   "action": "swap_call",
+   "kind": "function",
+   "line": 136,
+   "before": "np.minimum(bnci, bnci_2)",
+   "after": "np.maximum(bnci, bnci_2)"
+  },
+  "measure": "relative",
+  "change": 0.3151,
+  "tried": 3,
+  "candidates": 91
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.atmosphere:bird_hulstrom80_aod_bb",
+  "name": "bird_hulstrom80_aod_bb",
+  "inputs": [
+   "aod380",
+   "aod500"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.atmosphere:bird_hulstrom80_aod_bb",
+   "node": 7,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 471,
+   "before": "0.27583 * aod380 + 0.35 * aod500",
+   "after": "0.27583 * aod380"
+  },
+  "measure": "relative",
+  "change": 0.4991,
+  "tried": 5,
+  "candidates": 8
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.solarposition:declination_spencer71",
+  "name": "declination_spencer71",
+  "inputs": [
+   "dayofyear"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.solarposition:declination_spencer71",
+   "node": 32,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 1190,
+   "before": "0.006918 - 0.399912 * np.cos(day_angle) + 0.070257 * np.sin(day_angle)",
+   "after": "0.006918 - 0.399912 * np.cos(day_angle) - 0.070257 * np.sin(day_angle)"
+  },
+  "measure": "relative",
+  "change": 0.3519,
+  "tried": 15,
+  "candidates": 41
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.atmosphere:rh_from_tdew",
+  "name": "rh_from_tdew",
+  "inputs": [
+   "temp_air",
+   "temp_dew"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.atmosphere:rh_from_tdew",
+   "node": 54,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 389,
+   "before": "coeff[2] + temp_dew",
+   "after": "coeff[2] - temp_dew"
+  },
+  "measure": "relative",
+  "change": 0.0869,
+  "tried": 2,
+  "candidates": 21
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.atmosphere:angstrom_aod_at_lambda",
+  "name": "angstrom_aod_at_lambda",
+  "inputs": [
+   "aod0",
+   "lambda0"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.atmosphere:angstrom_aod_at_lambda",
+   "node": 11,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 599,
+   "before": "aod0 * (lambda1 / lambda0) ** (-alpha)",
+   "after": "aod0"
+  },
+  "measure": "relative",
+  "change": 0.5647,
+  "tried": 3,
+  "candidates": 5
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.atmosphere:tdew_from_rh",
+  "name": "tdew_from_rh",
+  "inputs": [
+   "temp_air",
+   "relative_humidity"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.atmosphere:tdew_from_rh",
+   "node": 23,
+   "action": "swap_call",
+   "kind": "function",
+   "line": 430,
+   "before": "np.log(relative_humidity / 100)",
+   "after": "np.log10(relative_humidity / 100)"
+  },
+  "measure": "relative",
+  "change": 0.5788,
+  "tried": 1,
+  "candidates": 18
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.temperature:sapm_module",
+  "name": "sapm_module",
+  "inputs": [
+   "poa_global",
+   "temp_air",
+   "wind_speed",
+   "a",
+   "b"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.temperature:sapm_module",
+   "node": 25,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 248,
+   "before": "b * wind_speed",
+   "after": "b"
+  },
+  "measure": "relative",
+  "change": 0.1249,
+  "tried": 2,
+  "candidates": 8
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.irradiance:perez_driesse",
+  "name": "perez_driesse",
+  "inputs": [
+   "surface_tilt",
+   "surface_azimuth",
+   "dhi",
+   "dni",
+   "dni_extra",
+   "solar_zenith",
+   "solar_azimuth"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.irradiance:perez_driesse",
+   "node": 121,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 1557,
+   "before": "dhi * (term1 + term2 + term3)",
+   "after": "dhi"
+  },
+  "measure": "relative",
+  "change": 0.132,
+  "tried": 3,
+  "candidates": 54
+ },
+ {
+  "package": "pvlib",
+  "field": "solar energy",
+  "key": "pvlib.iam:martin_ruiz_diffuse",
+  "name": "martin_ruiz_diffuse",
+  "inputs": [
+   "surface_tilt"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "pvlib.iam:martin_ruiz_diffuse",
+   "node": 237,
+   "action": "flip_operator",
+   "kind": "operator",
+   "line": 420,
+   "before": "-(c1 + c2 * trig_term_gnd) * trig_term_gnd",
+   "after": "-(c1 + c2 * trig_term_gnd) / trig_term_gnd"
+  },
+  "measure": "relative",
+  "change": 0.1405,
+  "tried": 2,
+  "candidates": 60
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:heip_e",
+  "name": "heip_e",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:heip_e",
+   "node": 21,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 499,
+   "before": "S - 1",
+   "after": "S"
+  },
+  "measure": "relative",
+  "change": 0.0318,
+  "tried": 1,
+  "candidates": 6
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._ace:ace",
+  "name": "ace",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._ace:ace",
+   "node": 38,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 102,
+   "before": "1 - singles / n_rare",
+   "after": "1 + singles / n_rare"
+  },
+  "measure": "relative",
+  "change": 0.1646,
+  "tried": 2,
+  "candidates": 31
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:goods_coverage",
+  "name": "goods_coverage",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:goods_coverage",
+   "node": 7,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 452,
+   "before": "1 - (counts == 1).sum() / counts.sum()",
+   "after": "1 + (counts == 1).sum() / counts.sum()"
+  },
+  "measure": "relative",
+  "change": 0.0679,
+  "tried": 4,
+  "candidates": 6
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:mcintosh_d",
+  "name": "mcintosh_d",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:mcintosh_d",
+   "node": 25,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 777,
+   "before": "N - np.sqrt(N)",
+   "after": "N"
+  },
+  "measure": "relative",
+  "change": 0.0691,
+  "tried": 3,
+  "candidates": 11
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:margalef",
+  "name": "margalef",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:margalef",
+   "node": 17,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 727,
+   "before": "counts.size - 1",
+   "after": "counts.size + 1"
+  },
+  "measure": "relative",
+  "change": 0.0656,
+  "tried": 1,
+  "candidates": 6
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:kempton_taylor_q",
+  "name": "kempton_taylor_q",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:kempton_taylor_q",
+   "node": 58,
+   "action": "drop_right",
+   "kind": "missing term",
+   "line": 638,
+   "before": "sorted_counts[upper] / sorted_counts[lower]",
+   "after": "sorted_counts[upper]"
+  },
+  "measure": "relative",
+  "change": 0.3082,
+  "tried": 1,
+  "candidates": 12
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:mcintosh_e",
+  "name": "mcintosh_e",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:mcintosh_e",
+   "node": 71,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 821,
+   "before": "N - S",
+   "after": "N + S"
+  },
+  "measure": "relative",
+  "change": 0.2579,
+  "tried": 14,
+  "candidates": 17
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._base:tsallis",
+  "name": "tsallis",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._base:tsallis",
+   "node": 75,
+   "action": "swap_call",
+   "kind": "statistic",
+   "line": 1560,
+   "before": "(probs ** order).sum()",
+   "after": "(probs ** order).mean()"
+  },
+  "measure": "relative",
+  "change": 0.0913,
+  "tried": 5,
+  "candidates": 10
+ },
+ {
+  "package": "skbio",
+  "field": "ecology",
+  "key": "skbio.diversity.alpha._chao1:chao1",
+  "name": "chao1",
+  "inputs": [
+   "counts"
+  ],
+  "extra": {},
+  "fault": {
+   "function": "skbio.diversity.alpha._chao1:chao1",
+   "node": 31,
+   "action": "flip_operator",
+   "kind": "sign",
+   "line": 69,
+   "before": "o + s * (s - 1) / (2 * (d + 1))",
+   "after": "o - s * (s - 1) / (2 * (d + 1))"
+  },
+  "measure": "relative",
+  "change": 0.224,
+  "tried": 9,
+  "candidates": 19
+ }
+]

@@ -1,0 +1,1 @@
+[{"package": "thermofeel", "field": "heat", "key": "thermofeel.thermofeel:calculate_wind_chill", "name": "calculate_wind_chill", "inputs": ["t2_k", "va"], "extra": {}, "fault": {"function": "thermofeel.thermofeel:calculate_wind_chill", "node": 54, "action": "swap_digits", "kind": "constant", "line": 1126, "before": "13.12", "after": "13.21"}}]

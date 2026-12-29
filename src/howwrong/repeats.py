@@ -1,0 +1,229 @@
+"""Find tests that recompute the expected value with the same formula as the code.
+
+Such a test cannot show that the formula is wrong: a mistake in the code is repeated in the test.
+The check is static. Variable names, the order of terms and intermediate variables do not matter.
+"""
+from __future__ import annotations
+
+import ast
+import math
+
+TRANSPARENT = {"float", "asarray", "array", "float64", "float32", "atleast_1d", "asanyarray", "copy", "to_numpy", "squeeze"}
+MATH = {
+    "sum", "mean", "median", "std", "var", "min", "max", "sqrt", "exp", "log", "log10", "log2", "log1p", "expm1",
+    "sin", "cos", "tan", "arcsin", "arccos", "arctan", "arctan2", "asin", "acos", "atan", "atan2", "sinh", "cosh",
+    "tanh", "abs", "radians", "degrees", "deg2rad", "rad2deg", "cumsum", "diff", "prod", "dot", "floor", "ceil",
+}
+ALIAS = {
+    "absolute": "abs", "fabs": "abs", "nansum": "sum", "nanmean": "mean", "nanstd": "std", "nanvar": "var", "fsum": "sum",
+    "amin": "min", "amax": "max", "arcsin": "asin", "arccos": "acos", "arctan": "atan", "arctan2": "atan2",
+    "radians": "deg2rad", "degrees": "rad2deg",
+}
+CONSTANTS = {"pi": math.pi, "e": math.e}
+
+
+def _num(value: float) -> str:
+    return f"{value:.8g}"
+
+
+class _Norm:
+    """Turns an expression into a text form that ignores names, order of terms and helper variables."""
+
+    def __init__(self, env: dict[str, ast.expr], known: set[str] | None = None):
+        self.env = env
+        self.known = known  # numbers of the formula we look for; every other number is an input value
+        self.found: set[str] = set()
+        self.depth = 0
+
+    def _keep(self, text: str) -> str:
+        if text.count("(") >= 2:
+            self.found.add(text)
+        return text
+
+    def __call__(self, node: ast.AST | None) -> str:
+        if node is None:
+            return "v"
+        self.depth += 1
+        try:
+            if self.depth > 60:
+                return "v"
+            return self._norm(node)
+        finally:
+            self.depth -= 1
+
+    def _norm(self, node: ast.AST) -> str:
+        if isinstance(node, ast.Constant):
+            if isinstance(node.value, (int, float)) and not isinstance(node.value, bool):
+                text = _num(node.value)
+                return text if self.known is None or text in self.known else "v"
+            return "v"
+        if isinstance(node, ast.Name):
+            source = self.env.get(node.id)
+            if source is not None:
+                self.env = {k: v for k, v in self.env.items() if k != node.id} | {node.id: None}
+                text = self(source)
+                self.env[node.id] = source
+                return text
+            return "v"
+        if isinstance(node, ast.Attribute):
+            return _num(CONSTANTS[node.attr]) if node.attr in CONSTANTS else "v"
+        if isinstance(node, ast.UnaryOp):
+            inner = self(node.operand)
+            return f"neg({inner})" if isinstance(node.op, ast.USub) else inner
+        if isinstance(node, ast.BinOp):
+            return self._binop(node)
+        if isinstance(node, ast.Call):
+            return self._call(node)
+        for child in ast.iter_child_nodes(node):
+            if isinstance(child, ast.expr):
+                self(child)
+        return "v"
+
+    def _binop(self, node: ast.BinOp) -> str:
+        op = type(node.op)
+        if op in (ast.Add, ast.Sub):
+            return self._keep("sum(" + ",".join(sorted(self._terms(node, 1))) + ")")
+        if op is ast.Mult:
+            return self._keep("mul(" + ",".join(sorted(self._factors(node))) + ")")
+        name = {ast.Div: "div", ast.Pow: "pow", ast.FloorDiv: "floordiv", ast.Mod: "mod", ast.MatMult: "matmul"}.get(op)
+        left, right = self(node.left), self(node.right)
+        return self._keep(f"{name}({left},{right})") if name else "v"
+
+    def _terms(self, node: ast.expr, sign: int) -> list[str]:
+        if isinstance(node, ast.BinOp) and isinstance(node.op, (ast.Add, ast.Sub)):
+            right = sign if isinstance(node.op, ast.Add) else -sign
+            return self._terms(node.left, sign) + self._terms(node.right, right)
+        return [("+" if sign > 0 else "-") + self(node)]
+
+    def _factors(self, node: ast.expr) -> list[str]:
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Mult):
+            return self._factors(node.left) + self._factors(node.right)
+        return [self(node)]
+
+    def _call(self, node: ast.Call) -> str:
+        func = node.func
+        name = func.attr if isinstance(func, ast.Attribute) else getattr(func, "id", "")
+        args = list(node.args)
+        is_method = isinstance(func, ast.Attribute) and not (
+            isinstance(func.value, ast.Name) and func.value.id in {"np", "numpy", "math", "scipy", "xp", "jnp", "cp"}
+        )
+        if is_method and not args and name in MATH:
+            args = [func.value]
+        if name in TRANSPARENT:
+            return self(args[0] if args else getattr(func, "value", None))
+        if name in {"power", "pow"} and len(args) == 2:
+            return self._keep(f"pow({self(args[0])},{self(args[1])})")
+        if name == "square" and args:
+            return self._keep(f"pow({self(args[0])},2)")
+        name = ALIAS.get(name, name)
+        parts = [self(a) for a in args]
+        for keyword in node.keywords:
+            self(keyword.value)
+        if name in MATH or name in ALIAS.values():
+            return self._keep(f"{name}({','.join(parts[:2])})")
+        return "v"
+
+
+def _assignments(func: ast.AST) -> dict[str, ast.expr]:
+    seen: dict[str, ast.expr] = {}
+    count: dict[str, int] = {}
+    for node in ast.walk(func):
+        if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+            name = node.targets[0].id
+            seen[name] = node.value
+            count[name] = count.get(name, 0) + 1
+        elif isinstance(node, ast.AugAssign) and isinstance(node.target, ast.Name):
+            count[node.target.id] = count.get(node.target.id, 0) + 2
+    return {k: v for k, v in seen.items() if count[k] == 1}
+
+
+def constants(func: ast.AST) -> set[str]:
+    """The numbers written in a function."""
+    return {_num(n.value) for n in ast.walk(func) if isinstance(n, ast.Constant) and type(n.value) in (int, float)}
+
+
+def formulas(func: ast.AST, known: set[str] | None = None) -> set[str]:
+    """All arithmetic sub-expressions of a function with at least two operations.
+
+    With ``known`` every number outside that set counts as an input, so that ``17.67 * 20 / (20 + 243.5)``
+    is the same formula as ``17.67 * t / (t + 243.5)``.
+    """
+    env = _assignments(func)
+    norm = _Norm(dict(env), known)
+    for node in ast.walk(func):
+        if isinstance(node, (ast.BinOp, ast.Call)):
+            norm(node)
+    return norm.found
+
+
+def _size(text: str) -> int:
+    return text.count("(")
+
+
+def _callable_name(node: ast.Call) -> str:
+    return node.func.attr if isinstance(node.func, ast.Attribute) else getattr(node.func, "id", "")
+
+
+class _Tests:
+    """The tests of one file, together with the helpers and constants they use."""
+
+    def __init__(self, source: str):
+        tree = ast.parse(source)
+        self.funcs = {n.name: n for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))}
+        self.calls = {name: {_callable_name(c) for c in ast.walk(node) if isinstance(c, ast.Call)} for name, node in self.funcs.items()}
+        self.names = {
+            name: {n.id for n in ast.walk(node) if isinstance(n, ast.Name)} | {n.attr for n in ast.walk(node) if isinstance(n, ast.Attribute)}
+            for name, node in self.funcs.items()
+        }
+        module_level = [n for n in tree.body if isinstance(n, ast.Assign)]
+        self.values = {t.id: n for n in module_level for t in n.targets if isinstance(t, ast.Name)}
+
+    def reach(self, name: str) -> set[str]:
+        seen: set[str] = set()
+        todo = [name]
+        while todo:
+            current = todo.pop()
+            if current not in seen:
+                seen.add(current)
+                todo += [c for c in self.calls[current] | self.names[current] if c in self.funcs]
+        return seen
+
+    def uses(self, name: str) -> set[str]:
+        return set().union(*(self.calls[r] | self.names[r] for r in self.reach(name)))
+
+
+def mentioned_functions(test_source: str, names: set[str]) -> dict[str, set[str]]:
+    """Which of the package's functions each test mentions, directly or through helpers."""
+    tests = _Tests(test_source)
+    return {name: tests.uses(name) & names for name in tests.funcs if name.startswith("test")}
+
+
+def repeated_formulas(test_source: str, code: dict[str, ast.AST], min_size: int = 2) -> dict[str, dict[str, list[str]]]:
+    """For each test: which package functions it checks with that function's own formula.
+
+    ``code`` maps names to function definitions. A match needs one shared sub-expression with at
+    least ``min_size`` operations.
+    """
+    tests = _Tests(test_source)
+    wanted = {name: (formulas(func), constants(func)) for name, func in code.items()}
+    wanted = {name: pair for name, pair in wanted.items() if pair[0]}
+    cache: dict[tuple[str, str], set[str]] = {}
+
+    def have(part: str, target: str) -> set[str]:
+        if (part, target) not in cache:
+            node = tests.funcs.get(part) or tests.values[part]
+            cache[part, target] = formulas(node, wanted[target][1])
+        return cache[part, target]
+
+    result: dict[str, dict[str, list[str]]] = {}
+    for name in tests.funcs:
+        if not name.startswith("test"):
+            continue
+        used = tests.uses(name)
+        parts = tests.reach(name) | {u for u in used if u in tests.values}
+        for target in wanted.keys() & used:
+            found = set().union(*(have(part, target) for part in parts))
+            shared = sorted((s for s in found & wanted[target][0] if _size(s) >= min_size), key=lambda s: (-_size(s), s))
+            if shared:
+                result.setdefault(name, {})[target] = shared
+    return result

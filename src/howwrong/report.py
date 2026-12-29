@@ -59,6 +59,7 @@ def summary(check: Check, repeats: dict[str, dict[str, list[str]]]) -> dict:
         "tests_failing_before_any_change": check.failing,
         "tests_not_repeatable": check.unsteady,
         "test_files_not_run": check.overlooked,
+        "test_files_not_loaded": check.unloadable,
         "seconds": round(check.seconds, 1),
         "runs": check.bench.runs,
         "error_sizes_tried": list(ERRORS),
@@ -131,6 +132,9 @@ def markdown(data: dict) -> str:
         notes.append(f"The time limit was reached before {len(data['out_of_time'])} functions: {_list(data['out_of_time'], package)}.")
     if data["compiled_not_checked"]:
         notes.append(f"{len(data['compiled_not_checked'])} functions are compiled with numba or similar and were not checked.")
+    if data["test_files_not_loaded"]:
+        files = data["test_files_not_loaded"]
+        notes.append(f"{len(files)} test files could not be loaded: {', '.join(f'`{f}`' for f in files[:5])}.")
     if data["test_files_not_run"]:
         files = data["test_files_not_run"]
         notes.append(f"{len(files)} files look like tests, but pytest did not run any test in them: {', '.join(f'`{f}`' for f in files[:5])}.")

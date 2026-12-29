@@ -134,11 +134,13 @@ def test_failing_random_and_overlooked_tests_are_named(project, capsys):
                 assert here.endswith("plan1.json")
         ''',
         "tests/testmore.py": "def test_more():\n    assert True\n",
+        "tests/test_unloadable.py": "import module_that_is_missing\n\ndef test_never():\n    assert True\n",
     })
     _, text, data = run(capsys, "mix", "--mistakes", "0")
     assert data["tests_failing_before_any_change"] == ["tests/test_mix.py::test_already_broken"]
     assert data["tests_not_repeatable"] == ["tests/test_mix.py::test_flaky"]
     assert data["test_files_not_run"] == ["tests/testmore.py"]
+    assert data["test_files_not_loaded"] == ["tests/test_unloadable.py"]
     assert noticed(data) == {"f": (0.001, None)}
     assert "`tests/testmore.py`" in text
 

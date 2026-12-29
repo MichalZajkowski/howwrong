@@ -78,7 +78,7 @@ class Bench:
         plan_file = self.folder / f"plan{number}.json"
         plan_file.write_text(json.dumps({"modules": self.package.modules, "out": str(out), **plan}), encoding="utf-8")
         command = [sys.executable, "-m", "pytest", *(files or self.tests), *self.pytest_args]
-        command += ["-p", f"{RUNTIME}.plugin", "-p", "no:cacheprovider", "-p", "no:randomly", "-q", "--no-header", "--tb=no"]
+        command += ["-p", f"{RUNTIME}.plugin", "-p", "no:cacheprovider", "-p", "no:randomly", "-q", "--no-header", "--tb=no", "--continue-on-collection-errors"]
         command += [f"--basetemp={self.folder / f'tmp{number}'}"]
         if importlib.util.find_spec("pytest_cov"):
             command += ["--no-cov"]
@@ -163,6 +163,7 @@ class Check:
         self.failing: list[str] = []
         self.unsteady: list[str] = []
         self.overlooked: list[str] = []
+        self.unloadable: list[str] = []
         self.tests: dict[str, dict] = {}
         self.baseline_seconds = 0.0
         self.seconds = 0.0
@@ -191,6 +192,7 @@ class Check:
         self.baseline_seconds = base["seconds"]
         self.tests = base["tests"]
         self.failing = sorted(t for t, info in self.tests.items() if info["outcome"] == "failed")
+        self.unloadable = sorted({f["test"] for f in base["failures"] if f["when"] == "collect"})
         self.overlooked = self._overlooked()
         test_time = sum(info["seconds"] for info in self.tests.values())
         self.startup = max(0.5, base["seconds"] - test_time)
@@ -219,7 +221,7 @@ class Check:
             if Path(argument).is_dir():
                 for file in Path(argument).rglob("*.py"):
                     looks = file.stem.lower().startswith("test") or file.stem.lower().endswith("test")
-                    if looks and file.resolve() not in ran and re.search(r"^\s*(def test|class \w*Test)", file.read_text(encoding="utf-8", errors="replace"), re.M):
+                    if looks and file.resolve() not in ran and not any(str(file).endswith(u) for u in self.unloadable) and re.search(r"^\s*(def test|class \w*Test)", file.read_text(encoding="utf-8", errors="replace"), re.M):
                         found.add(str(file))
         return sorted(found)
 

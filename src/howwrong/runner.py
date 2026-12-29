@@ -1,6 +1,7 @@
 """Run the project's own tests again and again, each time with one thing wrong, inside a time budget."""
 from __future__ import annotations
 
+import contextlib
 import importlib.util
 import json
 import os
@@ -90,6 +91,7 @@ class Bench:
             command += ["-x"]
         env = dict(os.environ, HOWWRONG_PLAN=str(plan_file), PYTHONDONTWRITEBYTECODE="1", PYTHONHASHSEED="0", HYPOTHESIS_STORAGE_DIRECTORY=str(self.folder / f"tmp{number}-hypothesis"))
         env["PYTHONPATH"] = os.pathsep.join([str(self.folder), str(self.package.root)] + ([env["PYTHONPATH"]] if env.get("PYTHONPATH") else []))
+        env["NUMBA_CACHE_DIR"] = str(self.folder / "numba")
         for name in THREADS:
             env.setdefault(name, "1")
         started = time.monotonic()
@@ -164,7 +166,9 @@ class Check:
         self.unsteady: list[str] = []
         self.overlooked: list[str] = []
         self.unloadable: list[str] = []
+        self.clashing: set[str] = set()
         self.tests: dict[str, dict] = {}
+        self._turn = threading.Lock()
         self.baseline_seconds = 0.0
         self.seconds = 0.0
 
@@ -184,6 +188,11 @@ class Check:
         self.watch = watch
         self.say(f"Running the tests once to see which of {len(watch)} functions they reach.")
         base = self.bench.run({"watch": watch}, stop=False)
+        while hidden := self._compiled_after_all(base):  # numba refuses the functions we watch
+            for key in hidden:
+                known[key].compiled = True
+            self.watch = watch = [k for k in watch if k not in hidden]
+            base = self.bench.run({"watch": watch}, stop=False)
         if base["status"] != "done" or not base["tests"]:
             tail = "\n".join(base["output"].strip().splitlines()[-25:])
             problems = "\n".join(f["message"] for f in base["failures"][:2])
@@ -213,6 +222,17 @@ class Check:
             result.seconds = self.startup + sum(self.tests[t]["seconds"] for t in tests)
             self.functions[key] = result
 
+    def _compiled_after_all(self, run: dict) -> set[str]:
+        """Functions that numba compiles although nothing in their own file says so."""
+        found = set()
+        for message in {f["message"] for f in run["failures"] if "__howwrong__" in f["message"]}:
+            for name, line in re.findall(r'File "([^"]+)", line (\d+)', message):
+                for key in self.watch:
+                    info = self.package.functions[key]
+                    if info.file.endswith(name) and info.line <= int(line) <= info.end_line:
+                        found.add(key)
+        return found
+
     def _overlooked(self) -> list[str]:
         """Files that look like tests by name but that pytest did not run, for example ``testfluxes.py``."""
         ran = {Path(info["file"]).resolve() for info in self.tests.values()}
@@ -238,13 +258,17 @@ class Check:
         plan = {"watch": self.watch, "select": passing}
         with ThreadPoolExecutor(copies) as pool:
             runs = list(pool.map(lambda _: self.bench.run(plan, self._files(passing), stop=False), range(copies)))
-        shaky = {f["test"] for run in runs for f in run["failures"]}
+
+        def failed(runs: list[dict]) -> set[str]:
+            return {f["test"] for run in runs for f in run["failures"]} & set(passing)
+
+        shaky = failed(runs)
         if shaky and copies > 1:
-            self.say("Some tests fail when several copies run at once. Continuing with one at a time.")
-            self.bench.jobs = 1
-            again = self.bench.run(plan, self._files(passing), stop=False)
-            shaky = {f["test"] for f in again["failures"]}
-            runs = [again]
+            alone = failed([self.bench.run({"watch": [], "select": sorted(shaky)}, self._files(sorted(shaky)), stop=False)])
+            self.clashing = shaky - alone
+            shaky = alone
+            if self.clashing:
+                self.say(f"{len(self.clashing)} tests fail when two copies run at once. Runs that need them will take turns.")
         self.unsteady = sorted(shaky)
         for result in self.functions.values():
             result.tests = [t for t in result.tests if t not in shaky]
@@ -264,6 +288,10 @@ class Check:
             for done in [pool.submit(one, job) for job in jobs]:
                 done.result()
 
+    def _attempt(self, result: FunctionResult, plan: dict) -> dict:
+        with self._turn if self.clashing.intersection(result.tests) else contextlib.nullcontext():
+            return self.bench.run(plan, self._files(result.tests), timeout=self._timeout(result))
+
     def _noticed(self, run: dict) -> bool:
         return run["status"] != "done" or bool(run["failures"])
 
@@ -276,7 +304,7 @@ class Check:
                 if self.bench.left() <= 0:
                     return None
                 plan = {"watch": [result.key], "select": result.tests, "scale": {"function": result.key, "factor": 1 + size}, "keep": 1}
-                run = self.bench.run(plan, self._files(result.tests), timeout=self._timeout(result))
+                run = self._attempt(result, plan)
                 answer = self._noticed(run)
                 if answer and run["failures"]:
                     result.noticed_by = run["failures"][0]["test"]
@@ -309,7 +337,7 @@ class Check:
         def attempt(job: tuple[FunctionResult, fault_module.Fault]) -> None:
             result, fault = job
             plan = {"watch": [result.key], "select": result.tests, "fault": fault.as_dict(), "keep": 100000}
-            run = self.bench.run(plan, self._files(result.tests), timeout=self._timeout(result))
+            run = self._attempt(result, plan)
             entry = fault.as_dict()
             before = self.base["results"].get(result.key, {})
             changed, largest = change(before, run.get("results", {}).get(result.key, {})) if result.steady else (None, None)

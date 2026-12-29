@@ -66,6 +66,24 @@ def test_compiled_functions_and_generators_are_marked():
     assert [n for n, f in found.items() if f.is_generator] == ["numbers"]
 
 
+@pytest.mark.parametrize(
+    ("code", "compiled"),
+    [
+        ("@njit\ndef f(x): return x", True),
+        ("@numba.jit(nopython=True)\ndef f(x): return x", True),
+        ("@vectorize([float64(float64)])\ndef f(x): return x", True),
+        ("@jax.jit\ndef f(x): return x", True),
+        ("def f(x): return x\nfast = njit(f)", True),
+        ("def f(x): return x\nfast = jit(nopython=True)(f)", True),
+        ("@np.vectorize\ndef f(x): return x", False),
+        ("@lru_cache(maxsize=9)\ndef f(x): return x", False),
+        ("def f(x): return x\ng = run(f)", False),
+    ],
+)
+def test_compiled_code_is_recognised(code, compiled):
+    assert by_name(code)["f"].compiled is compiled
+
+
 def test_scan_by_path_and_by_name_give_the_same_functions(project, monkeypatch):
     root = project({
         "src/tank/__init__.py": "",

@@ -50,6 +50,7 @@ WATCH = set(PLAN.get("watch", ()))
 SCALE = PLAN.get("scale") or {}
 FAULT = PLAN.get("fault")
 KEEP = PLAN.get("keep", 60)
+TOUCHED = {key.split(":", 1)[0] for key in WATCH} | ({FAULT["function"].split(":", 1)[0]} if FAULT else set())
 
 
 def record(key: str, value):
@@ -115,7 +116,8 @@ class Finder:
         if file is None:
             return None
         inside = [os.path.dirname(file)] if os.path.basename(file) == "__init__.py" else None
-        return importlib.util.spec_from_file_location(fullname, file, loader=Loader(fullname, file), submodule_search_locations=inside)
+        kind = Loader if fullname in TOUCHED else importlib.machinery.SourceFileLoader
+        return importlib.util.spec_from_file_location(fullname, file, loader=kind(fullname, file), submodule_search_locations=inside)
 
 
 if PLAN:

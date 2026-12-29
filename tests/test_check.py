@@ -195,3 +195,57 @@ def test_a_mistake_that_never_ends_is_stopped(project, capsys, monkeypatch):
     _, _, data = run(capsys, "loop", "--mistakes", "3")
     outcomes = {f["after"]: f["error"] for f in data["functions"]["loop:halve"]["planted"] if f["outcome"] == "crashed"}
     assert outcomes.get("x + 0.75") == "timeout" or outcomes.get("x") == "timeout"
+
+
+def test_functions_that_numba_compiles_are_listed_not_checked(project, capsys):
+    pytest.importorskip("numba")
+    project({
+        "fast/__init__.py": '''
+            from numba import njit
+
+            def outer(x):
+                return inner(x) + 1.5
+
+            def inner(x):
+                return x * 2.5
+
+            compiled = [njit(f) for f in (inner,)][0]
+        ''',
+        "tests/test_fast.py": '''
+            from fast import compiled, outer
+
+            def test_outer():
+                assert outer(2.0) == 6.5
+
+            def test_compiled():
+                assert compiled(2.0) == 5.0
+        ''',
+    })
+    _, text, data = run(capsys, "fast", "--mistakes", "0")
+    assert noticed(data) == {"outer": (0.001, None)}
+    assert data["compiled_not_checked"] == ["fast:inner"]
+    assert data["tests_failing_before_any_change"] == []
+
+
+def test_tests_that_cannot_run_twice_at_once_take_turns(project, capsys):
+    project({
+        "shared/__init__.py": "def half(x):\n    return x * 0.5\n",
+        "tests/test_shared.py": """
+            import os
+            import time
+            from shared import half
+
+            def test_uses_one_fixed_folder():
+                os.mkdir("only-one")
+                try:
+                    time.sleep(0.4)
+                    assert half(3.0) == 1.5
+                finally:
+                    os.rmdir("only-one")
+        """,
+    })
+    code, text, data = run(capsys, "shared", "--mistakes", "1")
+    assert code == 0
+    assert noticed(data) == {"half": (0.001, None)}
+    assert data["tests_not_repeatable"] == []
+    assert data["planted"]["noticed"] == 1

@@ -139,7 +139,7 @@ def markdown(data: dict) -> str:
         files = data["test_files_not_run"]
         notes.append(f"{len(files)} files look like tests, but pytest did not run any test in them: {', '.join(f'`{f}`' for f in files[:5])}.")
     if data["tests_failing_before_any_change"]:
-        notes.append(f"{len(data['tests_failing_before_any_change'])} tests fail before any change and were ignored.")
+        notes.append(f"{len(data['tests_failing_before_any_change'])} tests fail on the code as it is and were left out. Either the test or the code is wrong. Check the expected value against its source before you change the test.")
     if data["tests_not_repeatable"]:
         notes.append(f"{len(data['tests_not_repeatable'])} tests do not give the same answer twice and were ignored.")
     if notes:

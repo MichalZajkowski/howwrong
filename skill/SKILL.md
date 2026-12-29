@@ -14,11 +14,11 @@ The expected value comes from outside the code: a paper, a standard, a worked ex
 ## Steps
 
 1. **Read the promise, not the code.** Run `howwrong brief package.module.function`. It prints the signature and the description without the code. Without the tool, read only the signature, the description and the sources they cite.
-2. **Stop if the promise is not enough.** You need the formula with its source, the units of every input and output, the valid range and one known value. If something is missing or contradicts itself, ask the person. Offer `skill/SPEC_TEMPLATE.md`.
+2. **Fill the gaps from the source, not from the code.** You need the formula, the units of every input and output, the valid range and one known value. If the description leaves something out, open the paper or standard it cites. If you cannot open it, use what you know of the published method and write `to confirm` next to the value. Then ask the person about what is still missing and offer `skill/SPEC_TEMPLATE.md`. A gap in one place is no reason to write no tests at all.
 3. **Write the expected values before you run anything.** Next to each value, write where it comes from: page, table, equation, or your calculation from the published constants.
 4. **Choose inputs that separate a right formula from a wrong one.** One ordinary point, both ends of the valid range, one point in every branch, and one check of units. Values such as 0 and 1 hide many mistakes.
 5. **Set the tolerance from the source.** If a table is rounded to 0.1, allow 0.05. Never widen a tolerance to make a test pass.
-6. **When a test fails, do not touch the expected value.** Repeat your calculation from the source. If you still disagree with the code, keep the test, leave it failing, and tell the person: function, input, value from the source, value from the code.
+6. **When a test fails, do not touch the expected value.** Repeat your calculation from the source. If you still disagree with the code, keep the test, leave it failing, and tell the person: function, input, value from the source, value from the code. If you find that your own calculation was wrong, correct it and say so.
 7. **Measure.** Run `howwrong check package --changed-since main`. Every function listed under "Results that can be 10% wrong" needs a test that checks a value.
 
 ## Never

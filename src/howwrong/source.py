@@ -9,7 +9,7 @@ from pathlib import Path
 
 SKIP_DIRS = {"tests", "test", "testing", "__pycache__", "_vendor", "vendor", "externals", "extern", "examples", "docs", "benchmarks"}
 SKIP_FILES = {"conftest.py", "setup.py", "_version.py", "version.py", "__main__.py"}
-COMPILED = ("jit", "guvectorize", "numba.vectorize", "nb.vectorize", "stencil", "cfunc")
+COMPILED = {"jit", "njit", "vectorize", "guvectorize", "stencil", "cfunc"}
 
 
 @dataclass
@@ -100,8 +100,24 @@ def own_returns(func: ast.AST) -> list[ast.Return]:
     return [n for n in _own_nodes(func) if isinstance(n, ast.Return) and n.value is not None]
 
 
+def _is_compiler(node: ast.expr) -> bool:
+    """``njit``, ``numba.jit(...)`` or ``jax.jit``, but not ``np.vectorize``, which still runs Python."""
+    text = ast.unparse(node.func if isinstance(node, ast.Call) else node)
+    owner, _, name = text.rpartition(".")
+    return name in COMPILED and owner not in {"np", "numpy"}
+
+
+def _compiled_later(tree: ast.Module) -> set[str]:
+    """Functions compiled by a call such as ``fast = njit(slow)``."""
+    calls = [n for n in ast.walk(tree) if isinstance(n, ast.Call) and _is_compiler(n)]
+    calls += [n for n in ast.walk(tree) if isinstance(n, ast.Call) and isinstance(n.func, ast.Call) and _is_compiler(n.func)]
+    return {a.id for c in calls for a in c.args if isinstance(a, ast.Name)}
+
+
 def functions_in(source: str, module: str, file: str) -> list[Function]:
     found: list[Function] = []
+    tree = ast.parse(source)
+    later = _compiled_later(tree)
 
     def visit(body: list[ast.stmt], prefix: str) -> None:
         for node in body:
@@ -112,7 +128,6 @@ def functions_in(source: str, module: str, file: str) -> list[Function]:
             elif isinstance(node, ast.FunctionDef):
                 if is_extra(node):
                     continue
-                decorators = " ".join(ast.unparse(d) for d in node.decorator_list)
                 found.append(
                     Function(
                         key=f"{module}:{prefix}{node.name}",
@@ -122,14 +137,14 @@ def functions_in(source: str, module: str, file: str) -> list[Function]:
                         line=node.lineno,
                         end_line=node.end_lineno or node.lineno,
                         has_doc=ast.get_docstring(node) is not None,
-                        compiled=any(word in decorators for word in COMPILED),
+                        compiled=node.name in later or any(_is_compiler(d) for d in node.decorator_list),
                         returns=len(own_returns(node)),
                         is_generator=any(isinstance(n, (ast.Yield, ast.YieldFrom)) for n in _own_nodes(node)),
                         first_body_line=node.body[0].lineno,
                     )
                 )
 
-    visit(ast.parse(source).body, "")
+    visit(tree.body, "")
     return found
 
 

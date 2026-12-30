@@ -10,13 +10,13 @@ The answer is a table in the summary of the job. This is the one for [pull reque
 
 How to read it: the new units test in this pull request catches the factor that did not belong there, which is what it was written for. A result that is 10% too high would still pass all unit tests, and only one of them notices twice the right value. One test with a known value, for example from the first law of thermodynamics, would close the gap.
 
-The workflow [PySDM](https://github.com/MichalZajkowski/howwrong/actions/workflows/pysdm.yml) of this repository repeats this on a GitHub runner whenever the folder changes.
+The workflow [PySDM](https://github.com/MichalZajkowski/howwrong/actions/workflows/pysdm.yml) of this repository runs the same steps on this pull request on a GitHub runner; the table is in the summary of each run.
 
 ## Add it, remove it
 
 Copy [`howwrong.yml`](howwrong.yml) to `.github/workflows/howwrong.yml` in PySDM. That is one file and nothing else changes. To remove the job, delete the file.
 
-- It starts only when a pull request changes a Python file in `PySDM/physics`, and it takes about five minutes on four cores.
+- It starts only when a pull request changes a Python file in `PySDM/physics`, and it takes about six minutes on a GitHub runner, one of them for the installation.
 - It cannot block a pull request, needs no secret, may only read the repository and writes no comment. No AI model is used.
 - The version of this tool is fixed by the commit in the file, so nothing changes without a new pull request.
 

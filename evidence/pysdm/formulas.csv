@@ -1,30 +1,30 @@
 formula,unit tests that call it,with twice the right value
 air_dynamic_viscosity.zografos_et_al_1987:ZografosEtAl1987.eta_air,51,a test fails
 bulk_phase_partitioning.kaul_et_al_2015:KaulEtAl2015.liquid_fraction,1,a test fails
-collision_kernel.berry1967:Berry1967.liquid_liquid,1,result is 0 or true/false in the tests
+collision_kernel.berry1967:Berry1967.liquid_liquid,1,"result is 0, true or false, or undefined in the tests"
 collision_kernel.berry1967:Berry1967.requested_attributes,1,a test fails
-collision_kernel.constantK:ConstantK.liquid_liquid,76,a test fails
+collision_kernel.constantK:ConstantK.liquid_liquid,77,a test fails
 collision_kernel.constantK:ConstantK.requested_attributes,122,a test fails
 collision_kernel.constant_ice:ConstantIce.ice_ice,1,a test fails
 collision_kernel.constant_ice:ConstantIce.liquid_ice,1,a test fails
 collision_kernel.geometric:Geometric.liquid_liquid,2,every test passes
 collision_kernel.geometric:Geometric.requested_attributes,36,a test fails
-collision_kernel.golovin:Golovin.liquid_liquid,1,result is 0 or true/false in the tests
+collision_kernel.golovin:Golovin.liquid_liquid,2,"result is 0, true or false, or undefined in the tests"
 collision_kernel.golovin:Golovin.requested_attributes,1,a test fails
 collision_kernel.linear:Linear.liquid_liquid,1,every test passes
 collision_kernel.linear:Linear.requested_attributes,1,a test fails
 collision_kernel.long1974:Long1974.liquid_liquid,3,a test fails
 collision_kernel.long1974:Long1974.requested_attributes,3,a test fails
-collision_kernel.null:Null.requested_attributes,426,a test fails
+collision_kernel.null:Null.requested_attributes,427,a test fails
 collision_kernel.simple_geometric:SimpleGeometric.liquid_liquid,5,every test passes
 collision_kernel.simple_geometric:SimpleGeometric.requested_attributes,5,a test fails
 diffusion_coordinate.water_mass:WaterMass.dx_dt,25,a test fails
 diffusion_coordinate.water_mass:WaterMass.mass,25,a test fails
 diffusion_coordinate.water_mass:WaterMass.x,25,a test fails
-diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.dx_dt,42,a test fails
-diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.mass,42,a test fails
-diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.x,42,a test fails
-diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.x_max,13,result is 0 or true/false in the tests
+diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.dx_dt,43,a test fails
+diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.mass,43,a test fails
+diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.x,43,a test fails
+diffusion_coordinate.water_mass_logarithm:WaterMassLogarithm.x_max,14,"result is 0, true or false, or undefined in the tests"
 diffusion_ice_capacity.columnar:Columnar.capacity,32,a test fails
 diffusion_ice_capacity.columnar:Columnar.reference_capacity,3,a test fails
 diffusion_ice_capacity.spherical:Spherical.capacity,30,a test fails
@@ -32,10 +32,10 @@ diffusion_ice_kinetics.standard:Standard.D,48,a test fails
 diffusion_ice_kinetics.standard:Standard.K,49,a test fails
 diffusion_ice_kinetics.standard:Standard.lambdaD,48,every test passes
 diffusion_ice_kinetics.standard:Standard.lambdaK,48,every test passes
-diffusion_kinetics.fuchs_sutugin:FuchsSutugin.D,24,a test fails
-diffusion_kinetics.fuchs_sutugin:FuchsSutugin.K,24,a test fails
-diffusion_kinetics.fuchs_sutugin:FuchsSutugin.lambdaD,19,every test passes
-diffusion_kinetics.fuchs_sutugin:FuchsSutugin.lambdaK,19,every test passes
+diffusion_kinetics.fuchs_sutugin:FuchsSutugin.D,25,a test fails
+diffusion_kinetics.fuchs_sutugin:FuchsSutugin.K,25,a test fails
+diffusion_kinetics.fuchs_sutugin:FuchsSutugin.lambdaD,20,every test passes
+diffusion_kinetics.fuchs_sutugin:FuchsSutugin.lambdaK,20,every test passes
 diffusion_kinetics.lowe_et_al_2019:LoweEtAl2019.K,1,every test passes
 diffusion_kinetics.neglect:Neglect.D,1,every test passes
 diffusion_kinetics.neglect:Neglect.K,1,every test passes
@@ -44,17 +44,17 @@ diffusion_kinetics.pruppacher_and_klett_2005:PruppacherKlett.K,1,every test pass
 diffusion_thermics.grabowski_et_al_2011:GrabowskiEtAl2011.D,1,every test passes
 diffusion_thermics.grabowski_et_al_2011:GrabowskiEtAl2011.K,1,every test passes
 diffusion_thermics.lowe_et_al_2019:LoweEtAl2019.K,2,a test fails
-diffusion_thermics.neglect:Neglect.D,68,a test fails
-diffusion_thermics.neglect:Neglect.K,68,every test passes
+diffusion_thermics.neglect:Neglect.D,69,a test fails
+diffusion_thermics.neglect:Neglect.K,69,a test fails
 diffusion_thermics.seinfeld_and_pandis_2010:SeinfeldAndPandis2010.D,1,every test passes
 diffusion_thermics.tracy_welch_porter:TracyWelchPorter.D,1,every test passes
 diffusion_thermics.tracy_welch_porter:TracyWelchPorter.K,2,a test fails
-drop_growth.fick:Fick.Fd,90,a test fails
-drop_growth.fick:Fick.Fk,8,result is 0 or true/false in the tests
+drop_growth.fick:Fick.Fd,91,a test fails
+drop_growth.fick:Fick.Fk,8,"result is 0, true or false, or undefined in the tests"
 drop_growth.fick:Fick.r_dr_dt,8,a test fails
 drop_growth.howell_1949:Howell1949.Fk,8,a test fails
-drop_growth.howell_1949:Howell1949.r_dr_dt,68,a test fails
-drop_growth.mason_1971:Mason1971.Fk,92,a test fails
+drop_growth.howell_1949:Howell1949.r_dr_dt,69,a test fails
+drop_growth.mason_1971:Mason1971.Fk,93,a test fails
 fragmentation_function.feingold1988:Feingold1988.frag_volume,5,every test passes
 fragmentation_function.lowlist82:LowList1982Nf.params_d1,1,a test fails
 fragmentation_function.lowlist82:LowList1982Nf.params_d2,1,a test fails
@@ -76,18 +76,18 @@ freezing_temperature_spectrum.niemand_et_al_2012:Niemand_et_al_2012.invcdf,2,a t
 freezing_temperature_spectrum.niemand_et_al_2012:Niemand_et_al_2012.pdf,1,a test fails
 heterogeneous_ice_nucleation_rate.constant:Constant.j_het,2,a test fails
 homogeneous_ice_nucleation_rate.constant:Constant.d_a_w_ice_maximum,2,every test passes
-homogeneous_ice_nucleation_rate.constant:Constant.d_a_w_ice_within_range,2,every test passes
+homogeneous_ice_nucleation_rate.constant:Constant.d_a_w_ice_within_range,2,"result is 0, true or false, or undefined in the tests"
 homogeneous_ice_nucleation_rate.constant:Constant.j_hom,3,a test fails
 homogeneous_ice_nucleation_rate.koop:Koop2000.j_hom,7,every test passes
 homogeneous_ice_nucleation_rate.koop_corr:Koop_Correction.j_hom,8,a test fails
 homogeneous_ice_nucleation_rate.koop_murray:KoopMurray2016.j_hom,8,a test fails
 homogeneous_ice_nucleation_rate.koop_murray_dwa_adaption:KoopMurray2016_DWA.j_hom,2,a test fails
-hydrostatics.constant_g_vapour_mixing_ratio_and_theta_std:ConstantGVapourMixingRatioAndThetaStd.drho_dz,18,every test passes
+hydrostatics.constant_g_vapour_mixing_ratio_and_theta_std:ConstantGVapourMixingRatioAndThetaStd.drho_dz,19,a test fails
 hydrostatics.variable_g_isothermal:VariableGIsothermal.pressure,2,a test fails
 hygroscopicity.kappa_koehler:KappaKoehler.RH_eq,1,a test fails
 hygroscopicity.kappa_koehler:KappaKoehler.r_cr,1,every test passes
-hygroscopicity.kappa_koehler_leading_terms:KappaKoehlerLeadingTerms.RH_eq,30,a test fails
-hygroscopicity.kappa_koehler_leading_terms:KappaKoehlerLeadingTerms.r_cr,76,every test passes
+hygroscopicity.kappa_koehler_leading_terms:KappaKoehlerLeadingTerms.RH_eq,31,a test fails
+hygroscopicity.kappa_koehler_leading_terms:KappaKoehlerLeadingTerms.r_cr,77,a test fails
 isotope_diffusivity_ratios.grahams_law:GrahamsLaw.ratio_17O_heavy_to_light,3,a test fails
 isotope_diffusivity_ratios.grahams_law:GrahamsLaw.ratio_18O_heavy_to_light,3,a test fails
 isotope_diffusivity_ratios.grahams_law:GrahamsLaw.ratio_2H_heavy_to_light,11,a test fails
@@ -110,7 +110,7 @@ isotope_equilibrium_fractionation_factors.van_hook_1968:VanHook1968.alpha_l_18O,
 isotope_equilibrium_fractionation_factors.van_hook_1968:VanHook1968.alpha_l_2H,19,a test fails
 isotope_equilibrium_fractionation_factors.van_hook_1968:VanHook1968.alpha_l_3H,3,every test passes
 isotope_kinetic_fractionation_factors.craig_gordon:CraigGordon.alpha_kinetic,9,every test passes
-isotope_kinetic_fractionation_factors.jouzel_and_merlivat_1984:JouzelAndMerlivat1984.alpha_kinetic,14,a test fails
+isotope_kinetic_fractionation_factors.jouzel_and_merlivat_1984:JouzelAndMerlivat1984.alpha_kinetic,15,a test fails
 isotope_meteoric_water_line.barkan_and_luz_2007:BarkanAndLuz2007.d17O_of_d18O,4,a test fails
 isotope_meteoric_water_line.barkan_and_luz_2007:BarkanAndLuz2007.excess_17O,4,every test passes
 isotope_meteoric_water_line.dansgaard_1964:Dansgaard1964.d18O_of_d2H,5,a test fails
@@ -119,9 +119,10 @@ isotope_meteoric_water_line.picciotto_et_al_1960:PicciottoEtAl1960.d18O_of_d2H,6
 isotope_ratio_evolution.gedzelman_and_arnold_1994:GedzelmanAndArnold1994.saturation_for_zero_dR_condition,8,every test passes
 isotope_ratio_evolution.merlivat_and_jouzel_1979:MerlivatAndJouzel1979.d_Rv_over_Rv,8,a test fails
 isotope_ratio_evolution.rayleigh_distillation:RayleighDistillation.R_over_R0,8,every test passes
+isotope_relaxation_timescale.bolin_1958:Bolin1958.bolin_number,1,"result is 0, true or false, or undefined in the tests"
 isotope_relaxation_timescale.jouzel_et_al_1975:JouzelEtAl1975.tau,2,every test passes
 isotope_relaxation_timescale.miyake_et_al_1968:MiyakeEtAl1968.tau,2,every test passes
-isotope_relaxation_timescale.zaba_et_al:ZabaEtAl.bolin_number,17,every test passes
+isotope_relaxation_timescale.zaba_et_al:ZabaEtAl.bolin_number,18,every test passes
 isotope_relaxation_timescale.zaba_et_al:ZabaEtAl.tau,2,every test passes
 isotope_temperature_inference.picciotto_et_al_1960:PicciottoEtAl1960.temperature_from_delta_18O,2,a test fails
 isotope_temperature_inference.picciotto_et_al_1960:PicciottoEtAl1960.temperature_from_delta_2H,1,a test fails
@@ -129,7 +130,7 @@ isotope_ventilation_ratio.brutsaert_1982:Brutsaert1982.ratio_heavy_to_light,1,ev
 isotope_ventilation_ratio.neglect:Neglect.ratio_heavy_to_light,1,a test fails
 latent_heat_sublimation.murphy_koop_2005:MurphyKoop2005.ls,61,a test fails
 latent_heat_vapourisation.constant:Constant.lv,1,every test passes
-latent_heat_vapourisation.kirchhoff:Kirchhoff.lv,22,a test fails
+latent_heat_vapourisation.kirchhoff:Kirchhoff.lv,23,a test fails
 latent_heat_vapourisation.seinfeld_and_pandis_2010:SeinfeldPandis.lv,2,a test fails
 optical_albedo.bohren1987:Bohren1987.albedo,1,every test passes
 optical_depth.stephens_1978:Stephens1978.tau,1,every test passes
@@ -137,78 +138,82 @@ particle_advection.explicit_in_space:ExplicitInSpace.displacement,2,a test fails
 particle_advection.implicit_in_space:ImplicitInSpace.displacement,28,a test fails
 particle_shape_and_density.columnar_ice:ColumnarIce.aspect_ratio_empirical_parametrisation,5,a test fails
 particle_shape_and_density.columnar_ice:ColumnarIce.polar_radius_empirical_parametrisation,5,a test fails
-particle_shape_and_density.liquid_spheres:LiquidSpheres.dm_dt,19,a test fails
+particle_shape_and_density.liquid_spheres:LiquidSpheres.dm_dt,20,a test fails
 particle_shape_and_density.liquid_spheres:LiquidSpheres.dm_dt_over_m,1,every test passes
-particle_shape_and_density.liquid_spheres:LiquidSpheres.mass_to_volume,265,a test fails
+particle_shape_and_density.liquid_spheres:LiquidSpheres.mass_to_volume,269,a test fails
 particle_shape_and_density.liquid_spheres:LiquidSpheres.r_dr_dt,1,every test passes
 particle_shape_and_density.liquid_spheres:LiquidSpheres.radius_to_mass,3,a test fails
 particle_shape_and_density.liquid_spheres:LiquidSpheres.reynolds_number,39,a test fails
-particle_shape_and_density.liquid_spheres:LiquidSpheres.supports_mixed_phase,513,result is 0 or true/false in the tests
-particle_shape_and_density.liquid_spheres:LiquidSpheres.volume_to_mass,380,a test fails
+particle_shape_and_density.liquid_spheres:LiquidSpheres.supports_mixed_phase,514,"result is 0, true or false, or undefined in the tests"
+particle_shape_and_density.liquid_spheres:LiquidSpheres.volume_to_mass,381,a test fails
 particle_shape_and_density.mixed_phase_spheres:MixedPhaseSpheres.mass_to_radius,49,a test fails
 particle_shape_and_density.mixed_phase_spheres:MixedPhaseSpheres.mass_to_volume,11,a test fails
 particle_shape_and_density.mixed_phase_spheres:MixedPhaseSpheres.radius_to_mass,7,a test fails
-particle_shape_and_density.mixed_phase_spheres:MixedPhaseSpheres.supports_mixed_phase,83,every test passes
+particle_shape_and_density.mixed_phase_spheres:MixedPhaseSpheres.supports_mixed_phase,83,"result is 0, true or false, or undefined in the tests"
 particle_shape_and_density.mixed_phase_spheres:MixedPhaseSpheres.volume_to_mass,6,a test fails
 particle_shape_and_density.porous_spheroids:PorousSpheroid.eccentricity,4,a test fails
 particle_shape_and_density.porous_spheroids:PorousSpheroid.equatorial_radius,2,every test passes
-saturation_vapour_pressure.august_roche_magnus:AugustRocheMagnus.pvs_ice,1,result is 0 or true/false in the tests
+saturation_vapour_pressure.august_roche_magnus:AugustRocheMagnus.pvs_ice,1,"result is 0, true or false, or undefined in the tests"
 saturation_vapour_pressure.august_roche_magnus:AugustRocheMagnus.pvs_water,2,a test fails
-saturation_vapour_pressure.bolton_1980:Bolton1980.pvs_ice,1,result is 0 or true/false in the tests
+saturation_vapour_pressure.bolton_1980:Bolton1980.pvs_ice,1,"result is 0, true or false, or undefined in the tests"
 saturation_vapour_pressure.bolton_1980:Bolton1980.pvs_water,2,a test fails
 saturation_vapour_pressure.flatau_walko_cotton:FlatauWalkoCotton.pvs_ice,73,a test fails
-saturation_vapour_pressure.flatau_walko_cotton:FlatauWalkoCotton.pvs_water,113,a test fails
+saturation_vapour_pressure.flatau_walko_cotton:FlatauWalkoCotton.pvs_water,114,a test fails
 saturation_vapour_pressure.lowe1977:Lowe1977.pvs_ice,2,every test passes
 saturation_vapour_pressure.lowe1977:Lowe1977.pvs_water,2,a test fails
 saturation_vapour_pressure.murphy_koop_2005:MurphyKoop2005.pvs_ice,4,a test fails
 saturation_vapour_pressure.murphy_koop_2005:MurphyKoop2005.pvs_water,4,a test fails
-saturation_vapour_pressure.wexler_1976:Wexler1976.pvs_ice,1,result is 0 or true/false in the tests
+saturation_vapour_pressure.wexler_1976:Wexler1976.pvs_ice,1,"result is 0, true or false, or undefined in the tests"
 saturation_vapour_pressure.wexler_1976:Wexler1976.pvs_water,11,a test fails
-state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.T,87,a test fails
-state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.dthd_dt,79,every test passes
-state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.p,87,a test fails
-state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.pv,87,a test fails
+state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.T,88,a test fails
+state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.dthd_dt,80,a test fails
+state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.p,88,a test fails
+state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.pv,88,a test fails
 state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.rho_of_rhod_and_water_vapour_mixing_ratio,12,every test passes
-state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.rhod_of_pd_T,21,a test fails
+state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.rhod_of_pd_T,22,a test fails
 state_variable_triplet.libcloudphplusplus:LibcloudphPlusPlus.th_dry,60,a test fails
 surface_tension.compressed_film_ovadnevaite:CompressedFilmOvadnevaite.sigma,19,a test fails
 surface_tension.compressed_film_ruehl:CompressedFilmRuehl.sigma,17,a test fails
-surface_tension.constant:Constant.sigma,92,a test fails
+surface_tension.constant:Constant.sigma,93,a test fails
 surface_tension.szyszkowski_langmuir:SzyszkowskiLangmuir.sigma,3,a test fails
-terminal_velocity.rogers_yau:RogersYau.v_term,27,a test fails
-terminal_velocity_ice.columnar_ice_crystal:ColumnarIceCrystal.atmospheric_correction_factor,2,a test fails
-terminal_velocity_ice.columnar_ice_crystal:ColumnarIceCrystal.v_base_term,2,a test fails
-terminal_velocity_ice.spheres_ice:IceSphere.stokes_regime,1,every test passes
-terminal_velocity_ice.spheres_ice:IceSphere.v_base_term,1,every test passes
-trivia:Trivia.C2K,24,a test fails
+terminal_velocity.rogers_yau:RogersYau.v_term,28,a test fails
+terminal_velocity_ice.columnar_ice_crystal:ColumnarIceCrystal.atmospheric_correction_factor,3,a test fails
+terminal_velocity_ice.columnar_ice_crystal:ColumnarIceCrystal.v_base_term,3,a test fails
+terminal_velocity_ice.spheres_ice:IceSphere.stokes_regime,2,every test passes
+terminal_velocity_ice.spheres_ice:IceSphere.v_base_term,2,every test passes
+trivia:Trivia.C2K,26,a test fails
 trivia:Trivia.H2pH,7,a test fails
-trivia:Trivia.K2C,1,a test fails
-trivia:Trivia.air_schmidt_number,44,a test fails
+trivia:Trivia.K2C,2,a test fails
+trivia:Trivia.air_schmidt_number,46,a test fails
 trivia:Trivia.area,1,a test fails
-trivia:Trivia.erfinv_approx,10,every test passes
-trivia:Trivia.explicit_euler,76,a test fails
-trivia:Trivia.frozen_and_above_freezing_point,5,every test passes
+trivia:Trivia.erfinv_approx,18,a test fails
+trivia:Trivia.explicit_euler,77,a test fails
+trivia:Trivia.frozen_and_above_freezing_point,5,"result is 0, true or false, or undefined in the tests"
 trivia:Trivia.isotopic_delta_2_ratio,6,every test passes
-trivia:Trivia.isotopic_fraction,17,every test passes
-trivia:Trivia.isotopic_fraction_assuming_single_heavy_isotope,1,a test fails
+trivia:Trivia.isotopic_enrichment_to_delta_SMOW,1,a test fails
+trivia:Trivia.isotopic_fraction,24,a test fails
+trivia:Trivia.isotopic_fraction_assuming_single_heavy_isotope,945,a test fails
 trivia:Trivia.isotopic_ratio_2_delta,14,a test fails
-trivia:Trivia.isotopic_ratio_assuming_single_heavy_isotope,17,every test passes
-trivia:Trivia.moles_heavy_atom,5,every test passes
+trivia:Trivia.isotopic_ratio_assuming_single_heavy_isotope,20,a test fails
+trivia:Trivia.molality_in_dry_air,4,a test fails
+trivia:Trivia.molecular_isotopic_ratio,28,a test fails
+trivia:Trivia.moles_heavy_atom,248,a test fails
 trivia:Trivia.pH2H,17,every test passes
-trivia:Trivia.p_d,21,a test fails
-trivia:Trivia.poissonian_avoidance_function,5,a test fails
-trivia:Trivia.radius,43,a test fails
-trivia:Trivia.sqrt_re_times_cbrt_sc,44,a test fails
-trivia:Trivia.tdep2enthalpy,418,every test passes
-trivia:Trivia.th_std,81,a test fails
-trivia:Trivia.unfrozen,64,every test passes
-trivia:Trivia.unfrozen_and_ice_saturated,5,every test passes
-trivia:Trivia.unfrozen_and_saturated,3,every test passes
+trivia:Trivia.p_d,22,a test fails
+trivia:Trivia.poissonian_avoidance_function,6,a test fails
+trivia:Trivia.radius,44,a test fails
+trivia:Trivia.sqrt_re_times_cbrt_sc,45,a test fails
+trivia:Trivia.tau,3,a test fails
+trivia:Trivia.tdep2enthalpy,419,every test passes
+trivia:Trivia.th_std,82,a test fails
+trivia:Trivia.unfrozen,64,"result is 0, true or false, or undefined in the tests"
+trivia:Trivia.unfrozen_and_ice_saturated,5,"result is 0, true or false, or undefined in the tests"
+trivia:Trivia.unfrozen_and_saturated,3,"result is 0, true or false, or undefined in the tests"
 trivia:Trivia.vant_hoff,7,every test passes
-trivia:Trivia.volume,106,a test fails
-trivia:Trivia.volume_of_density_mass,21,every test passes
-trivia:Trivia.water_vapour_mixing_ratio,1,every test passes
-trivia:Trivia.within_tolerance,44,every test passes
+trivia:Trivia.volume,107,a test fails
+trivia:Trivia.volume_of_density_mass,22,a test fails
+trivia:Trivia.water_vapour_mixing_ratio,2,every test passes
+trivia:Trivia.within_tolerance,45,"result is 0, true or false, or undefined in the tests"
 ventilation.froessling_1938:Froessling1938.ventilation_coefficient,8,a test fails
-ventilation.neglect:Neglect.ventilation_coefficient,21,a test fails
+ventilation.neglect:Neglect.ventilation_coefficient,22,a test fails
 ventilation.pruppacher_rasmussen_1979:PruppacherAndRasmussen1979.ventilation_coefficient,52,a test fails

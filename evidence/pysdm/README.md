@@ -30,7 +30,7 @@ The line is the same in all 195 releases on PyPI, from 1.4 of July 2021 to 3.2.0
 
 ## Why every test is green
 
-79 unit tests call this function. All of them pass with the released formula, with the corrected one and with twice the released value. The tests that were made to check the solver cannot see the factor either:
+80 unit tests call this function. All of them pass with the released formula, with the corrected one, and with a result that is 10% too high. Twice the released value is noticed by one of them, `test_activation_criteria`. It simulates a rising parcel of air and is the slowest of all unit tests. The tests that were made to check the solver cannot see the factor:
 
 - **The reference uses the same formula.** `test_vs_scipy` compares the solver with a second solution by SciPy. That solution calls `dthd_dt` too.
 - **A value is compared with itself.** `test_energy_conservation` keeps `thd0 = env["thd"]` and compares it with `env["thd"]` after the run. That is the same object and not a copy, so the test cannot fail ([`heating/energy_test.py`](heating/energy_test.py)).
@@ -64,14 +64,16 @@ Left out: `test_fig_s2` after Lowe et al. (2019) and `test_few_steps` after Ship
 
 ## All formulas
 
-The unit tests call 213 formulas. [`measure.sh`](measure.sh) doubles one of them at a time in memory and runs the tests that call it.
+The unit tests call 218 formulas. [`measure.sh`](measure.sh) doubles one of them at a time in memory and runs the tests that call it.
 
 | With twice the right value | Formulas |
 |---|---:|
-| a test fails | 142 |
-| every unit test passes | 63 |
-| the result is 0 or true/false in the tests, so doubling changes nothing | 8 |
+| a test fails | 155 |
+| every unit test passes | 47 |
+| the result is 0, true or false, or undefined in the tests, so doubling says nothing | 16 |
 
-Each formula is in [`formulas.csv`](formulas.csv). **This is only about the unit tests.** Many of the 63 are used in the longer tests, which were not part of this count, and for some, such as small helpers, a wrong result would show at once in use. A formula on the list is not wrong. It is one where a unit test would not tell.
+Each formula is in [`formulas.csv`](formulas.csv). **This is only about the unit tests.** Many of the 47 are used in the longer tests, which were not part of this count, and for some, such as small helpers, a wrong result would show at once in use. A formula on the list is not wrong. It is one where a unit test would not tell.
 
-The tests ran without compilation (`NUMBA_DISABLE_JIT=1`), so that a result can be changed. Five unit tests fail in this mode and were left out.
+The tests ran without compilation (`NUMBA_DISABLE_JIT=1`), so that a result can be changed. Four unit tests fail in this mode and were left out. The plugin is the one of the [version for PySDM's pull requests](../../pysdm).
+
+**Corrected on 30 December 2026, in the evening.** The first version of this page had left one slow test out of the doubling, and it had not seen the tests that call a formula directly. It said that all tests of the heating formula pass with twice the value, and the table above had 142, 63 and 8.

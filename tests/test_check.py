@@ -2,9 +2,11 @@
 import json
 import subprocess
 import textwrap
+from types import SimpleNamespace
 
 import pytest
 
+from howwrong import runner
 from howwrong.cli import main
 
 SPEED = {
@@ -225,6 +227,13 @@ def test_functions_that_numba_compiles_are_listed_not_checked(project, capsys):
     assert noticed(data) == {"outer": (0.001, None)}
     assert data["compiled_not_checked"] == ["fast:inner"]
     assert data["tests_failing_before_any_change"] == []
+
+
+def test_numba_messages_with_a_relative_path_are_understood():
+    known = {"fast:inner": SimpleNamespace(file="/data/pkg/fast.py", line=3, end_line=9), "fast:other": SimpleNamespace(file="/data/pkg/fast.py", line=11, end_line=12)}
+    check = SimpleNamespace(watch=list(known), package=SimpleNamespace(functions=known))
+    message = "Untyped global name '__howwrong__'\n\nFile \"../../data/pkg/fast.py\", line 8:"
+    assert runner.Check._compiled_after_all(check, {"failures": [{"message": message}]}) == {"fast:inner"}
 
 
 def test_tests_that_cannot_run_twice_at_once_take_turns(project, capsys):

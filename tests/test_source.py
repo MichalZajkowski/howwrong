@@ -71,6 +71,9 @@ def test_compiled_functions_and_generators_are_marked():
     [
         ("@njit\ndef f(x): return x", True),
         ("@numba.jit(nopython=True)\ndef f(x): return x", True),
+        ("@cast(Callable, vectorize([float64(float64)], cache=True))\ndef f(x): return x", True),
+        ("@partial(jax.jit, static_argnums=0)\ndef f(x): return x", True),
+        ("@cast(Callable, np.vectorize)\ndef f(x): return x", False),
         ("@vectorize([float64(float64)])\ndef f(x): return x", True),
         ("@jax.jit\ndef f(x): return x", True),
         ("def f(x): return x\nfast = njit(f)", True),

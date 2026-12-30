@@ -227,6 +227,7 @@ class Check:
         found = set()
         for message in {f["message"] for f in run["failures"] if "__howwrong__" in f["message"]}:
             for name, line in re.findall(r'File "([^"]+)", line (\d+)', message):
+                name = re.sub(r"^(\.\.?[/\\])+", "", name)  # numba writes paths relative to the current folder
                 for key in self.watch:
                     info = self.package.functions[key]
                     if info.file.endswith(name) and info.line <= int(line) <= info.end_line:

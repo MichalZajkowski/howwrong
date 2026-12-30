@@ -1,6 +1,8 @@
 """Work with whatever a scientific function returns: numbers, arrays, tables and containers of them."""
 from __future__ import annotations
 
+import copy
+import dataclasses
 import math
 import sys
 
@@ -53,6 +55,14 @@ def scaled(value, factor: float, _depth: int = 0):
     if package in TIMES_WORKS:
         try:
             return value * factor
+        except Exception:
+            return value
+    if dataclasses.is_dataclass(value) and not isinstance(value, type):
+        try:
+            out = copy.copy(value)
+            for part in dataclasses.fields(value):
+                object.__setattr__(out, part.name, scaled(getattr(value, part.name), factor, _depth + 1))
+            return out
         except Exception:
             return value
     return value
@@ -152,6 +162,10 @@ def sample(value) -> dict:
             numbers.extend((nominal, float(item.std_dev)))
             return
         text.append(kind.__name__)
+        if dataclasses.is_dataclass(item) and not isinstance(item, type):
+            for part in dataclasses.fields(item):
+                add(getattr(item, part.name, None), depth + 1)
+            return
         if package in TIMES_WORKS and np is not None:
             try:
                 _add_array(np, np.asarray(item, dtype=float), depth)

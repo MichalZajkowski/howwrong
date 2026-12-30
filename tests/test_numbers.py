@@ -1,4 +1,5 @@
 from collections import namedtuple
+from dataclasses import dataclass
 
 import numpy as np
 import pytest
@@ -6,6 +7,18 @@ import pytest
 from howwrong.numbers import difference, is_numerical, sample, scaled
 
 Fit = namedtuple("Fit", "slope count")
+
+
+@dataclass(frozen=True)
+class Comfort:
+    temperature: float
+    label: str
+    parts: tuple
+
+
+@dataclass(frozen=True, slots=True)
+class Small:
+    value: float
 
 
 @pytest.mark.parametrize(
@@ -36,6 +49,18 @@ def test_arrays_keep_their_type_and_the_original(dtype):
     assert result.dtype == value.dtype
     np.testing.assert_array_equal(result, [[1.5, 3], [6, 12]])
     np.testing.assert_array_equal(value, [[1, 2], [4, 8]])
+
+
+def test_results_with_named_fields():
+    value = Comfort(20.0, "warm", (2.0, 3))
+    result = scaled(value, 1.5)
+    assert result == Comfort(30.0, "warm", (3.0, 3)) and type(result) is Comfort
+    assert value == Comfort(20.0, "warm", (2.0, 3))
+    assert scaled(Small(2.0), 1.5) == Small(3.0)
+    assert scaled(Comfort, 1.5) is Comfort
+    assert is_numerical(sample(value))
+    assert difference(sample(value), sample(result)) == pytest.approx(0.5)
+    assert difference(sample(value), sample(Comfort(20.0, "cold", (2.0, 3)))) is None
 
 
 def test_integer_and_masked_arrays():

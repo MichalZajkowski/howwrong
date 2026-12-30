@@ -137,7 +137,7 @@ def functions_in(source: str, module: str, file: str) -> list[Function]:
                         line=node.lineno,
                         end_line=node.end_lineno or node.lineno,
                         has_doc=ast.get_docstring(node) is not None,
-                        compiled=node.name in later or any(_is_compiler(d) for d in node.decorator_list),
+                        compiled=node.name in later or any(_is_compiler(part) for d in node.decorator_list for part in ast.walk(d) if isinstance(part, (ast.Call, ast.Name, ast.Attribute))),
                         returns=len(own_returns(node)),
                         is_generator=any(isinstance(n, (ast.Yield, ast.YieldFrom)) for n in _own_nodes(node)),
                         first_body_line=node.body[0].lineno,

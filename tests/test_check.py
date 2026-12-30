@@ -361,3 +361,31 @@ def test_tests_that_cannot_run_twice_at_once_take_turns(project, capsys):
     assert noticed(data) == {"half": (0.001, None)}
     assert data["tests_not_repeatable"] == []
     assert data["planted"]["noticed"] == 1
+
+
+def test_a_test_that_is_not_found_again_is_not_a_witness(project, capsys, monkeypatch):
+    """An example in a file outside the folder of the tests gets another name when pytest runs that file alone."""
+    top = project({
+        "outside/speed/__init__.py": "",
+        "outside/speed/core.py": '''
+            def to_kmh(v):
+                """
+                >>> to_kmh(10.0)
+                36.0
+                """
+                return v * 3.6
+        ''',
+        "home/pytest.ini": "[pytest]\n",
+        "home/tests/test_core.py": '''
+            from speed.core import to_kmh
+
+            def test_positive():
+                assert to_kmh(10.0) > 0
+        ''',
+    })
+    monkeypatch.chdir(top / "home")
+    main(["check", "../outside/speed", "--tests", "tests", "../outside/speed", "--jobs", "2", "--mistakes", "0", "--json", "out.json", "--pytest-args", "--doctest-modules"])
+    capsys.readouterr()
+    data = json.loads((top / "home" / "out.json").read_text())
+    noticed = data["functions"]["speed.core:to_kmh"]["smallest_error_noticed"] == 0.001
+    assert noticed or data["tests_not_repeatable"]

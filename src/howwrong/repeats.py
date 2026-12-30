@@ -51,7 +51,7 @@ class _Norm:
         self.depth = 0
 
     def _keep(self, text: str) -> str:
-        if text.count("(") >= 2:
+        if _size(text) >= 2:
             self.found.add(text)
         return text
 
@@ -184,26 +184,30 @@ def _outside(func: ast.AST, numbers: dict[str, ast.expr]) -> dict[str, ast.expr]
 
 def constants(func: ast.AST, numbers: dict[str, ast.expr] | None = None) -> set[str]:
     """The numbers written in a function, also those that have a name in its file."""
-    places = [func, *_outside(func, numbers or {}).values()]
+    signature = getattr(func, "args", None)
+    own = [func] if signature is None else [*func.body, *signature.defaults, *filter(None, signature.kw_defaults)]  # without decorators and type hints
+    places = [*own, *_outside(func, numbers or {}).values()]
     return {_num(n.value) for place in places for n in ast.walk(place) if isinstance(n, ast.Constant) and type(n.value) in (int, float)}
 
 
-def formulas(func: ast.AST, known: set[str] | None = None, numbers: dict[str, ast.expr] | None = None) -> set[str]:
-    """All arithmetic sub-expressions of a function with at least two operations.
+def formulas(func: ast.AST, known: set[str] | None = None, numbers: dict[str, ast.expr] | None = None, places: list[ast.stmt] | None = None) -> set[str]:
+    """All arithmetic sub-expressions of a function, or of some of its lines, with at least two operations.
 
     With ``known`` every number outside that set counts as an input, so that ``17.67 * 20 / (20 + 243.5)``
     is the same formula as ``17.67 * t / (t + 243.5)``.
     """
     env = _outside(func, numbers or {}) | _assignments(func)
     norm = _Norm(env, known)
-    for node in ast.walk(func):
-        if isinstance(node, (ast.BinOp, ast.Call, ast.UnaryOp)):
-            norm(node)
+    for place in places or [func]:
+        for node in ast.walk(place):
+            if isinstance(node, (ast.BinOp, ast.Call, ast.UnaryOp)):
+                norm(node)
     return norm.found
 
 
 def _size(text: str) -> int:
-    return text.count("(")
+    """The number of operations. The minus of ``m**-3`` belongs to the number."""
+    return text.count("(") - len(re.findall(r"neg\((?=\d)", text))
 
 
 def _telling(text: str, min_size: int) -> bool:
@@ -257,7 +261,8 @@ def code_formulas(code: dict[str, ast.AST], numbers: dict[str, dict[str, ast.exp
     ``code`` maps names to function definitions, ``numbers`` maps the same names to the named numbers of their files.
     """
     outside = numbers or {}
-    wanted = {name: (formulas(func, None, outside.get(name)), constants(func, outside.get(name))) for name, func in code.items()}
+    # Only the lines of the function count, not its decorators and type hints: those often hold units such as ``u.m**-3``.
+    wanted = {name: (formulas(func, None, outside.get(name), getattr(func, "body", None)), constants(func, outside.get(name))) for name, func in code.items()}
     return {name: pair for name, pair in wanted.items() if pair[0]}
 
 

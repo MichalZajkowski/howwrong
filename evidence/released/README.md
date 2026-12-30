@@ -42,4 +42,6 @@ pvlib was tested without its optional dependency numba and without the tests in 
 
 One later change made the search for tests that repeat a formula faster. We compared both versions on 62 test files of five of these packages and found the same lists.
 
+Another change on 30 December 2026 stopped counting the minus of a negative power as an operation, and left out units in decorators and type hints. On the tests of six packages (3,283 tests) two matches are gone, both in fluids (`dP_demister_wet_ElDessouky` and `separation_demister_ElDessouky`), because only one operation agreed. The pages here still list them.
+
 **One file was rebuilt.** The archive of pythermalcomfort on PyPI does not contain the reference file that `test_jos3_class` reads. Without it the test cannot run and many parts of the JOS-3 model look unprotected although the project does test them. `make_jos3_reference.py` writes the file again from the released code.

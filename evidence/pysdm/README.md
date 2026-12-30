@@ -2,7 +2,7 @@
 
 [PySDM](https://github.com/open-atmos/PySDM) simulates the droplets of a cloud. It was measured here because its formulas sit in small functions with a source next to each, and because its tests are unusually thorough: 1,671 unit tests that pass, a check of units, and longer tests that repeat published results.
 
-The maintainers were told about the heating formula by e-mail on 30 December 2026. If they find a mistake on this page, it will be corrected here.
+The maintainers were told about the heating formula by e-mail on 30 December 2026. Two hours later they opened [pull request 2034](https://github.com/open-atmos/PySDM/pull/2034). It takes the factor out, repairs `test_energy_conservation` and the comparison with pyrcel (both described below), and adds checks of the units. This page describes version 3.2.0, before that correction. If somebody finds a mistake here, it will be corrected.
 
 ## The heating formula
 

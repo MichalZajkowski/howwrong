@@ -1,9 +1,9 @@
-# Calculates the numbers of the experiment again from the stored answers and test results. Asks no AI model.
+# Calculates the numbers of both experiments again from the stored answers and test results. Asks no AI model.
 name: numbers
 on:
   push:
     branches: [main]
-    paths: ["evidence/pilot2/**", ".github/workflows/numbers.yml"]
+    paths: ["evidence/pilot2/**", "evidence/pilot3/**", ".github/workflows/numbers.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,7 +25,18 @@ jobs:
           ANSWERS=answers_real PLANFILE=none.json python real_results.py | grep -v "^{" > again_real.txt
           same() { if diff "$1" "$2" > /dev/null; then echo "the same as in $2"; else echo "DIFFERENT from $2"; fi; }
           {
-            echo "## The experiment, calculated again: $(same again.txt final.txt)"; echo; echo '```'; head -60 again.txt; echo '```'
+            echo "## Experiment 1, calculated again: $(same again.txt final.txt)"; echo; echo '```'; head -60 again.txt; echo '```'
             echo "## The six published mistakes, calculated again: $(same again_real.txt real_results.txt)"; echo; echo '```'; cat again_real.txt; echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           diff -q again.txt final.txt && diff -q again_real.txt real_results.txt
+      - name: Calculate and compare experiment 2
+        working-directory: evidence/pilot3
+        run: |
+          python -m zipfile -e data.zip .
+          cp results.json published.json
+          python results.py > again.txt
+          if cmp -s results.json published.json; then verdict="the same as in results.json"; else verdict="DIFFERENT from results.json"; fi
+          {
+            echo "## Experiment 2, calculated again: $verdict"; echo; echo '```'; cat again.txt; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          cmp results.json published.json

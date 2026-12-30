@@ -7,6 +7,7 @@ Everything here was made on 29 and 30 December 2026. Numbers come from the files
 | Folder | Question |
 |---|---|
 | [`pilot2`](pilot2) | Does the instruction change what an AI agent hands over? 36 functions with one planted mistake each, four models. `PLAN.md` was written before the first run, and its last sections say what was changed later and why. |
+| [`pilot3`](pilot3) | Does an agent keep the order when it can open every file? The same functions and mistakes in an ordinary repository, two models, 288 runs. `PLAN.md` was written before the first run. |
 | [`wild`](wild) | Does published code do what its description says? 135 functions from eight packages, without planted mistakes. |
 | [`released`](released) | How large an error would the tests of released packages miss? The pages printed by `howwrong check`, and a comparison for two functions of pyet. |
 | [`audit`](audit) | What do research packages tell AI agents about tests? 168 packages. |

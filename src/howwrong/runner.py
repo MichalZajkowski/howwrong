@@ -274,12 +274,14 @@ class Check:
             return {f["test"] for run in runs for f in run["failures"]} & set(passing)
 
         shaky = failed(runs)
+        lost = {t for run in runs if run["status"] == "done" for t in passing if t not in run["tests"]}  # pytest gave them another name this time
         if shaky and copies > 1:
             alone = failed([self.bench.run({"watch": [], "select": sorted(shaky)}, self._files(sorted(shaky)), stop=False)])
             self.clashing = shaky - alone
             shaky = alone
             if self.clashing:
                 self.say(f"{len(self.clashing)} tests fail when two copies run at once. Runs that need them will take turns.")
+        shaky |= lost
         self.unsteady = sorted(shaky)
         for result in self.functions.values():
             result.tests = [t for t in result.tests if t not in shaky]

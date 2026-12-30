@@ -157,3 +157,19 @@ def test_which_functions_a_test_is_about():
                 assert pkg.second(2) == 3
     ''')
     assert mentioned_functions(tests, {"first", "second", "third"}) == {"test_a": {"first"}, "test_b": {"second"}}
+
+
+def test_units_in_decorators_and_type_hints_are_not_a_formula():
+    code = ast.parse(dedent('''
+        @validate(density={"unit": u.m**-3})
+        def debye(density: u.Quantity[u.m**-3], temperature) -> u.Quantity[u.m**-3]:
+            return sqrt(8.854e-12 * temperature / density)
+    ''')).body[0]
+    known = code_formulas({"debye": code})
+    assert not repeated_formulas("def test_units():\n    assert debye(5e19 * u.m**-3, 3).unit == u.m\n", known)
+    assert repeated_formulas("def test_copy():\n    assert debye(5e19, 3) == sqrt(8.854e-12 * 3 / 5e19)\n", known)
+
+
+def test_a_negative_power_of_one_unit_is_one_operation():
+    known = code_formulas({"f": ast.parse("def f(n):\n    return n / u.m**-3\n").body[0]})
+    assert "pow(v,neg(3))" not in known.get("f", ({}, {}))[0]

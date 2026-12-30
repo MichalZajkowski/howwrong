@@ -1,0 +1,422 @@
+{
+ "tests_passing": 4939,
+ "tests_failing_before_any_change": [
+  "pytests/test_ct.py::TestCT2D::test_adjointess",
+  "pytests/test_ct.py::TestCT2D::test_basic",
+  "pytests/test_ct.py::TestCT2D::test_non_astra_native_dtype",
+  "pytests/test_ct.py::TestCT2D::test_non_contiguous_input",
+  "pytests/test_describe.py::test_describe",
+  "pytests/test_jaxoperator.py::test_JaxOperator",
+  "pytests/test_jaxoperator.py::test_JaxOperator_batch",
+  "pytests/test_pytensoroperator.py::test_PyTensorOperator",
+  "pytests/test_pytensoroperator.py::test_PyTensorOperator_nd",
+  "pytests/test_sparsity.py::test_SPGL1",
+  "pytests/test_twoway.py::test_acwave2d",
+  "pytests/test_udct.py::test_UDCT2D",
+  "pytests/test_udct.py::test_UDCT3D"
+ ],
+ "operators": {
+  "pylops.avo.avo:AVOLinearModelling": {
+   "answer": "noticed",
+   "tests": 120,
+   "first": "pytests/test_prestack.py::test_PrestackInversion_l1_explicit_chained[0.1-par0]"
+  },
+  "pylops.basicoperators.block:_Block": {
+   "answer": "noticed",
+   "tests": 31,
+   "first": "pytests/test_marchenko.py::test_Marchenko_freq[float32-par0]"
+  },
+  "pylops.basicoperators.causalintegration:CausalIntegration": {
+   "answer": "noticed",
+   "tests": 144,
+   "first": "pytests/test_causalintegration.py::test_CausalIntegration1d[False-half-par0]"
+  },
+  "pylops.basicoperators.conj:Conj": {
+   "answer": "noticed",
+   "tests": 8,
+   "first": "pytests/test_basicoperators.py::test_Conj[par0]"
+  },
+  "pylops.basicoperators.diagonal:Diagonal": {
+   "answer": "noticed",
+   "tests": 302,
+   "first": "pytests/test_derivative.py::test_SecondDirectionalDerivative_verticalderivative[float32-par0]"
+  },
+  "pylops.basicoperators.directionalderivative:FirstDirectionalDerivative": {
+   "answer": "noticed",
+   "tests": 80,
+   "first": "pytests/test_derivative.py::test_SecondDirectionalDerivative_verticalderivative[float32-par0]"
+  },
+  "pylops.basicoperators.directionalderivative:SecondDirectionalDerivative": {
+   "answer": "noticed",
+   "tests": 32,
+   "first": "pytests/test_derivative.py::test_SecondDirectionalDerivative_verticalderivative[float32-par0]"
+  },
+  "pylops.basicoperators.firstderivative:FirstDerivative": {
+   "answer": "noticed",
+   "tests": 427,
+   "first": "pytests/test_causalintegration.py::test_CausalIntegration1d[False-half-par0]"
+  },
+  "pylops.basicoperators.flip:Flip": {
+   "answer": "noticed",
+   "tests": 48,
+   "first": "pytests/test_basicoperators.py::test_Flip1D[par0]"
+  },
+  "pylops.basicoperators.functionoperator:FunctionOperator": {
+   "answer": "noticed",
+   "tests": 47,
+   "first": "pytests/test_functionoperator.py::test_FunctionOperator[par0]"
+  },
+  "pylops.basicoperators.gradient:Gradient": {
+   "answer": "noticed",
+   "tests": 128,
+   "first": "pytests/test_derivative.py::test_SecondDirectionalDerivative_verticalderivative[float32-par0]"
+  },
+  "pylops.basicoperators.identity:Identity": {
+   "answer": "noticed",
+   "tests": 223,
+   "first": "pytests/test_basicoperators.py::test_Identity_inplace[par0]"
+  },
+  "pylops.basicoperators.imag:Imag": {
+   "answer": "noticed",
+   "tests": 2,
+   "first": "pytests/test_basicoperators.py::test_Imag[par0]"
+  },
+  "pylops.basicoperators.kronecker:Kronecker": {
+   "answer": "noticed",
+   "tests": 22,
+   "first": "pytests/test_kronecker.py::test_Kroneker[par0]"
+  },
+  "pylops.basicoperators.laplacian:Laplacian": {
+   "answer": "not noticed",
+   "tests": 66,
+   "tests_with_a_changed_result": 50,
+   "example": "pytests/test_derivative.py::test_Laplacian[float32-par0]"
+  },
+  "pylops.basicoperators.matrixmult:MatrixMult": {
+   "answer": "noticed",
+   "tests": 1198,
+   "first": "pytests/test_combine.py::test_BlockDiag_rlinear[par0]"
+  },
+  "pylops.basicoperators.memoizeoperator:MemoizeOperator": {
+   "answer": "noticed",
+   "tests": 20,
+   "first": "pytests/test_memoizeoperator.py::test_memoize_evals[False-par0]"
+  },
+  "pylops.basicoperators.pad:Pad": {
+   "answer": "noticed",
+   "tests": 202,
+   "first": "pytests/test_dwts.py::test_DWT2D_2dsignal[par0]"
+  },
+  "pylops.basicoperators.real:Real": {
+   "answer": "noticed",
+   "tests": 14,
+   "first": "pytests/test_basicoperators.py::test_Real[par0]"
+  },
+  "pylops.basicoperators.regression:Regression": {
+   "answer": "not noticed",
+   "tests": 32,
+   "tests_with_a_changed_result": 32,
+   "example": "pytests/test_basicoperators.py::test_LinearRegression[float64-par0]"
+  },
+  "pylops.basicoperators.restriction:Restriction": {
+   "answer": "noticed",
+   "tests": 96,
+   "first": "pytests/test_interpolation.py::test_Interp_1dsignal[float32-linear - complex]"
+  },
+  "pylops.basicoperators.roll:Roll": {
+   "answer": "noticed",
+   "tests": 61,
+   "first": "pytests/test_basicoperators.py::test_Roll1D[par0]"
+  },
+  "pylops.basicoperators.secondderivative:SecondDerivative": {
+   "answer": "noticed",
+   "tests": 160,
+   "first": "pytests/test_derivative.py::test_SecondDerivative_centered[float32-par0]"
+  },
+  "pylops.basicoperators.spread:Spread": {
+   "answer": "noticed",
+   "tests": 35,
+   "first": "pytests/test_radon.py::test_Radon2D[float32-par5]"
+  },
+  "pylops.basicoperators.sum:Sum": {
+   "answer": "noticed",
+   "tests": 125,
+   "first": "pytests/test_derivative.py::test_SecondDirectionalDerivative_verticalderivative[float32-par0]"
+  },
+  "pylops.basicoperators.symmetrize:Symmetrize": {
+   "answer": "not noticed",
+   "tests": 52,
+   "tests_with_a_changed_result": 48,
+   "example": "pytests/test_basicoperators.py::test_Symmetrize1D[par0]"
+  },
+  "pylops.basicoperators.tocupy:ToCupy": {
+   "answer": "noticed",
+   "tests": 8,
+   "first": "pytests/test_basicoperators.py::test_ToCupy[par0]"
+  },
+  "pylops.basicoperators.transpose:Transpose": {
+   "answer": "noticed",
+   "tests": 52,
+   "first": "pytests/test_interpolation.py::test_Interp_2dsignal[float32-sinc - complex]"
+  },
+  "pylops.basicoperators.zero:Zero": {
+   "answer": "no effect",
+   "tests": 8
+  },
+  "pylops.linearoperator:_AdjointLinearOperator": {
+   "answer": "noticed",
+   "tests": 3451,
+   "first": "pytests/test_basicoperators.py::test_Conj[par0]"
+  },
+  "pylops.linearoperator:_ColumnLinearOperator": {
+   "answer": "noticed",
+   "tests": 38,
+   "first": "pytests/test_linearoperator.py::test_apply_columns_explicit[par0]"
+  },
+  "pylops.linearoperator:_ConjLinearOperator": {
+   "answer": "noticed",
+   "tests": 17,
+   "first": "pytests/test_linearoperator.py::test_conj[par0]"
+  },
+  "pylops.linearoperator:_PowerLinearOperator": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.linearoperator:_ProductLinearOperator": {
+   "answer": "noticed",
+   "tests": 931,
+   "first": "pytests/test_derivative.py::test_SecondDirectionalDerivative_verticalderivative[float32-par0]"
+  },
+  "pylops.linearoperator:_RealImagLinearOperator": {
+   "answer": "noticed",
+   "tests": 6,
+   "first": "pytests/test_linearoperator.py::test_realimag[par0]"
+  },
+  "pylops.linearoperator:_ScaledLinearOperator": {
+   "answer": "noticed",
+   "tests": 290,
+   "first": "pytests/test_ffts.py::test_scalar_division[2-FFT-fftw]"
+  },
+  "pylops.linearoperator:_SumLinearOperator": {
+   "answer": "noticed",
+   "tests": 132,
+   "first": "pytests/test_interpolation.py::test_Interp_1dsignal[float32-linear - complex]"
+  },
+  "pylops.linearoperator:_TransposedLinearOperator": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.medical.ct:CT2D": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.medical.mri:MRI2D": {
+   "answer": "not noticed",
+   "tests": 48,
+   "tests_with_a_changed_result": 48,
+   "example": "pytests/test_mri.py::test_MRI2D_mask_array[complex128-par0]"
+  },
+  "pylops.multioperator:MultiOperator": {
+   "answer": "noticed",
+   "tests": 413,
+   "first": "pytests/test_combine.py::test_BlockDiag_rlinear[par0]"
+  },
+  "pylops.signalprocessing._baseffts:_BaseFFT": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing._baseffts:_BaseFFTND": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing.bilinear:Bilinear": {
+   "answer": "noticed",
+   "tests": 20,
+   "first": "pytests/test_interpolation.py::test_Bilinear_2dsignal[float32-nearest - real]"
+  },
+  "pylops.signalprocessing.chirpradon2d:ChirpRadon2D": {
+   "answer": "not noticed",
+   "tests": 4,
+   "tests_with_a_changed_result": 4,
+   "example": "pytests/test_chirpradon.py::test_ChirpRadon2D[float32-par0]"
+  },
+  "pylops.signalprocessing.chirpradon3d:ChirpRadon3D": {
+   "answer": "not noticed",
+   "tests": 8,
+   "tests_with_a_changed_result": 8,
+   "example": "pytests/test_chirpradon.py::test_ChirpRadon3D[float32-par0]"
+  },
+  "pylops.signalprocessing.convolve1d:Convolve1D": {
+   "answer": "noticed",
+   "tests": 557,
+   "first": "pytests/test_nonstatconvolve.py::test_StationaryConvolve1D[par0]"
+  },
+  "pylops.signalprocessing.convolve1d:_Convolve1Dlong": {
+   "answer": "not noticed",
+   "tests": 180,
+   "tests_with_a_changed_result": 180,
+   "example": "pytests/test_convolve.py::test_Convolve1D_1d[long-None-complex128-par0]"
+  },
+  "pylops.signalprocessing.convolve1d:_Convolve1Dshort": {
+   "answer": "noticed",
+   "tests": 377,
+   "first": "pytests/test_nonstatconvolve.py::test_StationaryConvolve1D[par0]"
+  },
+  "pylops.signalprocessing.convolvend:ConvolveND": {
+   "answer": "noticed",
+   "tests": 62,
+   "first": "pytests/test_downsample.py::test_Downsample2D_scipy[par0]"
+  },
+  "pylops.signalprocessing.dct:DCT": {
+   "answer": "noticed",
+   "tests": 140,
+   "first": "pytests/test_dct.py::test_DCT1D[1-float32-par0]"
+  },
+  "pylops.signalprocessing.downsample2d:Downsample2D": {
+   "answer": "noticed",
+   "tests": 12,
+   "first": "pytests/test_downsample.py::test_Downsample2D_scipy[par0]"
+  },
+  "pylops.signalprocessing.dtcwt:DTCWT": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing.dwt2d:DWT2D": {
+   "answer": "noticed",
+   "tests": 16,
+   "first": "pytests/test_dwts.py::test_DWT2D_2dsignal[par0]"
+  },
+  "pylops.signalprocessing.dwt:DWT": {
+   "answer": "noticed",
+   "tests": 24,
+   "first": "pytests/test_dwts.py::test_DWT_1dsignal[par0]"
+  },
+  "pylops.signalprocessing.dwtnd:DWTND": {
+   "answer": "noticed",
+   "tests": 24,
+   "first": "pytests/test_dwts.py::test_DWTND_3dsignal[par0]"
+  },
+  "pylops.signalprocessing.fft2d:_FFT2D_mklfft": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing.fft2d:_FFT2D_numpy": {
+   "answer": "noticed",
+   "tests": 425,
+   "first": "pytests/test_ffts.py::test_FFT2D[par0]"
+  },
+  "pylops.signalprocessing.fft2d:_FFT2D_scipy": {
+   "answer": "noticed",
+   "tests": 386,
+   "first": "pytests/test_ffts.py::test_FFT2D_random_complex[par1000]"
+  },
+  "pylops.signalprocessing.fft:_FFT_fftw": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing.fft:_FFT_mklfft": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing.fft:_FFT_numpy": {
+   "answer": "noticed",
+   "tests": 544,
+   "first": "pytests/test_ffts.py::test_FFT_1dsignal[par0]"
+  },
+  "pylops.signalprocessing.fft:_FFT_scipy": {
+   "answer": "noticed",
+   "tests": 117,
+   "first": "pytests/test_ffts.py::test_FFT_random_complex[par102]"
+  },
+  "pylops.signalprocessing.fftnd:_FFTND_mklfft": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.signalprocessing.fftnd:_FFTND_numpy": {
+   "answer": "noticed",
+   "tests": 24,
+   "first": "pytests/test_ffts.py::test_FFTND_random_complex[par0]"
+  },
+  "pylops.signalprocessing.fftnd:_FFTND_scipy": {
+   "answer": "noticed",
+   "tests": 59,
+   "first": "pytests/test_ffts.py::test_FFT3D[par0]"
+  },
+  "pylops.signalprocessing.fredholm1:Fredholm1": {
+   "answer": "noticed",
+   "tests": 53,
+   "first": "pytests/test_marchenko.py::test_Marchenko_freq[float32-par0]"
+  },
+  "pylops.signalprocessing.interpspline:InterpCubicSpline": {
+   "answer": "noticed",
+   "tests": 56,
+   "first": "pytests/test_interpolation_spline.py::test_natural_cubic_spline_against_scipy[decimation--1-complex]"
+  },
+  "pylops.signalprocessing.nonstatconvolve1d:NonStationaryConvolve1D": {
+   "answer": "noticed",
+   "tests": 5,
+   "first": "pytests/test_nonstatconvolve.py::test_NonStationaryConvolve1D[float32-par0]"
+  },
+  "pylops.signalprocessing.nonstatconvolve1d:NonStationaryFilters1D": {
+   "answer": "not noticed",
+   "tests": 2,
+   "tests_with_a_changed_result": 2,
+   "example": "pytests/test_nonstatconvolve.py::test_NonStationaryFilters1D[float32-par0]"
+  },
+  "pylops.signalprocessing.nonstatconvolve2d:NonStationaryConvolve2D": {
+   "answer": "noticed",
+   "tests": 3,
+   "first": "pytests/test_nonstatconvolve.py::test_StationaryConvolve2D[par0]"
+  },
+  "pylops.signalprocessing.nonstatconvolve2d:NonStationaryFilters2D": {
+   "answer": "not noticed",
+   "tests": 2,
+   "tests_with_a_changed_result": 2,
+   "example": "pytests/test_nonstatconvolve.py::test_NonStationaryFilters2D[float32-par0]"
+  },
+  "pylops.signalprocessing.nonstatconvolve3d:NonStationaryConvolve3D": {
+   "answer": "noticed",
+   "tests": 3,
+   "first": "pytests/test_nonstatconvolve.py::test_StationaryConvolve3D[par0]"
+  },
+  "pylops.signalprocessing.pwd2d:PWSmoother2D": {
+   "answer": "noticed",
+   "tests": 4,
+   "first": "pytests/test_pwd.py::test_PWSmoother2D[float32-par0]"
+  },
+  "pylops.signalprocessing.pwd2d:PWSprayer2D": {
+   "answer": "not noticed",
+   "tests": 8,
+   "tests_with_a_changed_result": 8,
+   "example": "pytests/test_pwd.py::test_PWSmoother2D[float32-par0]"
+  },
+  "pylops.signalprocessing.seislet:Seislet": {
+   "answer": "noticed",
+   "tests": 12,
+   "first": "pytests/test_seislet.py::test_Seislet[haar-float32-par0]"
+  },
+  "pylops.signalprocessing.swt2d:SWT2D": {
+   "answer": "noticed",
+   "tests": 28,
+   "first": "pytests/test_swts.py::test_SWT2D_2dsignal[par0]"
+  },
+  "pylops.signalprocessing.swt:SWT": {
+   "answer": "noticed",
+   "tests": 36,
+   "first": "pytests/test_swts.py::test_SWT_1dsignal[par0]"
+  },
+  "pylops.signalprocessing.swtnd:SWTND": {
+   "answer": "noticed",
+   "tests": 36,
+   "first": "pytests/test_swts.py::test_SWTND_3dsignal[par0]"
+  },
+  "pylops.signalprocessing.udct:UDCT": {
+   "answer": "no passing test uses both directions"
+  },
+  "pylops.waveeqprocessing.kirchhoff:Kirchhoff": {
+   "answer": "not noticed",
+   "tests": 18,
+   "tests_with_a_changed_result": 17,
+   "example": "pytests/test_kirchhoff.py::test_kirchhoff2d[float32-par0]"
+  },
+  "pylops.waveeqprocessing.oneway:_PhaseShift": {
+   "answer": "not noticed",
+   "tests": 30,
+   "tests_with_a_changed_result": 30,
+   "example": "pytests/test_oneway.py::test_Deghosting_2dsignal[par0]"
+  },
+  "pylops.waveeqprocessing.twoway:AcousticWave2D": {
+   "answer": "no passing test uses both directions"
+  }
+ }
+}

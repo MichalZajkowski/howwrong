@@ -28,15 +28,19 @@ One line for each number in the text, in the order of the text. "Repeat it" name
 | two quotes about AI and volunteer reviewers | policies of pyOpenSci and rOpenSci, read on 30 December 2026 | the links in the reference list |
 | twice the right value passes all three checks | the test template that PyLops gives to agents | `cases/pylops_checks.py`, `audit/README.md` |
 | at least 72, 27, 18, 14, three pull requests | merged in the eight weeks to 29 December 2026 in statsmodels, PyLops, pvlib, pythermalcomfort and pyet, changing both code and tests | `pulls/README.md` |
-| two of the 19, 0.1%, two new tests | the check on the two that add or change a formula | `agent-prs/README.md` |
+| two of the 19, 0.1%, two new tests, 0.31 t + 17.8 | the check on the two that add or change a formula | `agent-prs/README.md` |
 | six packages, 1,327 functions, 48 | smallest error that the tests notice | `released/README.md` |
 | five of 49 | pyet functions whose results could double | `released/pyet.md` |
-| a quarter and a third too low | two pyet functions against the published equations, one made-up year of weather | `released/pyet_year.py` |
-| 12 of 63 operators, zeros since October 2020 | PyLops operators doubled in both directions with every test green, and two tests whose input is zero everywhere | `pylops/README.md`, `pylops/double_both.py`, `pylops/zero_input.py` |
+| two of these five differ from the published equations | pyet, two functions against the published equations; in a made-up year of weather they come out a quarter and a third too low | `released/pyet_year.py` |
+| 12 of 63 operators | PyLops operators doubled in both directions with every test green; two of these tests have an input that is zero everywhere | `pylops/README.md`, `pylops/double_both.py`, `pylops/zero_input.py` |
 | more than 1,600 unit tests | PySDM 3.2.0: 1,671 pass in the mode that the check needs | `pysdm/README.md`, `pysdm/measure.sh` |
 | all 195 releases since July 2021 | PySDM, the density in the heating formula | `pysdm/heating/releases.py` |
-| 10% too much, 46% too little | PySDM, rise of the potential temperature in a parcel that starts at 1000 hPa and at 400 hPa, against the first law | `pysdm/heating/first_law.py` |
+| 10% too much, 46% too little | PySDM, rise of the potential temperature in a parcel that starts at 1000 hPa and at 400 hPa (about 7 km up), against the first law | `pysdm/heating/first_law.py` |
+| a parcel of air with the first law only | the same amount of water with the corrected formula, not with the released one | `pysdm/heating/adiabat.py` without PySDM, `pysdm/heating/two_examples.py` with it |
 | a temperature compared with itself | PySDM, `test_energy_conservation` | `pysdm/heating/energy_test.py` |
 | 15 of 18 | mutmut on the demo package | `cases/README.md` |
+| less than USD 10 | AI fees of the experiment: USD 7.5 in the published answers, USD 8.1 with the trial runs | the field `cost` in `pilot2/data.zip` |
+| 300 repositories | from the cited study | [SCAM 2026](https://azaidman.github.io/publications/ardicSCAM2026.pdf) |
+| 500 CI runs in ten projects | another project of the applicant | [oss-ci-machine-time](https://github.com/MichalZajkowski/oss-ci-machine-time) |
 | about 2,000 lines | size of the check | `cat src/howwrong/*.py | wc -l` |
 | 70% against 6% on 60 mistakes | trial by the author of Second Witness | [its README](https://github.com/KarimHassan/second-witness) |

@@ -1,6 +1,6 @@
 # PySDM: a formula that is wrong in every release, and why no test sees it
 
-[PySDM](https://github.com/open-atmos/PySDM) simulates the droplets of a cloud. It was measured here because its formulas sit in small functions with a source next to each, and because its tests are unusually thorough: 1,671 unit tests that pass, a check of units, and smoke tests that repeat published results.
+[PySDM](https://github.com/open-atmos/PySDM) simulates the droplets of a cloud. It was measured here because its formulas sit in small functions with a source next to each, and because its tests are unusually thorough: 1,671 unit tests that pass, a check of units, and longer tests that repeat published results.
 
 The maintainers were told about the heating formula by e-mail on 30 December 2026. If they find a mistake on this page, it will be corrected here.
 
@@ -40,6 +40,28 @@ One line would have found it: a test that `dthd_dt` returns K/s, like the checks
 
 This does not explain the difference from pyrcel that the project discusses in [issue 1246](https://github.com/open-atmos/PySDM/issues/1246). With the corrected formula the supersaturation at 250 m changes only from 0.167% to 0.163%, and pyrcel gives 0.139%.
 
+## What the longer tests say about the correction
+
+PySDM also has longer tests that repeat published results. I ran the ones with parcels, with boxes and with one- and two-dimensional flows. With the released formula all 640 checks end as the project expects. **With the corrected formula 26 of them fail, in nine files**, so a correction needs work there too. They do not speak against it:
+
+- **Kreidenweis et al. (2003), liquid water 1,200 m above cloud base.** This amount follows from the first law alone, so it can be calculated without PySDM ([`heating/adiabat.py`](heating/adiabat.py)):
+
+  | g/kg | g = 9.81 m/s² | g = 10 m/s², as the example sets it |
+  |---|---:|---:|
+  | Without PySDM | 2.20 | 2.24 |
+  | PySDM, corrected | 2.20 | 2.24 |
+  | PySDM, released | 2.10 | 2.14 |
+
+  The paper has 2.17, and the test allows 2%. The released formula passes only with g = 10, the corrected one only with g = 9.81.
+- **Abade and Albuquerque (2024), vapour at 3,013 m.** Without PySDM 0.44 g/kg (0.435 to 0.436), corrected 0.438, released 0.448. The test expects 0.45. This number cannot be read from the paper, because the example uses other updrafts than the paper, as its notebook says. Eight checks of this kind fail.
+- **Jensen and Nugent (2017), table 4.** Eight checks fail on the width of the droplet spectrum. At 250 m the paper has 0.41 µm, the released formula gives 0.34 and the corrected one 0.32, and the test allows 20%. The mean radius at 300 m comes closer to the paper: 9.77 µm there, 9.61 released, 9.82 corrected.
+- **The seeding example.** Two checks expect more rain, and earlier rain, with seeding than without it. This example has 100 simulated droplets and one fixed random number. With the released formula seeding gives more rain for 19 of 20 random numbers, with the corrected one for 8 of 19 (one run stopped, because a drop outgrew a table). So here the effect itself depends on the formula.
+- **The rest** is at the edge of a limit, for example a supersaturation of 1.32% where the test allows 1.3%. Two of them are checks that were expected to fail and now pass.
+
+Left out: `test_fig_s2` after Lowe et al. (2019) and `test_few_steps` after Shipway and Hill (2012), which need more than ten minutes here, and two tests that fail here with both formulas: `test_few_steps` of `deJong_Azimi`, where a drop outgrows a table, and one check of a type in `test_settings` after Shipway and Hill.
+
+[`heating/two_examples.py`](heating/two_examples.py) repeats the first two cases with both formulas.
+
 ## All formulas
 
 The unit tests call 213 formulas. [`measure.sh`](measure.sh) doubles one of them at a time in memory and runs the tests that call it.
@@ -50,6 +72,6 @@ The unit tests call 213 formulas. [`measure.sh`](measure.sh) doubles one of them
 | every unit test passes | 63 |
 | the result is 0 or true/false in the tests, so doubling changes nothing | 8 |
 
-Each formula is in [`formulas.csv`](formulas.csv). **This is only about the unit tests.** Many of the 63 are used in the smoke tests, which were not part of this count, and for some, such as small helpers, a wrong result would show at once in use. A formula on the list is not wrong. It is one where a unit test would not tell.
+Each formula is in [`formulas.csv`](formulas.csv). **This is only about the unit tests.** Many of the 63 are used in the longer tests, which were not part of this count, and for some, such as small helpers, a wrong result would show at once in use. A formula on the list is not wrong. It is one where a unit test would not tell.
 
 The tests ran without compilation (`NUMBA_DISABLE_JIT=1`), so that a result can be changed. Five unit tests fail in this mode and were left out.

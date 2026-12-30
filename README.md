@@ -88,6 +88,8 @@ The page appears in the summary of the job. Nothing leaves your runner.
 | Tests with the code's own formula | Found by comparing expressions. Names, order of terms and helper variables do not matter, and a named number such as `SLOPE = 0.31` counts as that number. A formula that is rearranged or spread over several functions is not found. |
 | 25% rule in `compare` | A single failing test is usually a mistake in the test. When a quarter or more of the tests written from the description fail, a person should look at the code. |
 
+**Before you report a finding to a project that is not yours**, confirm it by hand: is the function meant for users, does the wrong value matter, and what does the published source say? `howwrong` is made for your own pull requests. A list of findings that nobody asked for costs other people's time.
+
 ## Limits
 
 - It shows what the tests would miss. It does not show that the code is right.

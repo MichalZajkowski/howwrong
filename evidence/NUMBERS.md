@@ -16,11 +16,11 @@ One line for each number in the text, in the order of the text. "Repeat it" name
 | a temperature compared with itself | PySDM, `test_energy_conservation` | `pysdm/heating/energy_test.py` |
 | two hours later | e-mail to the maintainers at 10:04, their correction at 12:00 (Warsaw time), 30 December 2026 | [pull request 2034](https://github.com/open-atmos/PySDM/pull/2034) |
 | two quotes of the maintainers of PySDM | their public comment of 30 December 2026 | [pull request 2034](https://github.com/open-atmos/PySDM/pull/2034#issuecomment-8234182917) |
+| 12 of 63 operators | PyLops 2.9.0, the result of one operator at a time made twice too large, in both directions: a test fails for 51 operators, every test stays green for 12 | `pylops/README.md` |
 | two quotes of the author of PyLops | an e-mail to the applicant of 30 December 2026, quoted with permission | not public |
 | six packages, 1,327 functions, 48 | smallest error that the tests notice | `released/README.md` |
 | five of 49 | pyet functions whose results could double | `released/pyet.md` |
 | 26% and 34% too low | pyet, `fao_24` and `kimberly_penman` against the published equations, in a made-up year of weather | `released/pyet_year.py` |
-| one test that repeats a formula | pyet, `test_et_fao56` and `pm_fao56`: only the mean of two temperatures, so harmless | `released/pyet.md` |
 | two quotes about AI and volunteer reviewers | policies of pyOpenSci and rOpenSci, read on 30 December 2026 | the links in the reference list |
 | 168 packages, 22, four | instructions for AI agents | `audit/audit.py`, `audit/packages.json` |
 | quote from PlasmaPy | a line that pull request 3505 added to its AGENTS.md on 29 December 2026 | [pull request 3505](https://github.com/PlasmaPy/PlasmaPy/pull/3505) |
@@ -44,7 +44,6 @@ One line for each number in the text, in the order of the text. "Repeat it" name
 | less than USD 10 | AI fees: USD 8.1 for experiment 1 with its trial runs, USD 1.3 for experiment 2 | the field `cost` in `pilot2/data.zip` and `pilot3/data.zip` |
 | 500 CI runs in ten projects | another project of the applicant | [oss-ci-machine-time](https://github.com/MichalZajkowski/oss-ci-machine-time) |
 | two quotes of the maintainers of pyet | issue 107, opened on 12 December 2026, read on 30 December 2026 | [issue 107](https://github.com/pyet-org/pyet/issues/107) |
-| 19 pull requests of an agent | open in pythermalcomfort on 30 December 2026 with the label "ai: unreviewed" | `pulls/README.md` |
 | 55 pull requests, 26, 18 and 11 per project | merged in the eight weeks to 29 December 2026 in PyLops, pvlib and pythermalcomfort, changing both code and tests, without four releases that collect the others | `corrected/pulls.json`, the list in `pulls/README.md` |
 | thirteen corrected results, two to nine years | read in the 55 pull requests, repeated on the old code, dated with the old releases | `corrected/wrong_results.py`, `corrected/since_when.py` |
 | 387 instead of 159 W/m² | pvlib, `gti_dirint`, a south-facing roof on a June evening, before and after pull request 3028 | `corrected/wrong_results.py` |

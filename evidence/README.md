@@ -10,4 +10,9 @@ Everything here was made on 29 and 30 December 2026. Numbers come from the files
 | [`wild`](wild) | Does published code do what its description says? 135 functions from eight packages, without planted mistakes. |
 | [`released`](released) | How large an error would the tests of released packages miss? The pages printed by `howwrong check`, and a comparison for two functions of pyet. |
 | [`audit`](audit) | What do research packages tell AI agents about tests? 168 packages. |
-| [`cases`](cases) | Three mistakes that green tests confirmed: since when, and how large? pythermalcomfort, MetPy and HydroErr. And mutmut on the demo package. |
+| [`cases`](cases) | Three mistakes that green tests confirmed: since when, and how large? pythermalcomfort, MetPy and HydroErr. A test template that accepts a wrong operator. And mutmut on the demo package. |
+| [`pylops`](pylops) | What can a dot test and an inversion not see? Every operator of PyLops doubled, forward and adjoint. |
+| [`agent-prs`](agent-prs) | What does the check say about two pull requests that an agent wrote? |
+| [`pulls`](pulls) | How many pull requests change both code and tests, and how many wait for a person? |
+
+[`NUMBERS.md`](NUMBERS.md) names the source of every number in the proposal.

@@ -17,7 +17,29 @@ This is an upper limit for the pilots, because not every change of code is a cha
 
 ## Pull requests that wait for a person
 
-pythermalcomfort lets an agent work through a list of approved issues, one pull request for each ([pull request 598](https://github.com/pythermalcomfort/pythermalcomfort/pull/598)). On 30 December 2026 at 02:01 UTC, 21 open pull requests of the project had the label "ai: unreviewed". The account `claude[bot]` had opened 19 of them since 18 December: 602 and 609 to 626.
+pythermalcomfort lets an agent work through a list of approved issues, one pull request for each ([pull request 598](https://github.com/pythermalcomfort/pythermalcomfort/pull/598)). On 30 December 2026 at 02:01 UTC, 21 open pull requests of the project had the label "ai: unreviewed". The account `claude[bot]` had opened 19 of them since 18 December: 602 and 609 to 626. The numbers were the same at 02:52 UTC. Going by the titles, twelve change documentation and two, 623 and 626, add or change a formula.
+
+| Pull request | Title |
+|---|---|
+| 626 | feat(environment): add mean_radiant_tmp_surfaces, mean radiant temperature from surface temperatures and view factors |
+| 625 | feat(inputs): raise for infinite and impossible inputs, return NaN for NaN in every model |
+| 624 | fix(operative_tmp): raise ValueError for a negative air speed under both standards |
+| 623 | fix(adaptive_ashrae): apply the cooling effect only where the band's base upper limit is 25 °C or more |
+| 622 | docs(phs): explain what a_p and f_r mean and what their defaults assume |
+| 621 | docs(two_nodes_gagge): say that the model simulates a fixed 1-hour exposure and does not check convergence |
+| 620 | docs(heat_index_lu): say why stress_category is None |
+| 619 | docs(pet_steady): say that met is work metabolism added to basal metabolism |
+| 618 | docs(phs): say that both water-loss limits are identical under ISO 7933:2023 |
+| 617 | refactor(types): add a shared CategoricalOutput alias for categorical model outputs |
+| 616 | refactor(humidex, sports_heat_stress_risk): classify with _CategoryBins and register in _MODEL_REGIONS |
+| 615 | docs(heat_index_rothfusz): say how the function differs from the NWS procedure |
+| 614 | docs: cite the original sources and align scope statements with them |
+| 613 | docs: document calculate_ce, rounding, default units and raised errors |
+| 612 | docs(pmv_ppd_ashrae, solar_gain, wind_chill_temperature): restore what the sources say |
+| 611 | docs(phs): say that t_re can rise with air speed |
+| 610 | docs(at, utci, pet_steady): correct the AT definition, cite Steadman 1994 and Bröde 2012, and state the height of v |
+| 609 | fix(two_nodes_gagge): cap the SET and ET loops and return NaN when they do not converge |
+| 602 | docs: fix docstring errors in psy_ta_rh, pmv_athb, JOS3, clo_dynamic_iso and clo_total_insulation |
 
 ## The pull requests in the last column
 

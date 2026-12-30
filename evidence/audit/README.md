@@ -18,6 +18,8 @@ The four, in their own words:
 - **PyLops** (2.9.0, `.claude/skills/newop/SKILL.md`): "a forward check against an independently computed expected result".
 - **Clawpack** (5.15.0, `AGENTS.md`): "Methods come from cited literature, never from recalled code."
 
+**Even a careful instruction can go in a circle.** PyLops names two examples of an independent result: `Op.todense() @ x`, or the output of the original source. The second one is independent. The first is not, unless the operator brings its own `todense`: by default this method applies the same operator to the identity matrix, so the check compares the operator with itself. In 2.9.0 only `Diagonal` and `NonStationaryConvolve1D` bring their own. The template for the tests (`.claude/skills/newop/reference/test_template.py`) uses the first example, next to a dot test and an inversion. [`cases/pylops_checks.py`](../cases/pylops_checks.py) makes a running sum that is twice too large, forward and adjoint: it passes all three checks, and a comparison with `numpy.cumsum` fails at once. On 30 December 2026 both files were the same in the development version.
+
 ## All packages with instructions
 
 | Package | Files | Mentions tests | Says where values come from |

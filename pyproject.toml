@@ -9,7 +9,7 @@ description = "How wrong could your results be before a test notices?"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["pytest>=7"]
 keywords = ["testing", "research software", "scientific computing", "mutation testing", "pytest"]
 classifiers = [

@@ -36,7 +36,20 @@ python hydroerr_option.py
     replace_nan=0.0 and replace_inf=0.0   0.4   the value was replaced
 ```
 
-`history.py` downloads every release of a package into the folder `releases`, about 15 MB for each of the first two packages. `utci.py` needs the dependencies of pythermalcomfort, `metpy_melting.py` needs MetPy 1.7.1, `hydroerr_option.py` needs HydroErr 2.1.0.
+`history.py` downloads every release of a package into the folder `releases`, about 15 MB for each of the first two packages. `utci.py` needs the dependencies of pythermalcomfort, `metpy_melting.py` needs MetPy 1.7.1, `hydroerr_option.py` needs HydroErr 2.1.0, `pylops_checks.py` needs PyLops 2.9.0.
+
+## Three checks that an operator with twice the right value passes
+
+PyLops asks AI agents for good tests of every new operator. Its template for them (2.9.0, `.claude/skills/newop/reference/test_template.py`) has a dot test, a comparison with `Op.todense() @ x` and an inversion. Unless an operator brings its own `todense`, this matrix is calculated by the same operator, so all three checks compare the operator with itself. This is a remark about the template. The released operator in the script is right.
+
+```
+python pylops_checks.py
+    twice the right value
+      dot test                     passes
+      Op.todense() @ x             passes
+      inversion                    passes
+      running sum from NumPy       FAILS
+```
 
 ## The demo package with mutmut
 

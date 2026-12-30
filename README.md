@@ -85,13 +85,14 @@ The page appears in the summary of the job. Nothing leaves your runner.
 |---|---|
 | Smallest error noticed | The result was multiplied by 1.001, 1.01, 1.1 or 2 while the tests ran. Real numbers in floats, arrays, tables, containers and results with named fields are changed; counts, flags and text are not. |
 | Planted mistakes | One change in one formula at a time. "Changed a result and no test noticed" is the line to act on. |
-| Tests with the code's own formula | Found by comparing expressions. Names, order of terms and helper variables do not matter. |
+| Tests with the code's own formula | Found by comparing expressions. Names, order of terms and helper variables do not matter, and a named number such as `SLOPE = 0.31` counts as that number. A formula that is rearranged or spread over several functions is not found. |
 | 25% rule in `compare` | A single failing test is usually a mistake in the test. When a quarter or more of the tests written from the description fail, a person should look at the code. |
 
 ## Limits
 
 - It shows what the tests would miss. It does not show that the code is right.
 - A result is only made larger, not smaller, so a test that checks only an upper limit looks better than it is.
+- It changes one function at a time. A mistake in two functions that are tested against each other, such as an operator and its adjoint, needs a plugin like the one in [`evidence/pylops`](evidence/pylops).
 - Functions compiled with numba or JAX are listed, not checked. Code outside Python is not looked at.
 - Tests that need the network, or that give another answer each time, are left out and listed.
 - A helper that only feeds a solver can be listed although a larger value there changes nothing. Helpers come last on the page.
@@ -102,8 +103,10 @@ The page appears in the summary of the job. Nothing leaves your runner.
 |---|---|---|
 | Does the instruction change what an AI agent hands over? | In 36 functions with one planted mistake each, a failing test showed the mistake in 90% of the runs instead of 8%. The instruction did this on its own: tests written before the model had seen the code or the check already showed the mistake in 91%. On right code a test failed for no good reason in 15% instead of 1%. Six mistakes that had really been published stayed hidden in 11 of 12 runs, because the descriptions do not say what is right. With the one-page template filled in, a test showed them in 6 of 12. | [`evidence/pilot2`](evidence/pilot2) |
 | What would the tests of released packages miss? | SURVEY | [`evidence/released`](evidence/released) |
+| Is it any use for a pull request that waits for review? | We tried it on two that an AI agent had written for pythermalcomfort. The tests of both notice an error of 0.1%. In one, two new tests calculate the expected value with the code's own line, so a person knows which two numbers to compare with the standard. | [`evidence/agent-prs`](evidence/agent-prs) |
 | Does published code do what its description says? | In 22 of 135 functions the newest release does something else. | [`evidence/wild`](evidence/wild) |
-| Do projects tell agents where expected values should come from? | 4 of 168 packages do. | [`evidence/audit`](evidence/audit) |
+| Do projects tell agents where expected values should come from? | 4 of 168 packages do. The test template of one of them accepts an operator that returns twice the right value. | [`evidence/audit`](evidence/audit) |
+| Can careful tests have a blind spot? | PyLops tests its operators with a dot test and an inversion. We doubled one operator at a time, forward and adjoint, and for 12 of 63 every test stayed green. Two of these tests have an input that is zero everywhere. | [`evidence/pylops`](evidence/pylops) |
 
 ## Try it with your group
 

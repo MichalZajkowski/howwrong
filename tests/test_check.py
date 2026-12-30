@@ -7,7 +7,8 @@ from types import SimpleNamespace
 import pytest
 
 from howwrong import report, runner
-from howwrong.cli import main
+from howwrong.cli import _find_keys, main
+from howwrong.source import locate, scan
 
 SPEED = {
     "speed/__init__.py": "",
@@ -166,6 +167,24 @@ def test_only_changed_functions(project, capsys):
     core.write_text(core.read_text().replace("0.61", "0.62"))
     _, _, data = run(capsys, "speed", "--changed-since", "HEAD", "--mistakes", "0")
     assert list(data["functions"]) == ["speed.core:drag"]
+
+
+def test_only_takes_functions_modules_and_subpackages(project):
+    project({
+        "wide/__init__.py": "def top(x):\n    return x\n",
+        "wide/heat.py": "def index(x):\n    return x\n",
+        "wide/heat_old.py": "def old(x):\n    return x\n",
+        "wide/sun/__init__.py": "",
+        "wide/sun/angle.py": "class Path:\n    def zenith(self):\n        return 1.0\n",
+        "wide/sun/time.py": "def noon(x):\n    return x\n",
+    })
+    package = scan(locate("wide"))
+    assert _find_keys(package, "wide.heat") == ["wide.heat:index"]
+    assert _find_keys(package, "wide.sun") == ["wide.sun.angle:Path.zenith", "wide.sun.time:noon"]
+    assert _find_keys(package, "zenith") == ["wide.sun.angle:Path.zenith"]
+    assert _find_keys(package, "wide.sun.angle:Path.zenith") == ["wide.sun.angle:Path.zenith"]
+    with pytest.raises(SystemExit, match="no such function"):
+        _find_keys(package, "sun")
 
 
 @pytest.mark.parametrize(("function", "size", "expected"), [("drag", "10%", 1), ("energy", "10%", 0), ("energy", "1%", 1), ("to_kmh", "0.1%", 0)])

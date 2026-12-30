@@ -13,7 +13,7 @@ from pathlib import Path
 
 from . import __version__, docs, report
 from .faults import find_function
-from .repeats import repeated_formulas
+from .repeats import named_numbers, repeated_formulas
 from .runner import Bench, Check
 from .source import Package, locate, scan
 
@@ -74,13 +74,21 @@ def _find_key(package: Package, name: str) -> str:
     return matches[0]
 
 
+def _find_keys(package: Package, name: str) -> list[str]:
+    """Every function of a module or subpackage, or else the one function with this name."""
+    plain = name.replace(":", ".")
+    return [k for k, f in package.functions.items() if f"{f.module}.".startswith(f"{plain}.")] or [_find_key(package, name)]
+
+
 def _repeats(check: Check) -> dict[str, dict[str, list[str]]]:
     trees: dict[str, ast.Module] = {}
+    numbers: dict[str, dict[str, ast.expr]] = {}
     code: dict[str, ast.FunctionDef] = {}
     for key in check.functions:
         info = check.package.functions[key]
         if info.file not in trees:
             trees[info.file] = ast.parse(Path(info.file).read_text(encoding="utf-8"))
+            numbers[info.file] = named_numbers(trees[info.file])
         code[key] = find_function(trees[info.file], info.qualname)
     groups: list[dict[str, str]] = []  # one name can belong to several functions, so look for them in turns
     for key in code:
@@ -100,7 +108,8 @@ def _repeats(check: Check) -> dict[str, dict[str, list[str]]]:
             try:
                 source = Path(file).read_text(encoding="utf-8")
                 for group in groups:
-                    for test, shared in repeated_formulas(source, {name: code[key] for name, key in group.items()}).items():
+                    outside = {name: numbers[check.package.functions[key].file] for name, key in group.items()}
+                    for test, shared in repeated_formulas(source, {name: code[key] for name, key in group.items()}, outside).items():
                         found[file].setdefault(test, {}).update({group[name]: parts for name, parts in shared.items()})
             except (SyntaxError, UnicodeDecodeError, OSError):
                 pass
@@ -130,7 +139,7 @@ def _check(args: argparse.Namespace) -> int:
             _write(args.summary, text, add=True)
             return 0
     if args.only:
-        keys = [_find_key(package, name) for name in args.only]
+        keys = list(dict.fromkeys(key for name in args.only for key in _find_keys(package, name)))
     with Bench(package, args.tests, args.pytest_args, args.jobs, started + args.budget) as bench:
         check = Check(bench, keys, args.mistakes, args.seed, _say).go()
         data = report.summary(check, _repeats(check))
@@ -181,7 +190,7 @@ def build_parser() -> argparse.ArgumentParser:
     check.add_argument("--mistakes", type=int, default=3, help="mistakes to plant in each function (default: 3)")
     check.add_argument("--seed", type=int, default=0, help="another number plants other mistakes")
     check.add_argument("--changed-since", metavar="REF", help="only functions that differ from this git revision")
-    check.add_argument("--only", nargs="+", metavar="FUNCTION", help="only these functions")
+    check.add_argument("--only", nargs="+", metavar="NAME", help="only these functions, modules or subpackages")
     check.add_argument("--fail-over", type=_share, metavar="SIZE", help="exit with 1 if an error of this size goes unnoticed, for example 10%%")
     check.add_argument("--summary", help=argparse.SUPPRESS)
     check.set_defaults(run=_check)

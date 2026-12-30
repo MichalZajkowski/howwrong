@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import ast
 import math
+import re
 
 TRANSPARENT = {"float", "asarray", "array", "float64", "float32", "atleast_1d", "asanyarray", "copy", "to_numpy", "squeeze"}
 MATH = {
@@ -20,6 +21,7 @@ ALIAS = {
     "radians": "deg2rad", "degrees": "rad2deg",
 }
 CONSTANTS = {"pi": math.pi, "e": math.e}
+PLAIN = {"sum", "mul", "div", "pow", "neg"}  # additions, products and so on
 
 
 def _num(value: float) -> str:
@@ -112,7 +114,10 @@ class _Norm:
         own, inner = _signed(node)
         if isinstance(inner, ast.BinOp) and isinstance(inner.op, (ast.Add, ast.Sub)):
             return self._terms(inner, sign * own)
-        return [("+" if sign * own > 0 else "-") + self(inner)]
+        text, positive = self(inner), sign * own > 0
+        if text.startswith("neg("):  # a named number that is negative
+            text, positive = text[4:-1], not positive
+        return [("+" if positive else "-") + text]
 
     def _factors(self, node: ast.expr) -> list[str]:
         if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Mult):
@@ -156,19 +161,41 @@ def _assignments(func: ast.AST) -> dict[str, ast.expr]:
     return {k: v for k, v in seen.items() if count[k] == 1}
 
 
-def constants(func: ast.AST) -> set[str]:
-    """The numbers written in a function."""
-    return {_num(n.value) for n in ast.walk(func) if isinstance(n, ast.Constant) and type(n.value) in (int, float)}
+def named_numbers(tree: ast.Module) -> dict[str, ast.expr]:
+    """Names that stand for one number in the whole file, such as ``SLOPE: float = 0.31``."""
+    values: dict[str, list[ast.expr | None]] = {}
+    for node in tree.body:
+        targets = node.targets if isinstance(node, ast.Assign) else [node.target] if isinstance(node, (ast.AnnAssign, ast.AugAssign)) else []
+        for target in targets:
+            if isinstance(target, ast.Name):
+                values.setdefault(target.id, []).append(None if isinstance(node, ast.AugAssign) else node.value)
+    parts = (ast.BinOp, ast.UnaryOp, ast.operator, ast.unaryop)
+    number = lambda n: isinstance(n, parts) or (isinstance(n, ast.Constant) and type(n.value) in (int, float))
+    return {k: v[0] for k, v in values.items() if len(v) == 1 and v[0] is not None and all(number(n) for n in ast.walk(v[0]))}
 
 
-def formulas(func: ast.AST, known: set[str] | None = None) -> set[str]:
+def _outside(func: ast.AST, numbers: dict[str, ast.expr]) -> dict[str, ast.expr]:
+    """The named numbers that a function uses and does not hide behind an own variable."""
+    own = {n.arg for n in ast.walk(func) if isinstance(n, ast.arg)}
+    own |= {n.id for n in ast.walk(func) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Store)}
+    used = {n.id for n in ast.walk(func) if isinstance(n, ast.Name)} - own
+    return {name: numbers[name] for name in used & numbers.keys()}
+
+
+def constants(func: ast.AST, numbers: dict[str, ast.expr] | None = None) -> set[str]:
+    """The numbers written in a function, also those that have a name in its file."""
+    places = [func, *_outside(func, numbers or {}).values()]
+    return {_num(n.value) for place in places for n in ast.walk(place) if isinstance(n, ast.Constant) and type(n.value) in (int, float)}
+
+
+def formulas(func: ast.AST, known: set[str] | None = None, numbers: dict[str, ast.expr] | None = None) -> set[str]:
     """All arithmetic sub-expressions of a function with at least two operations.
 
     With ``known`` every number outside that set counts as an input, so that ``17.67 * 20 / (20 + 243.5)``
     is the same formula as ``17.67 * t / (t + 243.5)``.
     """
-    env = _assignments(func)
-    norm = _Norm(dict(env), known)
+    env = _outside(func, numbers or {}) | _assignments(func)
+    norm = _Norm(env, known)
     for node in ast.walk(func):
         if isinstance(node, (ast.BinOp, ast.Call, ast.UnaryOp)):
             norm(node)
@@ -177,6 +204,12 @@ def formulas(func: ast.AST, known: set[str] | None = None) -> set[str]:
 
 def _size(text: str) -> int:
     return text.count("(")
+
+
+def _telling(text: str, min_size: int) -> bool:
+    """``a * b + c`` without a number or a function is in every unit conversion, so it needs one operation more."""
+    special = re.search(r"\d", text) or set(re.findall(r"[a-z]\w*(?=\()", text)) - PLAIN
+    return _size(text) >= (min_size if special else max(min_size, 3))
 
 
 def _callable_name(node: ast.Call) -> str:
@@ -196,6 +229,7 @@ class _Tests:
         }
         module_level = [n for n in tree.body if isinstance(n, ast.Assign)]
         self.values = {t.id: n for n in module_level for t in n.targets if isinstance(t, ast.Name)}
+        self.numbers = named_numbers(tree)
 
     def reach(self, name: str) -> set[str]:
         seen: set[str] = set()
@@ -217,21 +251,24 @@ def mentioned_functions(test_source: str, names: set[str]) -> dict[str, set[str]
     return {name: tests.uses(name) & names for name in tests.funcs if name.startswith("test")}
 
 
-def repeated_formulas(test_source: str, code: dict[str, ast.AST], min_size: int = 2) -> dict[str, dict[str, list[str]]]:
+def repeated_formulas(
+    test_source: str, code: dict[str, ast.AST], numbers: dict[str, dict[str, ast.expr]] | None = None, min_size: int = 2
+) -> dict[str, dict[str, list[str]]]:
     """For each test: which package functions it checks with that function's own formula.
 
-    ``code`` maps names to function definitions. A match needs one shared sub-expression with at
-    least ``min_size`` operations.
+    ``code`` maps names to function definitions, ``numbers`` maps the same names to the named numbers of
+    their files. A match needs one shared sub-expression with at least ``min_size`` operations.
     """
     tests = _Tests(test_source)
-    wanted = {name: (formulas(func), constants(func)) for name, func in code.items()}
+    outside = numbers or {}
+    wanted = {name: (formulas(func, None, outside.get(name)), constants(func, outside.get(name))) for name, func in code.items()}
     wanted = {name: pair for name, pair in wanted.items() if pair[0]}
     cache: dict[tuple[str, str], set[str]] = {}
 
     def have(part: str, target: str) -> set[str]:
         if (part, target) not in cache:
             node = tests.funcs.get(part) or tests.values[part]
-            cache[part, target] = formulas(node, wanted[target][1])
+            cache[part, target] = formulas(node, wanted[target][1], tests.numbers)
         return cache[part, target]
 
     result: dict[str, dict[str, list[str]]] = {}
@@ -242,7 +279,7 @@ def repeated_formulas(test_source: str, code: dict[str, ast.AST], min_size: int 
         parts = tests.reach(name) | {u for u in used if u in tests.values}
         for target in wanted.keys() & used:
             found = set().union(*(have(part, target) for part in parts))
-            shared = sorted((s for s in found & wanted[target][0] if _size(s) >= min_size), key=lambda s: (-_size(s), s))
+            shared = sorted((s for s in found & wanted[target][0] if _telling(s, min_size)), key=lambda s: (-_size(s), s))
             if shared:
                 result.setdefault(name, {})[target] = shared
     return result

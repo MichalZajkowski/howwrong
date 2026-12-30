@@ -13,6 +13,7 @@ How many pull requests can we expect? We counted what was merged in the eight we
 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | at least 100 | at least 72 |
 | [PyLops/pylops](https://github.com/PyLops/pylops) | 48 | 27 |
 | [pvlib/pvlib-python](https://github.com/pvlib/pvlib-python) | 37 | 18 |
+| [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | 24 | 14 |
 | [clawpack/geoclaw](https://github.com/clawpack/geoclaw) | 29 | 15 |
 | [pyet-org/pyet](https://github.com/pyet-org/pyet) | 4 | 3 |
 

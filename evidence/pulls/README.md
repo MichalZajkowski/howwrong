@@ -7,12 +7,17 @@ Counted on 30 December 2026 on the public pages of GitHub: pull requests merged 
 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | at least 100 | at least 72 |
 | [PyLops/pylops](https://github.com/PyLops/pylops) | 48 | 27 |
 | [pvlib/pvlib-python](https://github.com/pvlib/pvlib-python) | 37 | 18 |
+| [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | 24 | 14 |
 | [clawpack/geoclaw](https://github.com/clawpack/geoclaw) | 29 | 15 |
 | [pyet-org/pyet](https://github.com/pyet-org/pyet) | 4 | 3 |
 
 A pull request counts in the last column when its list of changed files has at least one Python file of the package (not only `__init__.py` or a version file) and at least one file in a test folder or with a name that starts with `test_`. For statsmodels only the 100 newest were looked at. Whether an AI agent took part is not known.
 
 This is an upper limit for the pilots, because not every change of code is a change of a formula. It shows that large packages have enough of them in eight weeks, and that a small one needs the rule for merged pull requests in [`PILOT.md`](../../PILOT.md).
+
+## Pull requests that wait for a person
+
+pythermalcomfort lets an agent work through a list of approved issues, one pull request for each ([pull request 598](https://github.com/pythermalcomfort/pythermalcomfort/pull/598)). On 30 December 2026 at 02:01 UTC, 21 open pull requests of the project had the label "ai: unreviewed". The account `claude[bot]` had opened 19 of them since 18 December: 602 and 609 to 626.
 
 ## The pull requests in the last column
 
@@ -21,6 +26,8 @@ This is an upper limit for the pilots, because not every change of code is a cha
 **PyLops/pylops:** 898, 896, 895, 894, 893, 887, 886, 885, 882, 873, 872, 871, 870, 869, 864, 860, 859, 858, 851, 849, 845, 841, 840, 837, 836, 818, 813
 
 **pvlib/pvlib-python:** 3069, 3062, 3028, 3024, 3009, 3005, 2999, 2987, 2981, 2979, 2978, 2977, 2976, 2975, 2948, 2942, 2931, 2878
+
+**pythermalcomfort/pythermalcomfort:** 595, 591, 589, 586, 585, 581, 569, 564, 549, 546, 541, 540, 536, 495
 
 **clawpack/geoclaw:** 804, 803, 798, 795, 793, 790, 787, 786, 784, 780, 769, 765, 763, 762, 640
 

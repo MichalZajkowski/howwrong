@@ -45,9 +45,9 @@ Tests written from the description disagree with the code, and `compare` says so
 Install it next to your package, in the environment where your tests already run.
 
 ```bash
-howwrong check mypackage --tests tests --budget 10m      # the whole package
-howwrong check mypackage --changed-since main            # only what you changed
-howwrong check mypackage --only my_function --mistakes 10
+howwrong check mypackage --tests tests --budget 10m             # the whole package
+howwrong check mypackage --changed-since main                   # only what you changed
+howwrong check mypackage --only my_function --mistakes 10       # one function, or a module such as mypackage.solver
 howwrong check mypackage --changed-since main --fail-over 10%   # exit code 1 if a 10% error goes unnoticed
 ```
 

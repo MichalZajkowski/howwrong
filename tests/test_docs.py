@@ -84,5 +84,6 @@ def test_compare_flags_the_function_that_breaks_its_promise(project, capsys):
 
 def test_the_threshold_can_be_changed(project, capsys):
     project(PROJECT)
-    main(["compare", "heat", "--tests", "from_docs", "--ask-at", "80%", "--json", "out.json"])
-    assert not any(r["look_at_the_code"] for r in json.load(open("out.json")))
+    for threshold, expected in (("74%", 1), ("76%", 0)):  # three of four tests disagree with one function
+        main(["compare", "heat", "--tests", "from_docs", "--ask-at", threshold, "--json", "out.json"])
+        assert sum(r["look_at_the_code"] for r in json.load(open("out.json"))) == expected

@@ -2,6 +2,8 @@
 
 [PySDM](https://github.com/open-atmos/PySDM) simulates the droplets of a cloud. It was measured here because its formulas sit in small functions with a source next to each, and because its tests are unusually thorough: 1,671 unit tests that pass, a check of units, and smoke tests that repeat published results.
 
+The maintainers were told about the heating formula by e-mail on 30 December 2026. If they find a mistake on this page, it will be corrected here.
+
 ## The heating formula
 
 When vapour condenses, it warms the air. In PySDM 3.2.0 the function [`dthd_dt`](https://github.com/open-atmos/PySDM/blob/main/PySDM/physics/state_variable_triplet/libcloudphplusplus.py) computes this as

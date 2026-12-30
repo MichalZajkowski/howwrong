@@ -1,0 +1,3145 @@
+{
+ "package": "MulensModel",
+ "tests_passing": 605,
+ "tests_failing_before_any_change": [
+  "source/MulensModel/tests/test_BinaryLens.py::test_BinaryLensVBBLMagnification_LD",
+  "source/MulensModel/tests/test_BinaryLens.py::test_BinaryLensVBMMagnification_LD"
+ ],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 363.7,
+ "runs": 601,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 205,
+ "functions_that_may_be_10_percent_wrong": 11,
+ "planted": {
+  "noticed": 0,
+  "crashed": 0,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {
+  "source/MulensModel/tests/test_Model.py::TestNSources::test_set_times": {
+   "MulensModel.model:Model.set_times": [
+    "sum(+mul(1.5,v),+v)",
+    "sum(+v,-mul(1.5,v))"
+   ]
+  },
+  "source/MulensModel/tests/test_ModelParameters.py::test_positive_t_E": {
+   "MulensModel.modelparameters:ModelParameters.t_E": [
+    "div(v,abs(v))"
+   ]
+  },
+  "source/MulensModel/tests/test_Model_Parallax.py::test_d_perp": {
+   "MulensModel.trajectory:Trajectory.d_perp": [
+    "sqrt(sum(+pow(v,2),+pow(v,2)))",
+    "sum(+pow(v,2),+pow(v,2))"
+   ]
+  },
+  "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling": {
+   "MulensModel.uniformcausticsampling:UniformCausticSampling.caustic_point": [
+    "abs(sum(+v,-v))"
+   ],
+   "MulensModel.uniformcausticsampling:UniformCausticSampling.get_standard_parameters": [
+    "abs(sum(+v,-v))"
+   ]
+  }
+ },
+ "functions": {
+  "MulensModel.b0b1utils:B0B1Utils.get_interpolation_mask": {
+   "tests": 72,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B0": {
+   "tests": 66,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B0prime": {
+   "tests": 22,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B1": {
+   "tests": 42,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B1prime": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensAdaptiveContouringMagnification._change_frame": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::test_BinaryLensAdaptiveContouringMagnification",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensAdaptiveContouringMagnification._get_1_magnification": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::test_BinaryLensAdaptiveContouringMagnification",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensHexadecapoleMagnification._get_1_magnification": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensHexadecapoleMagnification::test_gamma_00",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensHexadecapoleMagnification._get_magnification_w_times": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensHexadecapoleMagnification::test_gamma_00",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceMagnification._get_1_magnification": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_BLPS_01",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceMagnification._get_1_magnification_point_source": {
+   "tests": 27,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensHexadecapoleMagnification::test_gamma_00",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceVBMMagnification._get_1_magnification": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_VBM",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceVBMMagnification._get_1_magnification_point_source": {
+   "tests": 28,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_VBM",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._change_frame": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._get_1_magnification": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._get_1_magnification_point_source": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._get_jacobian_determinant": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._get_polynomial": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._get_polynomial_roots": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensPointSourceWM95Magnification._verify_polynomial_roots": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensQuadrupoleMagnification._get_1_magnification": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensHexadecapoleMagnification::test_gamma_00",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensQuadrupoleMagnification._get_magnification_w_plus": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensHexadecapoleMagnification::test_gamma_00",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensVBMMagnification._get_1_magnification": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::test_BinaryLensVBMMagnification_1",
+   "planted": []
+  },
+  "MulensModel.binarylens:BinaryLensVBMMagnification._parse_accuracy": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::test_BinaryLensVBMMagnification_reltol",
+   "planted": []
+  },
+  "MulensModel.binarylens:_BinaryLensPointSourceMagnification.get_magnification": {
+   "tests": 45,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_VBM",
+   "planted": []
+  },
+  "MulensModel.binarylenswithshear:BinaryLensPointSourceWithShearVBMMagnification._get_1_magnification": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLensWithShear.py::test_ps_shear_1",
+   "planted": []
+  },
+  "MulensModel.binarylenswithshear:BinaryLensPointSourceWithShearWM95Magnification._get_jacobian_determinant": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLensWithShear.py::test_ps_shear_2",
+   "planted": []
+  },
+  "MulensModel.binarylenswithshear:BinaryLensPointSourceWithShearWM95Magnification._get_polynomial": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.binarylenswithshear:BinaryLensPointSourceWithShearWM95Magnification._get_polynomial_roots": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLensWithShear.py::test_ps_shear_2",
+   "planted": []
+  },
+  "MulensModel.binarylenswithshear:BinaryLensPointSourceWithShearWM95Magnification._verify_polynomial_roots": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLensWithShear.py::test_ps_shear_2",
+   "planted": []
+  },
+  "MulensModel.causticsbinary:CausticsBinary._solve_lens_equation": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_Caustics.py::test_caustic",
+   "planted": []
+  },
+  "MulensModel.causticsbinary:CausticsBinary.critical_curve": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.causticsbinary:CausticsBinary.get_caustics": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_CausticsPointWithShear.py::test_point_lens_caustic",
+   "planted": []
+  },
+  "MulensModel.causticsbinarywithshear:CausticsBinaryWithShear._solve_lens_equation": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_CausticsWithShear.py::test_caustic_shear",
+   "planted": []
+  },
+  "MulensModel.causticspointwithshear:CausticsPointWithShear._solve_lens_equation": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_CausticsPointWithShear.py::test_point_lens_caustic",
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.__repr__": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.east_projected": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.ecliptic_lat": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_coords_transformation",
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.ecliptic_lon": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_coords_transformation",
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.galactic_b": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_coords_transformation",
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.galactic_l": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_coords_transformation",
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.north_projected": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.coordinates:Coordinates.v_Earth_projected": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_Coords.py::test_v_Earth_projected",
+   "planted": []
+  },
+  "MulensModel.event:Event.__repr__": {
+   "tests": 5,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event._sum": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_event_get_chi2_1",
+   "planted": []
+  },
+  "MulensModel.event:Event.blend_fluxes": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.calculate_chi2_gradient": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.chi2": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_event_get_chi2_1",
+   "planted": []
+  },
+  "MulensModel.event:Event.chi2_gradient": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.event:Event.coords": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.data_ref": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.datasets": {
+   "tests": 37,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.fits": {
+   "tests": 33,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.fluxes": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestFixedFluxes::test_fixed_source_and_blend_fluxes",
+   "planted": []
+  },
+  "MulensModel.event:Event.get_chi2": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_event_get_chi2_1",
+   "planted": []
+  },
+  "MulensModel.event:Event.get_chi2_for_dataset": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_event_get_chi2_2",
+   "planted": []
+  },
+  "MulensModel.event:Event.get_chi2_gradient": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.event:Event.get_chi2_per_point": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_get_chi2_per_point",
+   "planted": []
+  },
+  "MulensModel.event:Event.get_flux_for_dataset": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_get_ref_fluxes_binary_source",
+   "planted": []
+  },
+  "MulensModel.event:Event.get_ref_fluxes": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_get_ref_fluxes_binary_source",
+   "planted": []
+  },
+  "MulensModel.event:Event.model": {
+   "tests": 40,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.event:Event.source_fluxes": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestBinarySourceFluxes::test_source_fluxes_1b",
+   "planted": []
+  },
+  "MulensModel.event:Event.sum_function": {
+   "tests": 10,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.__getattr__": {
+   "tests": 30,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._create_arrays": {
+   "tests": 63,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._get_model_flux": {
+   "tests": 48,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._get_xy_individual_fluxes": {
+   "tests": 58,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._get_xy_qflux": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::test_event_chi2_binary_source",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._invert_x_array": {
+   "tests": 63,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._set_fix_source_flux": {
+   "tests": 102,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._set_fix_source_flux_ratio": {
+   "tests": 107,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._setup_linalg_arrays": {
+   "tests": 63,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData._weight_linalg_arrays": {
+   "tests": 63,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.blend_flux": {
+   "tests": 61,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.calculate_chi2_gradient": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.chi2": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.chi2_gradient": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_4",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.chi2_per_point": {
+   "tests": 21,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.data_magnification": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::TestSingleSourceFluxes::test_data_magnification",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.dataset": {
+   "tests": 106,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.gamma": {
+   "tests": 101,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_chi2_gradient": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_4",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_d_A_d_params_for_point_lens_model": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_data_magnification": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::test_satellite_and_annual_parallax_calculation",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_dataset_trajectory": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_model_fluxes": {
+   "tests": 46,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_model_magnitudes": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::test_basic_chi2",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.get_residuals": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::TestGetResiduals::test_bad_keyword",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.model": {
+   "tests": 107,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.scale_fluxes": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::test_scale_fluxes",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.source_flux": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.source_flux_ratio": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::Test2L2S::test_fix_source_flux_ratio",
+   "planted": []
+  },
+  "MulensModel.fitdata:FitData.source_fluxes": {
+   "tests": 75,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.horizons:Horizons.time": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.horizons:Horizons.xyz": {
+   "tests": 17,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.limbdarkeningcoeffs:LimbDarkeningCoeffs.__repr__": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.limbdarkeningcoeffs:LimbDarkeningCoeffs.get_limb_coeff_gamma": {
+   "tests": 47,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.limbdarkeningcoeffs:LimbDarkeningCoeffs.get_limb_coeff_u": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_LimbDarkeningCoeffs.py::TestLimbDarkeningCoeffs::test_set_and_get_u_round_trip",
+   "planted": []
+  },
+  "MulensModel.limbdarkeningcoeffs:LimbDarkeningCoeffs.get_weighted_limb_coeff_gamma": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_LimbDarkeningCoeffs.py::TestWeightedLimbCoeffGamma::test_equal_weights",
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve._get_magnification_universal": {
+   "tests": 156,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve._raise_errors_set_magnification_methods": {
+   "tests": 67,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve._setup_kwargs": {
+   "tests": 154,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve._setup_trajectory": {
+   "tests": 158,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve.get_binary_lens_magnification": {
+   "tests": 22,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_BLPS_01",
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve.get_d_A_d_params": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve.get_magnification": {
+   "tests": 152,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve.get_point_lens_magnification": {
+   "tests": 134,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve.methods_for_epochs": {
+   "tests": 162,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.magnificationcurve:MagnificationCurve.methods_indices": {
+   "tests": 162,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.__getattr__": {
+   "tests": 9,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.__repr__": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model._get_lc": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_get_lc",
+   "planted": []
+  },
+  "MulensModel.model:Model._get_limb_coeff_gamma": {
+   "tests": 93,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model._get_limb_coeff_gamma_all": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestFixedFluxRatios::test_fixed_q_I_flux",
+   "planted": []
+  },
+  "MulensModel.model:Model._get_magnification": {
+   "tests": 87,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model._magnification_1_source": {
+   "tests": 84,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model._magnification_N_sources": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_different_limb_darkening",
+   "planted": []
+  },
+  "MulensModel.model:Model._parse_fluxes_for_get_lc": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_get_lc",
+   "planted": []
+  },
+  "MulensModel.model:Model._return_mag_or_flux": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_get_lc",
+   "planted": []
+  },
+  "MulensModel.model:Model._separate_magnifications": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_different_limb_darkening",
+   "planted": []
+  },
+  "MulensModel.model:Model.bandpasses": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.caustics": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.coords": {
+   "tests": 48,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.default_magnification_method": {
+   "tests": 19,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_lc": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_get_lc",
+   "planted": []
+  },
+  "MulensModel.model:Model.get_limb_coeff_gamma": {
+   "tests": 40,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_limb_coeff_u": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_limb_darkening",
+   "planted": []
+  },
+  "MulensModel.model:Model.get_magnification": {
+   "tests": 87,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_magnification_curve": {
+   "tests": 133,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_magnification_curves": {
+   "tests": 40,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_magnification_methods": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_magnification_methods_parameters": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::TestBLPS02AC::test_methods_parameters_1",
+   "planted": []
+  },
+  "MulensModel.model:Model.get_satellite_coords": {
+   "tests": 128,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.get_trajectory": {
+   "tests": 39,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.methods": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.n_lenses": {
+   "tests": 23,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.n_sources": {
+   "tests": 210,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.parameters": {
+   "tests": 192,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.model:Model.set_times": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::TestNSources::test_set_times",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.__getattr__": {
+   "tests": 102,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.__repr__": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._add_180_and_wrap_to_360": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_2S1L_xallarap_individual_source_parameters_1",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._divide_parameters": {
+   "tests": 103,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_formats_dict_for_repr": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_formats_for_repr": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_keys_for_repr": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_main_parameters_to_print": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_ordered_keys_for_repr": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_s_z_or_ds_z_dt": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_calculation_ds_z_dt_for_circular_motion_1",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_values_for_repr": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_repr",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._get_xallarap_position": {
+   "tests": 48,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_circular",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters._split_parameter_name": {
+   "tests": 481,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.a_s": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_lens_eccentricity_elliptical_1",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.alpha": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_VBM",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.as_dict": {
+   "tests": 29,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.convergence_K": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Chang_Refsdal",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.dalpha_dt": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_magnifications_for_orbital_motion",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.ds_dt": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_caustic_for_orbital_motion",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.ds_z_dt": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_circular_motion_setting_ds_z_dt",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.gamma": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_orbital_motion_gammas",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.gamma_parallel": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_orbital_motion_gammas",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.gamma_perp": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_orbital_motion_gammas",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.gamma_z": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_orbital_motion_gamma_z",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.get_alpha": {
+   "tests": 54,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_VBM",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.get_s": {
+   "tests": 51,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.is_external_mass_sheet": {
+   "tests": 159,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.is_external_mass_sheet_with_shear": {
+   "tests": 271,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.is_finite_source": {
+   "tests": 181,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.is_keplerian": {
+   "tests": 16,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.is_static": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.is_xallarap": {
+   "tests": 466,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.lens_Omega_node": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.lens_argument_of_latitude_reference": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.lens_eccentricity": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.lens_inclination": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_lens_orbital_parameters_circular_1",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.lens_period": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_lens_orbital_parameters_circular_1",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.lens_semimajor_axis": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_lens_orbital_parameters_circular_1",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.n_lenses": {
+   "tests": 287,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.n_sources": {
+   "tests": 480,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.pi_E_E": {
+   "tests": 31,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.pi_E_N": {
+   "tests": 31,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.q": {
+   "tests": 49,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.q_source": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_print_xallarap_with_q_source",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.rho": {
+   "tests": 151,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.rho_1": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_binary_source",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.rho_2": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_binary_source",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.s": {
+   "tests": 64,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.s_z": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_circular_motion_setting_s_z",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.shear_G": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Chang_Refsdal",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.source_1_parameters": {
+   "tests": 26,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.source_2_parameters": {
+   "tests": 30,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_0": {
+   "tests": 295,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_0_1": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::TestT0X::test_N_sources",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_0_2": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::Test1L3SModels::test_basic_1L3S_t_0",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_0_kep": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_caustic_for_orbital_motion",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_0_par": {
+   "tests": 30,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_0_xi": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_circular",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_E": {
+   "tests": 298,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_eff": {
+   "tests": 29,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_star": {
+   "tests": 27,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_star_1": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_binary_source",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.t_star_2": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_binary_source",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.u_0": {
+   "tests": 295,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.u_0_1": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::Test1L3SModels::test_basic_1L3S_u_0",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.u_0_2": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::Test1L3SModels::test_basic_1L3S_u_0",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xallarap_reference_position": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_circular",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_Omega_node": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_Omega_node]",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_argument_of_latitude_reference": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_argument_of_latitude_reference]",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_eccentricity": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_eccentricity]",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_inclination": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_inclination]",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_omega_periapsis": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_omega_periapsis]",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_period": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_period]",
+   "planted": []
+  },
+  "MulensModel.modelparameters:ModelParameters.xi_semimajor_axis": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_xallarap_set_value_1[xi_semimajor_axis]",
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.__repr__": {
+   "tests": 14,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData._get_data_and_err_in_fmt": {
+   "tests": 41,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData._get_name": {
+   "tests": 14,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.bad": {
+   "tests": 17,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.bandpass": {
+   "tests": 94,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.chi2_fmt": {
+   "tests": 39,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.copy": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.data_and_err_in_chi2_fmt": {
+   "tests": 39,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.data_and_err_in_input_fmt": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensData.py::test_copy",
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.ephemerides_file": {
+   "tests": 105,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.err_flux": {
+   "tests": 67,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.err_mag": {
+   "tests": 90,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.errorbars_scale_factors": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensData.py::test_scale_errorbars",
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.errorbars_scaling_equation": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.flux": {
+   "tests": 68,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.good": {
+   "tests": 100,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.input_fmt": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.mag": {
+   "tests": 90,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.n_epochs": {
+   "tests": 158,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.plot_color": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.plot_properties": {
+   "tests": 67,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.satellite_skycoord": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.telescope": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensdata:MulensData.time": {
+   "tests": 116,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.distance": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_distance_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.mass": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_single_mass_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.mass_1": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_2_masses_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.mass_2": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_2_masses_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.mass_3": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_3_body_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.pi_L": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.q": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_init_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.s": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_init_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.lens:Lens.total_mass": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Lens.py::test_2_masses_success",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.lens": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.mu_rel": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.pi_E": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.pi_rel": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.r_E": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_2",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.r_E_tilde": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_2",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.source": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.t_E": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.theta_E": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.source:Source.distance": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_2",
+   "planted": []
+  },
+  "MulensModel.mulensobjects.source:Source.pi_S": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MulensSystem.py::test_mulenssystem_1",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:Orbit.__new__": {
+   "tests": 60,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitCircular._get_periapsis_epoch": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitCircular.get_orbital_plane_position": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric._get_mean_anomaly_from_true_anomaly": {
+   "tests": 43,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_ModelParameters.py::test_print_xallarap",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric._get_periapsis_epoch": {
+   "tests": 43,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_6_eccentric",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric._get_sin_cos_eccentric_anomaly": {
+   "tests": 43,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Orbit.py::test_19_OrbitEccentric_based_on_argument_of_latitude",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric._get_sin_cos_true_anomaly": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric._get_true_anomaly": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Orbit.py::test_10_true_anomaly_large_eccentricity",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric.get_orbital_plane_position": {
+   "tests": 52,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_6_eccentric",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:OrbitEccentric.get_true_anomaly_deg": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Orbit.py::test_10_true_anomaly_large_eccentricity",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._check_for_and_get_periapsis_epoch": {
+   "tests": 75,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_anomaly_correction": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_Orbit.py::test_10_true_anomaly_large_eccentricity",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_eccentric_anomaly": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_6_eccentric",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_eccentric_anomaly_from_normalized_mean_anomaly": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_6_eccentric",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_mean_anomaly": {
+   "tests": 73,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_normalized_anomaly_minus_pi_pi": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_6_eccentric",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_normalized_anomaly_zero_two_pi": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_6_eccentric",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract._get_projected_position": {
+   "tests": 61,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.orbits.orbit:_OrbitAbstract.get_reference_plane_position": {
+   "tests": 61,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDLee09Magnification._LD_Lee09": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDLee09Magnification._integrand_Lee09_v2": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDLee09Magnification.gamma": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDLee09Magnification.get_magnification": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDWittMao94Magnification._get_magnification_WM94_B18": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDWittMao94Magnification.gamma": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDWittMao94Magnification.get_magnification": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification._B_1_function": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_PointLens.py::test_B_1_function",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.b1": {
+   "tests": 45,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.db1": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_PointLens.py::TestFiniteSourceLDYoo04Magnification::test_db1",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.gamma": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_PointLens.py::TestFiniteSourceLDYoo04Magnification::test_gamma",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.get_d_A_d_rho": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::TestFSPLGradient::test_dAdrho_1",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.get_d_A_d_u": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::TestFSPLGradient2::test_chi2_gradient",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.get_magnification": {
+   "tests": 41,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification._B_0_function": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.b0": {
+   "tests": 74,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.db0": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.get_d_A_d_params": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::TestFSPLGradient::test_dAdrho_1",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.get_d_A_d_rho": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_PointLens.py::TestFiniteSourceUniformGould94Magnification::test_get_d_A_d_rho",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.get_d_A_d_u": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::TestFSPLGradient2::test_chi2_gradient",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.get_magnification": {
+   "tests": 63,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.z_": {
+   "tests": 85,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformLee09Magnification._f_Lee09": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformLee09Magnification._noLD_Lee09_large_u": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformLee09Magnification._noLD_Lee09_small_u": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformLee09Magnification._u_1_Lee09": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformLee09Magnification._u_2_Lee09": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformLee09Magnification.get_magnification": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformWittMao94Magnification._get_ellip3": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformWittMao94Magnification._get_ellipe": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformWittMao94Magnification._get_ellipk": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformWittMao94Magnification._get_magnification_WM94": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:FiniteSourceUniformWittMao94Magnification.get_magnification": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_Lee09_and_WittMao94",
+   "planted": []
+  },
+  "MulensModel.pointlens:PointSourcePointLensMagnification.get_d_A_d_u": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.pointlens:PointSourcePointLensMagnification.get_magnification": {
+   "tests": 133,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_AbstractMagnification.magnification": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_PointLens.py::TestPointSourcePointLensMagnification::test_magnification",
+   "planted": []
+  },
+  "MulensModel.pointlens:_AbstractMagnification.trajectory": {
+   "tests": 257,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification._get_d_A_d_u_PSPL": {
+   "tests": 23,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification.get_d_A_d_params": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Event.py::TestChi2Gradient::test_1",
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification.get_d_u_d_params": {
+   "tests": 26,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification.get_pspl_magnification": {
+   "tests": 168,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification.pspl_magnification": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification.u_": {
+   "tests": 125,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlens:_PointLensMagnification.u_2": {
+   "tests": 210,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.pointlenswithshear:PointSourcePointLensWithShearMagnification.get_magnification": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_MagnificationCurve.py::test_PSPL_with_external_mass_sheet_reduces_to_point_source",
+   "planted": []
+  },
+  "MulensModel.satelliteskycoord:SatelliteSkyCoord.get_satellite_coords": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory._get_delta_annual": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory._get_delta_satellite": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory._get_shifts_parallax": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory._get_shifts_xallarap": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Model.py::test_xallarap_at_t_0_plus_half_of_period_1",
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory._project_delta": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory.d_perp": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory.parallax_delta_N_E": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory.times": {
+   "tests": 72,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory.x": {
+   "tests": 265,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.trajectory:Trajectory.y": {
+   "tests": 265,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._caustic_and_trajectory": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._check_valid_trajectory": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._critical_curve": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._dz_bar_dphi": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._dz_dphi": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._dzeta_dphi": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._find_nearest_index": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._get_indexes_of_inflection_points": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._get_uniform_sampling_one_caustic": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._mirror_normalize_to_0_1": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._select_n_points": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._zeta": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.caustic_point": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.check_valid_trajectory": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.get_standard_parameters": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.get_uniform_sampling": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.get_x_in_x_out": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.jacobian": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.n_caustics": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.q": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling_simple",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.s": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_UniformCausticSampling.py::test_UniformCausticSampling_simple",
+   "planted": []
+  },
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.which_caustic": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:PlotUtils.find_subtract_xlabel": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:PlotUtils.get_y_value_y_err": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Utils.py::TestGetYValueYErr::test_flux_format_returns_inputs_unchanged",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.complex_fsum": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_BinaryLens.py::TestBinaryLensPointSourceMagnification::test_BLPS_WittMao95",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.date_change": {
+   "tests": 16,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:Utils.dot": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:Utils.gamma_to_u": {
+   "tests": 25,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_LimbDarkeningCoeffs.py::TestLimbDarkeningCoeffs::test_set_and_get_u_round_trip",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.get_flux_and_err_from_mag": {
+   "tests": 118,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:Utils.get_flux_from_mag": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_Utils.py::test_mag_zeropoint",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.get_mag_and_err_from_flux": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::test_basic_chi2",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.get_mag_from_flux": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_FitData.py::test_basic_chi2",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.get_n_caustics": {
+   "tests": 5,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:Utils.u_to_gamma": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "source/MulensModel/tests/test_LimbDarkeningCoeffs.py::TestLimbDarkeningCoeffs::test_set_and_get_u_round_trip",
+   "planted": []
+  },
+  "MulensModel.utils:Utils.vector_product_normalized": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "MulensModel.utils:Utils.velocity_of_Earth": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  }
+ },
+ "no_test_runs": [
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B0minusB1",
+  "MulensModel.b0b1utils:B0B1Utils.z_max_interpolation",
+  "MulensModel.binarylensimports:_get_path_2",
+  "MulensModel.binarylensimports:_import_compiled_AdaptiveContouring",
+  "MulensModel.binarylensimports:_try_load",
+  "MulensModel.binarylenswithshear:BinaryLensPointSourceWithShearWM95PlanetFrameMagnification._get_polynomial",
+  "MulensModel.data.Roman_DC_2026.get_ephemeris:get_Earth_xyz",
+  "MulensModel.data.Roman_DC_2026.get_ephemeris:get_masked_bjd_xyz",
+  "MulensModel.data.Roman_DC_2026.get_ephemeris:transform_GeoEcl_to_GeoEqu",
+  "MulensModel.data.interpolate_elliptic_integral_1_2:get_ellip",
+  "MulensModel.data.interpolate_elliptic_integral_3:get_ellip",
+  "MulensModel.event:Event.get_scaled_fluxes",
+  "MulensModel.fitdata:FitData.get_d_A_d_rho",
+  "MulensModel.fitdata:FitData.magnification_curve",
+  "MulensModel.fitdata:FitData.magnification_curves",
+  "MulensModel.magnificationcurve:MagnificationCurve.get_d_A_d_rho",
+  "MulensModel.model:Model.get_parallax",
+  "MulensModel.model:Model.is_static",
+  "MulensModel.model:Model.parallax",
+  "MulensModel.modelparameters:ModelParameters.pi_E_mag",
+  "MulensModel.modelparameters:ModelParameters.t_caustic_in",
+  "MulensModel.modelparameters:ModelParameters.t_caustic_out",
+  "MulensModel.modelparameters:ModelParameters.uniform_caustic_sampling",
+  "MulensModel.modelparameters:ModelParameters.x_caustic_in",
+  "MulensModel.modelparameters:ModelParameters.x_caustic_out",
+  "MulensModel.mulensdata:MulensData._get_y_value_y_err",
+  "MulensModel.mulensdata:MulensData._plt_errorbar",
+  "MulensModel.mulensdata:MulensData._plt_scatter",
+  "MulensModel.mulensdata:MulensData._set_plot_properties",
+  "MulensModel.mulensdata:MulensData.file_name",
+  "MulensModel.mulensobjects.lens:Lens.__repr__",
+  "MulensModel.mulensobjects.lens:Lens.a_proj",
+  "MulensModel.mulensobjects.lens:Lens.caustics",
+  "MulensModel.mulensobjects.lens:Lens.epsilon",
+  "MulensModel.mulensobjects.lens:Lens.n_masses",
+  "MulensModel.mulensobjects.mulenssystem:MulensSystem.__repr__",
+  "MulensModel.mulensobjects.source:Source.__repr__",
+  "MulensModel.mulensobjects.source:Source.angular_radius",
+  "MulensModel.satelliteskycoord:SatelliteSkyCoord.get_horizons",
+  "MulensModel.utils:PlotUtils.find_subtract",
+  "MulensModel.utils:PlotUtils.get_color_differences",
+  "MulensModel.utils:Utils.astropy_version_check"
+ ],
+ "compiled_not_checked": [],
+ "result_could_not_be_changed": [],
+ "out_of_time": [
+  "MulensModel.b0b1utils:B0B1Utils.get_interpolation_mask",
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B0",
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B0prime",
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B1",
+  "MulensModel.b0b1utils:B0B1Utils.interpolate_B1prime",
+  "MulensModel.coordinates:Coordinates.east_projected",
+  "MulensModel.coordinates:Coordinates.north_projected",
+  "MulensModel.fitdata:FitData.__getattr__",
+  "MulensModel.fitdata:FitData._create_arrays",
+  "MulensModel.fitdata:FitData._get_model_flux",
+  "MulensModel.fitdata:FitData._get_xy_individual_fluxes",
+  "MulensModel.fitdata:FitData._invert_x_array",
+  "MulensModel.fitdata:FitData._set_fix_source_flux",
+  "MulensModel.fitdata:FitData._set_fix_source_flux_ratio",
+  "MulensModel.fitdata:FitData._setup_linalg_arrays",
+  "MulensModel.fitdata:FitData._weight_linalg_arrays",
+  "MulensModel.fitdata:FitData.blend_flux",
+  "MulensModel.fitdata:FitData.chi2",
+  "MulensModel.fitdata:FitData.chi2_per_point",
+  "MulensModel.fitdata:FitData.get_model_fluxes",
+  "MulensModel.fitdata:FitData.source_fluxes",
+  "MulensModel.horizons:Horizons.time",
+  "MulensModel.limbdarkeningcoeffs:LimbDarkeningCoeffs.get_limb_coeff_gamma",
+  "MulensModel.magnificationcurve:MagnificationCurve._get_magnification_universal",
+  "MulensModel.magnificationcurve:MagnificationCurve._raise_errors_set_magnification_methods",
+  "MulensModel.magnificationcurve:MagnificationCurve.get_magnification",
+  "MulensModel.magnificationcurve:MagnificationCurve.get_point_lens_magnification",
+  "MulensModel.magnificationcurve:MagnificationCurve.methods_for_epochs",
+  "MulensModel.model:Model.__getattr__",
+  "MulensModel.model:Model.__repr__",
+  "MulensModel.model:Model._get_limb_coeff_gamma",
+  "MulensModel.model:Model._get_magnification",
+  "MulensModel.model:Model._magnification_1_source",
+  "MulensModel.model:Model.get_limb_coeff_gamma",
+  "MulensModel.model:Model.get_magnification",
+  "MulensModel.model:Model.get_magnification_curves",
+  "MulensModel.model:Model.get_magnification_methods",
+  "MulensModel.model:Model.methods",
+  "MulensModel.modelparameters:ModelParameters.__getattr__",
+  "MulensModel.modelparameters:ModelParameters._divide_parameters",
+  "MulensModel.modelparameters:ModelParameters._get_formats_dict_for_repr",
+  "MulensModel.modelparameters:ModelParameters._get_main_parameters_to_print",
+  "MulensModel.modelparameters:ModelParameters._get_ordered_keys_for_repr",
+  "MulensModel.modelparameters:ModelParameters._split_parameter_name",
+  "MulensModel.modelparameters:ModelParameters.as_dict",
+  "MulensModel.modelparameters:ModelParameters.get_s",
+  "MulensModel.modelparameters:ModelParameters.pi_E_E",
+  "MulensModel.modelparameters:ModelParameters.pi_E_N",
+  "MulensModel.modelparameters:ModelParameters.q",
+  "MulensModel.modelparameters:ModelParameters.rho",
+  "MulensModel.modelparameters:ModelParameters.s",
+  "MulensModel.modelparameters:ModelParameters.t_0",
+  "MulensModel.modelparameters:ModelParameters.t_0_par",
+  "MulensModel.modelparameters:ModelParameters.t_E",
+  "MulensModel.modelparameters:ModelParameters.t_eff",
+  "MulensModel.modelparameters:ModelParameters.t_star",
+  "MulensModel.modelparameters:ModelParameters.u_0",
+  "MulensModel.mulensdata:MulensData._get_data_and_err_in_fmt",
+  "MulensModel.mulensdata:MulensData.data_and_err_in_chi2_fmt",
+  "MulensModel.mulensdata:MulensData.err_flux",
+  "MulensModel.mulensdata:MulensData.err_mag",
+  "MulensModel.mulensdata:MulensData.flux",
+  "MulensModel.mulensdata:MulensData.mag",
+  "MulensModel.mulensdata:MulensData.time",
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.b1",
+  "MulensModel.pointlens:FiniteSourceLDYoo04Magnification.get_magnification",
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification._B_0_function",
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.b0",
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.db0",
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.get_magnification",
+  "MulensModel.pointlens:FiniteSourceUniformGould94Magnification.z_",
+  "MulensModel.pointlens:PointSourcePointLensMagnification.get_magnification",
+  "MulensModel.pointlens:_PointLensMagnification._get_d_A_d_u_PSPL",
+  "MulensModel.pointlens:_PointLensMagnification.get_d_u_d_params",
+  "MulensModel.pointlens:_PointLensMagnification.get_pspl_magnification",
+  "MulensModel.pointlens:_PointLensMagnification.pspl_magnification",
+  "MulensModel.pointlens:_PointLensMagnification.u_",
+  "MulensModel.pointlens:_PointLensMagnification.u_2",
+  "MulensModel.satelliteskycoord:SatelliteSkyCoord.get_satellite_coords",
+  "MulensModel.trajectory:Trajectory._get_delta_annual",
+  "MulensModel.trajectory:Trajectory._get_delta_satellite",
+  "MulensModel.trajectory:Trajectory._get_shifts_parallax",
+  "MulensModel.trajectory:Trajectory._project_delta",
+  "MulensModel.trajectory:Trajectory.d_perp",
+  "MulensModel.trajectory:Trajectory.parallax_delta_N_E",
+  "MulensModel.trajectory:Trajectory.times",
+  "MulensModel.trajectory:Trajectory.x",
+  "MulensModel.trajectory:Trajectory.y",
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._get_indexes_of_inflection_points",
+  "MulensModel.uniformcausticsampling:UniformCausticSampling._select_n_points",
+  "MulensModel.uniformcausticsampling:UniformCausticSampling.check_valid_trajectory",
+  "MulensModel.utils:Utils.dot",
+  "MulensModel.utils:Utils.get_flux_and_err_from_mag",
+  "MulensModel.utils:Utils.get_n_caustics",
+  "MulensModel.utils:Utils.vector_product_normalized",
+  "MulensModel.utils:Utils.velocity_of_Earth"
+ ]
+}

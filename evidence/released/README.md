@@ -16,6 +16,8 @@ A function is measured when a passing test runs it and it returns real numbers. 
 
 **How to read this.** A line in these lists is not a mistake in a package. It says that a mistake of this size in this function would not be noticed by the tests that were run. Some of these functions are internal helpers, and some packages have more tests elsewhere, for example against data from the internet, which were left out.
 
+**Measured later and not part of the count:** [MulensModel](mulensmodel.md) 3.12.0, a package for gravitational microlensing, with a time limit of 6 minutes. Of 205 functions, a test notices an error of 0.1% in 175, and 11 could return twice the right value. Two of the 11 were read by hand. `lens_eccentricity` is tested only where the result is 0, also in the test that is meant for an eccentric orbit. `UniformCausticSampling.jacobian` is run only by a test of the shape of an array. Another one, `calculate_chi2_gradient`, is on the list because the tests read the stored gradient and not the returned one. This says nothing about whether the results are right.
+
 ## One example where it mattered
 
 In pyet the check lists five functions whose results could double. The only test that runs all five checks that a table comes back. Two of the five, `fao_24` and `kimberly_penman`, differ from the published equations. [Pull request 111](https://github.com/pyet-org/pyet/pull/111) by another user, opened on 23 December 2026, corrects both, and `penman` too. `pyet_year.py` takes a made-up year of weather, close to that of the Netherlands, and calculates it with the released code and with the published equations:

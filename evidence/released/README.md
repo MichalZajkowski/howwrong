@@ -38,6 +38,6 @@ For a whole package, unpack its source archive from PyPI, change into the folder
 
 pvlib was tested without its optional dependency numba and without the tests in `tests/iotools`, which load data from the internet. Where the last column is not 0, the package is large and the time limit came first.
 
-One later change made the search for tests that repeat a formula faster. It gives the same lists for these six packages.
+One later change made the search for tests that repeat a formula faster. We compared both versions on 62 test files of five of these packages and found the same lists.
 
 **One file was rebuilt.** The archive of pythermalcomfort on PyPI does not contain the reference file that `test_jos3_class` reads. Without it the test cannot run and many parts of the JOS-3 model look unprotected although the project does test them. `make_jos3_reference.py` writes the file again from the released code.

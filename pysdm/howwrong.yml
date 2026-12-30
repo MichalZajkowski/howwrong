@@ -20,8 +20,8 @@ jobs:
       - uses: actions/checkout@v4.1.6
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v5.0.0
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python -m pip install -e .[unit-tests,CI_version_pins]
-      - uses: MichalZajkowski/howwrong/pysdm@main
+      - uses: MichalZajkowski/howwrong/pysdm@c51ab28fcd1994d564474cc469e49f8d94845ce9

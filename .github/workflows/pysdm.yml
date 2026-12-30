@@ -1,9 +1,9 @@
-# Runs the version for PySDM on a real pull request: https://github.com/open-atmos/PySDM/pull/2034
+# The steps of pysdm/howwrong.yml on a real pull request: https://github.com/open-atmos/PySDM/pull/2034
 name: PySDM
 on:
   push:
     branches: [main]
-    paths: ["pysdm/**", ".github/workflows/pysdm.yml"]
+    paths: ["pysdm/*.py", "pysdm/*.yml", ".github/workflows/pysdm.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,18 +12,15 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v4.1.6
         with:
           repository: open-atmos/PySDM
           ref: c923ce282a2a7dff05736fc965e97980da5d413d
           fetch-depth: 0
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: python -m pip install --quiet -e ".[unit-tests,CI_version_pins]"
-      - uses: actions/checkout@v5
-        with:
-          path: howwrong
-      - uses: ./howwrong/pysdm
+      - run: python -m pip install -e .[unit-tests,CI_version_pins]
+      - uses: MichalZajkowski/howwrong/pysdm@c51ab28fcd1994d564474cc469e49f8d94845ce9
         with:
           base: e4bd084c5c321ee1174526203093ea83615c9927

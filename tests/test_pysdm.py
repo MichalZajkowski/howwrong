@@ -189,3 +189,11 @@ def test_the_whole_check_on_a_small_package(tmp_path):
     assert (unused["tests"], unused["note"]) == (0, "no unit test calls it")
     assert (frozen["tests"], frozen["note"]) == (1, "its result is 0, true or false, or not a number in these tests")
     assert "**1% too high** | 10% too high (`test_value`)" in (tmp_path / "page.md").read_text(encoding="utf-8")
+
+
+def test_the_example_on_github_runs_the_same_steps():
+    def steps(path):
+        return [line.strip("- ") for line in (ROOT / path).read_text(encoding="utf-8").splitlines() if "uses: " in line or "run: " in line]
+
+    assert steps("pysdm/howwrong.yml") == steps(".github/workflows/pysdm.yml")
+    assert len(steps("pysdm/howwrong.yml")) == 4

@@ -29,7 +29,7 @@ The lists are in [`evidence/pulls`](evidence/pulls). Not every one of these chan
 | After week 8 | The group decides what stays switched on. A last call about the reasons | 30 minutes |
 | End of September | I ask once which parts are still in use | 5 minutes |
 
-A group can switch off any part, or stop, at any time. That is a result too.
+Together this is about an hour every two weeks. A group can switch off any part, or stop, at any time. That is a result too.
 
 ## What the words mean
 
@@ -66,6 +66,7 @@ The report answers all three either way and gives the counts for each group. A f
 - **Fewer than eight suitable pull requests in a group.** We add merged ones from the months before, with the code and tests as they were then, and count them separately.
 - **Too many false alarms.** The group switches off the part that causes them. I look for the reason, repair it, and we note the date of the change.
 - **Fewer than three groups by 15 May 2027.** The money for each missing group pays for five sessions of two hours, as described below.
+- **Fewer than two groups.** I also ask ten packages whether they want one pull request with tests made this way, and count how many are merged. I open it only where the maintainers say yes. This shows whether they accept such tests, not whether they would keep using the toolkit.
 
 ## Paid sessions with merged pull requests
 
@@ -78,6 +79,6 @@ This shows which warnings people accept and what they cost. It does not show whe
 
 ## Money
 
-The budget has USD 1,000 for each group, as a fee to a person or a donation to the project, for example through its sponsor page. We agree on the way before the start, so that nobody has to go through a university contract for it.
+The budget has USD 1,000 for each group, as a fee to a person or a donation to the project, for example through its sponsor page. We agree on the way before the start, so that nobody has to go through a university contract for it. Extra AI fees that the pilot causes are refunded, up to USD 200 for each group.
 
 This page is a plan and not an offer. Without the grant there is no pilot and no payment. With it, we first agree on everything in writing.

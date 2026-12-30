@@ -1,6 +1,6 @@
 # howwrong
 
-[![tests](https://github.com/OWNER/howwrong/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/howwrong/actions/workflows/test.yml)
+[![tests](https://github.com/MichalZajkowski/howwrong/actions/workflows/test.yml/badge.svg)](https://github.com/MichalZajkowski/howwrong/actions/workflows/test.yml)
 
 **How wrong could your results be before a test notices?**
 
@@ -13,7 +13,7 @@ Tests of research software often run a function without checking its result. Tes
 ## Try it in one minute
 
 ```bash
-git clone https://github.com/OWNER/howwrong && cd howwrong
+git clone https://github.com/MichalZajkowski/howwrong && cd howwrong
 python -m pip install .
 cd examples/heat
 python -m pytest -q tests          # all green
@@ -66,7 +66,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: python -m pip install . pytest
-      - uses: OWNER/howwrong@main
+      - uses: MichalZajkowski/howwrong@main
         with:
           package: mypackage
           changed-since: origin/${{ github.base_ref }}

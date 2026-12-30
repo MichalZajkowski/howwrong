@@ -76,6 +76,12 @@ def summary(check: Check, repeats: dict[str, dict[str, list[str]]]) -> dict:
     }
 
 
+def worst_first(loose: dict) -> list[str]:
+    """Functions for users of the package come before helpers with a leading underscore, then the largest unnoticed error."""
+    helper = lambda key: any(part.startswith("_") and not part.startswith("__") for part in key.replace(":", ".").split("."))
+    return sorted(loose, key=lambda k: (helper(k), -loose[k]["largest_error_missed"], -loose[k]["tests"], k))
+
+
 def markdown(data: dict) -> str:
     package = data["package"]
     functions = data["functions"]
@@ -95,8 +101,8 @@ def markdown(data: dict) -> str:
         out.append("**No function that returns real numbers was run by a passing test, so there was nothing to measure.**")
     if loose:
         out += ["", "## Results that can be 10% wrong", "", "| Function | A result this wrong still passes | Tests that run it |", "|---|---|---|"]
-        ordered = sorted(loose.items(), key=lambda item: (-item[1]["largest_error_missed"], -item[1]["tests"], item[0]))
-        out += [f"| {_name(k, package)} | {NAMES[f['largest_error_missed']]} | {f['tests']} |" for k, f in ordered[:ROWS]] + _more(len(ordered))
+        ordered = worst_first(loose)
+        out += [f"| {_name(k, package)} | {NAMES[loose[k]['largest_error_missed']]} | {loose[k]['tests']} |" for k in ordered[:ROWS]] + _more(len(ordered))
 
     planted = data["planted"]
     total = sum(planted.values())

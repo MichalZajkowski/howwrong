@@ -6,7 +6,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from howwrong import runner
+from howwrong import report, runner
 from howwrong.cli import main
 
 SPEED = {
@@ -182,7 +182,7 @@ def test_a_project_whose_tests_cannot_run_gives_the_reason(project, capsys):
 
 
 def test_a_mistake_that_never_ends_is_stopped(project, capsys, monkeypatch):
-    from howwrong import runner
+    from howwrong import report, runner
 
     project({
         "loop/__init__.py": textwrap.dedent('''
@@ -234,6 +234,12 @@ def test_numba_messages_with_a_relative_path_are_understood():
     check = SimpleNamespace(watch=list(known), package=SimpleNamespace(functions=known))
     message = "Untyped global name '__howwrong__'\n\nFile \"../../data/pkg/fast.py\", line 8:"
     assert runner.Check._compiled_after_all(check, {"failures": [{"message": message}]}) == {"fast:inner"}
+
+
+def test_functions_for_users_are_listed_before_helpers():
+    line = lambda missed, tests: {"largest_error_missed": missed, "tests": tests}
+    loose = {"tank._solve:residual": line(1.0, 90), "tank.flow:_step": line(1.0, 70), "tank.flow:rate": line(0.1, 1), "tank.flow:level": line(1.0, 2), "tank.flow:Tank.__call__": line(1.0, 5)}
+    assert report.worst_first(loose) == ["tank.flow:Tank.__call__", "tank.flow:level", "tank.flow:rate", "tank._solve:residual", "tank.flow:_step"]
 
 
 def test_tests_that_cannot_run_twice_at_once_take_turns(project, capsys):

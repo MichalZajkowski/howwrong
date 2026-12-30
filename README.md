@@ -75,6 +75,8 @@ jobs:
 
 The page appears in the summary of the job. Nothing leaves your runner. [This is such a page](evidence/released/pyet.md), made for the published package pyet 1.5.0.
 
+PySDM compiles its formulas, so it has a version of its own: [`pysdm`](pysdm).
+
 ### With an AI agent
 
 [`skill/SKILL.md`](skill/SKILL.md) tells an agent to take expected values from outside the code, to fill gaps from the published source and not from the code, and never to change an expected value to match the code. [`skill/SPEC_TEMPLATE.md`](skill/SPEC_TEMPLATE.md) is the one page a researcher fills in first. `howwrong brief package.module.function` prints what a function promises without its code, for a person or an agent who writes the tests independently.
@@ -95,7 +97,7 @@ The page appears in the summary of the job. Nothing leaves your runner. [This is
 - It shows what the tests would miss. It does not show that the code is right.
 - A result is only made larger, not smaller, so a test that checks only an upper limit looks better than it is.
 - It changes one function at a time. A mistake in two functions that are tested against each other, such as an operator and its adjoint, needs a plugin like the one in [`evidence/pylops`](evidence/pylops).
-- Functions compiled with numba or JAX are listed, not checked. Code outside Python is not looked at.
+- Functions compiled with numba or JAX are listed, not checked. A package that can switch the compiler off needs a small adapter, like the one in [`pysdm`](pysdm). Code outside Python is not looked at.
 - Tests that need the network, or that give another answer each time, are left out and listed.
 - A helper that only feeds a solver can be listed although a larger value there changes nothing. Helpers come last on the page.
 

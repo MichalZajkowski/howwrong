@@ -1,0 +1,17 @@
+name: howwrong for PySDM
+description: How wrong could a formula that this pull request changes be before a unit test notices?
+inputs:
+  base:
+    description: Git revision to compare with
+    default: HEAD^1
+  budget:
+    description: No longer than this, for example 10m
+    default: 15m
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        BASE: ${{ inputs.base }}
+        BUDGET: ${{ inputs.budget }}
+      run: python "$GITHUB_ACTION_PATH/check.py" --base "$BASE" --budget "$BUDGET" --summary "$GITHUB_STEP_SUMMARY"

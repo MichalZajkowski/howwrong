@@ -33,6 +33,10 @@ One line for each number in the text, in the order of the text. "Repeat it" name
 | five of 49 | pyet functions whose results could double | `released/pyet.md` |
 | a quarter and a third too low | two pyet functions against the published equations, one made-up year of weather | `released/pyet_year.py` |
 | 12 of 63 operators, zeros since October 2020 | PyLops operators doubled in both directions with every test green, and two tests whose input is zero everywhere | `pylops/README.md`, `pylops/double_both.py`, `pylops/zero_input.py` |
+| more than 1,600 unit tests | PySDM 3.2.0: 1,671 pass in the mode that the check needs | `pysdm/README.md`, `pysdm/measure.sh` |
+| all 195 releases since July 2021 | PySDM, the density in the heating formula | `pysdm/heating/releases.py` |
+| 10% too much, 46% too little | PySDM, rise of the potential temperature in a parcel that starts at 1000 hPa and at 400 hPa, against the first law | `pysdm/heating/first_law.py` |
+| a temperature compared with itself | PySDM, `test_energy_conservation` | `pysdm/heating/energy_test.py` |
 | 15 of 18 | mutmut on the demo package | `cases/README.md` |
 | about 2,000 lines | size of the check | `cat src/howwrong/*.py | wc -l` |
 | 70% against 6% on 60 mistakes | trial by the author of Second Witness | [its README](https://github.com/KarimHassan/second-witness) |

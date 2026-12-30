@@ -12,6 +12,7 @@ Everything here was made on 29 and 30 December 2026. Numbers come from the files
 | [`audit`](audit) | What do research packages tell AI agents about tests? 168 packages. |
 | [`cases`](cases) | Three mistakes that green tests confirmed: since when, and how large? pythermalcomfort, MetPy and HydroErr. A test template that accepts a wrong operator. And mutmut on the demo package. |
 | [`pylops`](pylops) | What can a dot test and an inversion not see? Every operator of PyLops doubled, forward and adjoint. |
+| [`pysdm`](pysdm) | What does the check find in a cloud model with more than 1,600 unit tests? A heating formula with one factor too many, in every release, and why each test stays green. |
 | [`agent-prs`](agent-prs) | What does the check say about two pull requests that an agent wrote? |
 | [`pulls`](pulls) | How many pull requests change both code and tests, and how many wait for a person? |
 

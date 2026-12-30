@@ -17,7 +17,7 @@ How many pull requests can we expect? We counted what was merged in the eight we
 | [clawpack/geoclaw](https://github.com/clawpack/geoclaw) | 29 | 15 |
 | [pyet-org/pyet](https://github.com/pyet-org/pyet) | 4 | 3 |
 
-The lists are in [`evidence/pulls`](evidence/pulls). Not every one of these changes a formula, so this is an upper limit.
+The lists are in [`evidence/pulls`](evidence/pulls). Not every one of these changes a formula, so this is an upper limit. Without the releases that only collect other pull requests PyLops has 26 and pythermalcomfort 11. We read the 55 of PyLops, pvlib and pythermalcomfort: 13 corrected a wrong number, and 23 changed a special case or an error message ([`evidence/corrected`](evidence/corrected)).
 
 ## What a group does
 

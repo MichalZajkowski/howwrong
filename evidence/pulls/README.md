@@ -11,7 +11,7 @@ Counted on 30 December 2026 on the public pages of GitHub: pull requests merged 
 | [clawpack/geoclaw](https://github.com/clawpack/geoclaw) | 29 | 15 |
 | [pyet-org/pyet](https://github.com/pyet-org/pyet) | 4 | 3 |
 
-A pull request counts in the last column when its list of changed files has at least one Python file of the package (not only `__init__.py` or a version file) and at least one file in a test folder or with a name that starts with `test_`. For statsmodels only the 100 newest were looked at. Whether an AI agent took part is not known.
+A pull request counts in the last column when its list of changed files has at least one Python file of the package (not only `__init__.py` or a version file) and at least one file in a test folder or with a name that starts with `test_`. For statsmodels only the 100 newest were looked at. Whether an AI agent took part is not known. Four of these pull requests are releases that collect others: PyLops 845 and pythermalcomfort 536, 586 and 591. Without them PyLops has 26 and pythermalcomfort 11. What the 55 of PyLops, pvlib and pythermalcomfort did is in [`corrected`](../corrected).
 
 This is an upper limit for the pilots, because not every change of code is a change of a formula. It shows that large packages have enough of them in eight weeks, and that a small one needs the rule for merged pull requests in [`PILOT.md`](../../PILOT.md).
 

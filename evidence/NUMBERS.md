@@ -43,7 +43,10 @@ One line for each number in the text, in the order of the text. "Repeat it" name
 | 500 CI runs in ten projects | another project of the applicant | [oss-ci-machine-time](https://github.com/MichalZajkowski/oss-ci-machine-time) |
 | two quotes of the maintainers of pyet | issue 107, opened on 12 December 2026, read on 30 December 2026 | [issue 107](https://github.com/pyet-org/pyet/issues/107) |
 | 19 pull requests of an agent | open in pythermalcomfort on 30 December 2026 with the label "ai: unreviewed" | `pulls/README.md` |
-| 14, 18 and 27 pull requests | merged in the eight weeks to 29 December 2026 in pythermalcomfort, pvlib and PyLops, changing both code and tests | `pulls/README.md` |
+| 55 pull requests, 26, 18 and 11 per project | merged in the eight weeks to 29 December 2026 in PyLops, pvlib and pythermalcomfort, changing both code and tests, without four releases that collect the others | `corrected/pulls.json`, the list in `pulls/README.md` |
+| thirteen corrected results, two to nine years | read in the 55 pull requests, repeated on the old code, dated with the old releases | `corrected/wrong_results.py`, `corrected/since_when.py` |
+| 387 instead of 159 W/m² | pvlib, `gti_dirint`, a south-facing roof on a June evening, before and after pull request 3028 | `corrected/wrong_results.py` |
+| three, five and five of the 13 | the check on the code before each correction: it points at a wrong function, the tests were strict, it cannot measure the function | `corrected/corrected.json` |
 
 ## In the budget file
 

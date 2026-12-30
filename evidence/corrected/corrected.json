@@ -1,0 +1,408 @@
+[
+ {
+  "repo": "pylops",
+  "n": 895,
+  "what": "two of three converted-wave reflection coefficients (missing factor, wrong angle)",
+  "first_wrong_release": "v1.14.0",
+  "released": "2021-07-09",
+  "corrected": "2026-12-28",
+  "years": 5.5,
+  "check": "points",
+  "before": {
+   "pylops.avo.avo:ps": {
+    "tests": 18,
+    "smallest_error_noticed": null,
+    "largest_error_missed": 1.0,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.avo.avo:ps": {
+    "tests": 19,
+    "smallest_error_noticed": 0.1,
+    "largest_error_missed": 0.01,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 893,
+  "what": "adjoint of complex sparse matrices without the conjugate",
+  "first_wrong_release": "v1.7.0",
+  "released": "2019-11-10",
+  "corrected": "2026-12-28",
+  "years": 7.1,
+  "check": "cannot",
+  "before": {},
+  "after": {}
+ },
+ {
+  "repo": "pylops",
+  "n": 886,
+  "what": "interpolation along the wrong axis for negative axes",
+  "first_wrong_release": "v2.0.0",
+  "released": "2022-10-12",
+  "corrected": "2026-12-20",
+  "years": 4.2,
+  "check": "cannot",
+  "before": {
+   "pylops.signalprocessing.interp:_sincinterp": {
+    "tests": 14,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.signalprocessing.interp:_sincinterp": {
+    "tests": 18,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 873,
+  "what": "norm of another residual returned, and not its root",
+  "first_wrong_release": "v1.12.0",
+  "released": "2020-11-22",
+  "corrected": "2026-12-09",
+  "years": 6.0,
+  "check": "cannot",
+  "before": {
+   "pylops.optimization.cls_basic:CGLS.step": {
+    "tests": 83,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.optimization.cls_basic:CGLS.step": {
+    "tests": 83,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 872,
+  "what": "scale of random probes, trace estimates too large by m/(m-2)",
+  "first_wrong_release": "v1.16.0",
+  "released": "2021-12-11",
+  "corrected": "2026-12-11",
+  "years": 5.0,
+  "check": "points",
+  "before": {
+   "pylops.utils.estimators:_sampler_rayleigh": {
+    "tests": 6,
+    "smallest_error_noticed": 1.0,
+    "largest_error_missed": 0.1,
+    "compiled": false
+   },
+   "pylops.utils.estimators:trace_hutchinson": {
+    "tests": 8,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.utils.estimators:trace_hutchpp": {
+    "tests": 6,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.utils.estimators:trace_nahutchpp": {
+    "tests": 6,
+    "smallest_error_noticed": null,
+    "largest_error_missed": 1.0,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.utils.estimators:_sampler_rayleigh": {
+    "tests": 7,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.utils.estimators:trace_hutchinson": {
+    "tests": 10,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.utils.estimators:trace_hutchpp": {
+    "tests": 6,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.utils.estimators:trace_nahutchpp": {
+    "tests": 5,
+    "smallest_error_noticed": 0.1,
+    "largest_error_missed": 0.01,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 869,
+  "what": "parallel loop overwrote its own sums",
+  "first_wrong_release": "v2.1.0",
+  "released": "2023-03-17",
+  "corrected": "2026-12-05",
+  "years": 3.7,
+  "check": "cannot",
+  "before": {
+   "pylops.signalprocessing.nonstatconvolve2d:NonStationaryConvolve2D._matvec_rmatvec": {
+    "tests": 5,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.signalprocessing.nonstatconvolve3d:NonStationaryConvolve3D._matvec_rmatvec": {
+    "tests": 3,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.signalprocessing.nonstatconvolve2d:NonStationaryConvolve2D._matvec_rmatvec": {
+    "tests": 8,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.signalprocessing.nonstatconvolve3d:NonStationaryConvolve3D._matvec_rmatvec": {
+    "tests": 6,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 851,
+  "what": "damping factor not squared when a starting model is given",
+  "first_wrong_release": "v2.0.0",
+  "released": "2022-10-12",
+  "corrected": "2026-11-16",
+  "years": 4.1,
+  "check": "strict",
+  "before": {
+   "pylops.optimization.cls_basic:CGLS.setup": {
+    "tests": 67,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.optimization.cls_basic:CGLS.setup": {
+    "tests": 83,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 841,
+  "what": "angles and aperture calculated in samples instead of metres",
+  "first_wrong_release": "v2.0.0",
+  "released": "2022-10-12",
+  "corrected": "2026-11-07",
+  "years": 4.1,
+  "check": "strict",
+  "before": {
+   "pylops.waveeqprocessing._kirchhoff_cuda:_KirchhoffCudaHelper._call_dynamic": {
+    "tests": 0,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_matvec": {
+    "tests": 2,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_rmatvec": {
+    "tests": 2,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._matvec": {
+    "tests": 15,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._rmatvec": {
+    "tests": 15,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.waveeqprocessing._kirchhoff_cuda:_KirchhoffCudaHelper._call_dynamic": {
+    "tests": 0,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_matvec": {
+    "tests": 3,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_rmatvec": {
+    "tests": 2,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._matvec": {
+    "tests": 16,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   },
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._rmatvec": {
+    "tests": 15,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 837,
+  "what": "dense matrix transposed",
+  "first_wrong_release": "v2.1.0",
+  "released": "2023-03-17",
+  "corrected": "2026-11-04",
+  "years": 3.6,
+  "check": "points",
+  "before": {
+   "pylops.signalprocessing.nonstatconvolve1d:NonStationaryConvolve1D.todense": {
+    "tests": 0,
+    "smallest_error_noticed": null,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pylops.signalprocessing.nonstatconvolve1d:NonStationaryConvolve1D.todense": {
+    "tests": 2,
+    "smallest_error_noticed": 0.01,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pylops",
+  "n": 818,
+  "what": "filter applied along the wrong axis when axes are not sorted",
+  "first_wrong_release": "v2.0.0",
+  "released": "2022-10-12",
+  "corrected": "2026-11-21",
+  "years": 4.1,
+  "check": "cannot",
+  "before": {},
+  "after": {}
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3069,
+  "what": "sign of the band gap term in the De Soto fit",
+  "first_wrong_release": "v0.11.2",
+  "released": "2024-12-16",
+  "corrected": "2026-12-29",
+  "years": 2.0,
+  "check": "strict",
+  "before": {
+   "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_extract_sdm_params": {
+    "tests": 1,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_extract_sdm_params": {
+    "tests": 1,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3028,
+  "what": "clearness index of the wrong branch used in the lookup",
+  "first_wrong_release": "v0.6.0",
+  "released": "2018-09-17",
+  "corrected": "2026-12-29",
+  "years": 8.3,
+  "check": "strict",
+  "before": {
+   "pvlib.irradiance:_gti_dirint_gte_90": {
+    "tests": 1,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pvlib.irradiance:_gti_dirint_gte_90": {
+    "tests": 2,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2978,
+  "what": "clear-sky irradiance cut to whole numbers for integer input",
+  "first_wrong_release": "v0.5.1",
+  "released": "2017-10-17",
+  "corrected": "2026-12-06",
+  "years": 9.1,
+  "check": "strict",
+  "before": {
+   "pvlib.clearsky:haurwitz": {
+    "tests": 2,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  },
+  "after": {
+   "pvlib.clearsky:haurwitz": {
+    "tests": 3,
+    "smallest_error_noticed": 0.001,
+    "largest_error_missed": null,
+    "compiled": false
+   }
+  }
+ }
+]

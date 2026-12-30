@@ -1,0 +1,761 @@
+[
+ {
+  "repo": "pylops",
+  "n": 898,
+  "merged": "2026-12-28",
+  "kind": "special case",
+  "sha": "7e6d0068fc5915c7632c425b9b55c236e0cfe4c3",
+  "base": "442b5833c721fb3ea2927a44d853f244381143b7",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.nonstatconvolve1d:NonStationaryFilters1D.__init__",
+   "pylops.signalprocessing.nonstatconvolve1d:NonStationaryFilters1D._matvec",
+   "pylops.signalprocessing.nonstatconvolve1d:NonStationaryFilters1D._rmatvec"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 896,
+  "merged": "2026-12-28",
+  "kind": "other",
+  "sha": "8f02acc82eb3f826ad877c080eaee7f83b04e294",
+  "base": "b5928601c996a57fab2b876c369ca546d0e1c95b",
+  "functions_with_changed_code": [
+   "pylops.waveeqprocessing.gravity:Gravity.__init__",
+   "pylops.waveeqprocessing.gravity:Gravity._check_axis",
+   "pylops.waveeqprocessing.gravity:Gravity._prism_kernel",
+   "pylops.waveeqprocessing.gravity:Gravity._point_kernel",
+   "pylops.waveeqprocessing.gravity:Gravity._grav_matvec",
+   "pylops.waveeqprocessing.gravity:Gravity._grav_rmatvec",
+   "pylops.waveeqprocessing.gravity:Gravity._register_multiplications",
+   "pylops.waveeqprocessing.gravity:Gravity._matvec",
+   "pylops.waveeqprocessing.gravity:Gravity._rmatvec"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 895,
+  "merged": "2026-12-28",
+  "kind": "wrong number",
+  "sha": "98899cd89359dc3591c1de91301f9191ba9e4f12",
+  "base": "3a9cb795a20ae0e88c5b922348e818c4d60dce10",
+  "functions_with_changed_code": [
+   "pylops.avo.avo:ps"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 894,
+  "merged": "2026-12-28",
+  "kind": "special case",
+  "sha": "b171176b0c260985afd41238494e19e8df870633",
+  "base": "98899cd89359dc3591c1de91301f9191ba9e4f12",
+  "functions_with_changed_code": [
+   "pylops.optimization.cls_basic:LSQR.setup",
+   "pylops.optimization.cls_basic:LSQR.run"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 893,
+  "merged": "2026-12-28",
+  "kind": "wrong number",
+  "sha": "442b5833c721fb3ea2927a44d853f244381143b7",
+  "base": "1db6bc88c09210a63afaed90bb84ac6034484c8b",
+  "functions_with_changed_code": [
+   "pylops.basicoperators.matrixmult:MatrixMult.__init__"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 887,
+  "merged": "2026-12-21",
+  "kind": "other",
+  "sha": "530c67f0d0df1a6d864962bb3af505c5658146cb",
+  "base": "6510d593eefa335ede64cbb9dfc567c91c12e43f",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.demosaicing:Demosaicing.__init__",
+   "pylops.signalprocessing.demosaicing:Demosaicing._matvec",
+   "pylops.signalprocessing.demosaicing:Demosaicing._rmatvec"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 886,
+  "merged": "2026-12-20",
+  "kind": "wrong number",
+  "sha": "6510d593eefa335ede64cbb9dfc567c91c12e43f",
+  "base": "9083815eb6140ebda7f5695a53a94d0f6a02372a",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.interp:_sincinterp"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 885,
+  "merged": "2026-12-20",
+  "kind": "special case",
+  "sha": "f94487f03525b809e0a858e06e2de3eceaa6ccc2",
+  "base": "d93f28700c6492f84d51819149d9ae09e5871616",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.fredholm1:Fredholm1._matvec",
+   "pylops.signalprocessing.fredholm1:Fredholm1._rmatvec",
+   "pylops.waveeqprocessing.mdd:MDD"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 882,
+  "merged": "2026-12-19",
+  "kind": "special case",
+  "sha": "c751ab758fd323356c5087839d58a52e7ea6788e",
+  "base": "b958fb05b7a846ad80b93e3ede6a1361a51a6a6f",
+  "functions_with_changed_code": [
+   "pylops.linearoperator:LinearOperator.dot"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 873,
+  "merged": "2026-12-09",
+  "kind": "wrong number",
+  "sha": "b0db70a37c98bf211090c7c9228c9a2c61ca226b",
+  "base": "118a4460fd3ce92b5654ea41b49a200879fdcda6",
+  "functions_with_changed_code": [
+   "pylops.optimization.cls_basic:CGLS.step",
+   "pylops.optimization.cls_basic:CGLS.finalize"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 872,
+  "merged": "2026-12-11",
+  "kind": "wrong number",
+  "sha": "ce5620e845617da3709e0456861b48ae0c9c3a8c",
+  "base": "b0db70a37c98bf211090c7c9228c9a2c61ca226b",
+  "functions_with_changed_code": [
+   "pylops.utils.estimators:_sampler_rayleigh",
+   "pylops.utils.estimators:trace_hutchinson",
+   "pylops.utils.estimators:trace_hutchpp",
+   "pylops.utils.estimators:trace_nahutchpp"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 871,
+  "merged": "2026-12-06",
+  "kind": "special case",
+  "sha": "118a4460fd3ce92b5654ea41b49a200879fdcda6",
+  "base": "bc45a5c7c88b4003e7bb4076379704dbda47a6c0",
+  "functions_with_changed_code": [
+   "pylops.basicoperators.spread:Spread.__init__",
+   "pylops.utils._pwd2d:_triangular_smoothing_from_boxcars",
+   "pylops.utils.signalprocessing:pwd_slope_estimate"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 870,
+  "merged": "2026-12-05",
+  "kind": "special case",
+  "sha": "bc45a5c7c88b4003e7bb4076379704dbda47a6c0",
+  "base": "d1c885ea869739f579df8f97f141fed4b61d5ffe",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.nonstatconvolve2d:NonStationaryFilters2D.__init__",
+   "pylops.signalprocessing.nonstatconvolve2d:NonStationaryFilters2D.__rmatvec"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 869,
+  "merged": "2026-12-05",
+  "kind": "wrong number",
+  "sha": "d1c885ea869739f579df8f97f141fed4b61d5ffe",
+  "base": "2c75b13843f59e0c334de65499ea635e6214a4db",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.nonstatconvolve2d:NonStationaryConvolve2D.__init__",
+   "pylops.signalprocessing.nonstatconvolve2d:NonStationaryConvolve2D._matvec_rmatvec",
+   "pylops.signalprocessing.nonstatconvolve3d:NonStationaryConvolve3D.__init__",
+   "pylops.signalprocessing.nonstatconvolve3d:NonStationaryConvolve3D._matvec_rmatvec"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 864,
+  "merged": "2026-12-11",
+  "kind": "other",
+  "sha": "831d19689df140bba3997811509e46681213716a",
+  "base": "ce5620e845617da3709e0456861b48ae0c9c3a8c",
+  "functions_with_changed_code": [
+   "pylops.optimization.cls_sparsity:_softthreshold",
+   "pylops.optimization.cls_sparsity:ISTA.memory_usage",
+   "pylops.optimization.cls_sparsity:ISTA.setup",
+   "pylops.optimization.cls_sparsity:ISTA._threshold_coefficients",
+   "pylops.optimization.cls_sparsity:ISTA._regularization_cost",
+   "pylops.optimization.cls_sparsity:ISTA.step",
+   "pylops.optimization.cls_sparsity:ISTA.run",
+   "pylops.optimization.cls_sparsity:ISTA.solve",
+   "pylops.optimization.cls_sparsity:FISTA.memory_usage",
+   "pylops.optimization.cls_sparsity:FISTA.step",
+   "pylops.optimization.cls_sparsity:FISTA.run",
+   "pylops.optimization.sparsity:ista",
+   "pylops.optimization.sparsity:fista"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 860,
+  "merged": "2026-12-04",
+  "kind": "special case",
+  "sha": "3955e79de023bdda1ad0d6a1c9ee0abaf7f67e38",
+  "base": "2918f8223e3de65406b1da871481234158b74ac4",
+  "functions_with_changed_code": [
+   "pylops.avo.prestack:PrestackInversion",
+   "pylops.basicoperators.diagonal:Diagonal.__init__",
+   "pylops.basicoperators.diagonal:Diagonal.matrix",
+   "pylops.basicoperators.diagonal:Diagonal.todense"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 859,
+  "merged": "2026-12-03",
+  "kind": "other",
+  "sha": "48e5f30c0575a77037ca80e5f93eef649a542685",
+  "base": "fe76fae4975fbdcde720e37ed2b40b33d28154b9",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pylops",
+  "n": 858,
+  "merged": "2026-12-28",
+  "kind": "other",
+  "sha": "1db6bc88c09210a63afaed90bb84ac6034484c8b",
+  "base": "b171176b0c260985afd41238494e19e8df870633",
+  "functions_with_changed_code": [
+   "pylops.basicoperators.blockdiag:BlockDiag.__init__",
+   "pylops.basicoperators.diagonal:Diagonal.lipschitz",
+   "pylops.basicoperators.identity:Identity.__init__",
+   "pylops.basicoperators.kronecker:Kronecker.__init__",
+   "pylops.basicoperators.pad:Pad.__init__",
+   "pylops.basicoperators.restriction:Restriction.__init__",
+   "pylops.orthogonaloperator:OrthogonalOperator.__rmul__",
+   "pylops.orthogonaloperator:OrthogonalOperator.__pow__",
+   "pylops.orthogonaloperator:OrthogonalOperator.__neg__",
+   "pylops.orthogonaloperator:OrthogonalOperator._adjoint",
+   "pylops.orthogonaloperator:OrthogonalOperator._transpose",
+   "pylops.orthogonaloperator:OrthogonalOperator.dot",
+   "pylops.orthogonaloperator:OrthogonalOperator.conj",
+   "pylops.orthogonaloperator:OrthogonalOperator.div",
+   "pylops.orthogonaloperator:OrthogonalOperator.__truediv__",
+   "pylops.orthogonaloperator:OrthogonalOperator.lipschitz",
+   "pylops.orthogonaloperator:OrthogonalOperator.cond",
+   "pylops.orthogonaloperator:_adjoint_orthogonality",
+   "pylops.orthogonaloperator:_product_orthogonality",
+   "pylops.orthogonaloperator:_orthogonal_like",
+   "pylops.orthogonaloperator:_OrthogonalConjLinearOperator._adjoint",
+   "pylops.signalprocessing._baseffts:_fft_orthogonality",
+   "pylops.signalprocessing._baseffts:_BaseFFT.__init__",
+   "pylops.signalprocessing._baseffts:_BaseFFTND.__init__",
+   "pylops.signalprocessing.dwt:_orthogonalwavelet",
+   "pylops.signalprocessing.dwt:DWT.__init__",
+   "pylops.signalprocessing.dwt2d:DWT2D.__init__",
+   "pylops.signalprocessing.dwtnd:DWTND.__init__",
+   "pylops.signalprocessing.swt:SWT.__init__",
+   "pylops.signalprocessing.swt2d:SWT2D.__init__",
+   "pylops.signalprocessing.swtnd:SWTND.__init__"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 851,
+  "merged": "2026-11-16",
+  "kind": "wrong number",
+  "sha": "9a52e01bab20551314c2430a53f9d581c050eb8d",
+  "base": "834f1be9809fd733c7409d9a33690ff31d33c1e6",
+  "functions_with_changed_code": [
+   "pylops.optimization.cls_basic:CGLS._print_setup",
+   "pylops.optimization.cls_basic:CGLS.setup"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 849,
+  "merged": "2026-12-20",
+  "kind": "other",
+  "sha": "9083815eb6140ebda7f5695a53a94d0f6a02372a",
+  "base": "f94487f03525b809e0a858e06e2de3eceaa6ccc2",
+  "functions_with_changed_code": [
+   "pylops.optimization.basic:cg",
+   "pylops.optimization.cls_basic:CG._compute_cost",
+   "pylops.optimization.cls_basic:CG.setup",
+   "pylops.optimization.cls_basic:CG.step",
+   "pylops.optimization.cls_basic:CG.run",
+   "pylops.optimization.cls_basic:CG.solve",
+   "pylops.optimization.cls_basic:CGLS._print_setup"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 845,
+  "merged": "2026-11-12",
+  "kind": "release",
+  "sha": "29d111a4c302eb5569d6db0961c3a37fe8331e8a",
+  "base": "2a8b48fea5fd6575b84e1daf3eb64ddbca950e92",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pylops",
+  "n": 841,
+  "merged": "2026-11-07",
+  "kind": "wrong number",
+  "sha": "ec96e6444d4337cc6f537619cad1d858e7937c29",
+  "base": "06dc2761b4ffc1e6ae899f78a1a950d850a622c4",
+  "functions_with_changed_code": [
+   "pylops.waveeqprocessing._kirchhoff_cuda:_KirchhoffCudaHelper._ampsrcrec_kirch_matvec_cuda",
+   "pylops.waveeqprocessing._kirchhoff_cuda:_KirchhoffCudaHelper._ampsrcrec_kirch_rmatvec_cuda",
+   "pylops.waveeqprocessing._kirchhoff_cuda:_KirchhoffCudaHelper._call_dynamic",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff.__init__",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_matvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_rmatvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._matvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._rmatvec"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 840,
+  "merged": "2026-12-05",
+  "kind": "other",
+  "sha": "a1233aee565b432db284b183d11d0c434fa323e4",
+  "base": "06d89a8e1f3a6f2efef6cd9afe9680e1445200c6",
+  "functions_with_changed_code": [
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff.__init__",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._wavelet_reshaping",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._travsrcrec_kirch_matvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._travsrcrec_kirch_rmatvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_matvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._ampsrcrec_kirch_rmatvec",
+   "pylops.waveeqprocessing.kirchhoff:Kirchhoff._register_multiplications"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 837,
+  "merged": "2026-11-04",
+  "kind": "wrong number",
+  "sha": "06dc2761b4ffc1e6ae899f78a1a950d850a622c4",
+  "base": "ff570ab8594658c29542531969fbe2ee183fe2b4",
+  "functions_with_changed_code": [
+   "pylops.signalprocessing.nonstatconvolve1d:NonStationaryConvolve1D.todense"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 836,
+  "merged": "2026-11-22",
+  "kind": "other",
+  "sha": "fa97e2a7c9838d7b4bdfa212f34f698e886f1ade",
+  "base": "3b7c53b0184bd440ea7a18e8db953a8feb009feb",
+  "functions_with_changed_code": [
+   "pylops.avo.avo:zoeppritz_scattering",
+   "pylops.avo.avo:approx_zoeppritz_pp",
+   "pylops.avo.avo:akirichards",
+   "pylops.avo.avo:fatti",
+   "pylops.avo.avo:ps",
+   "pylops.avo.prestack:PrestackLinearModelling"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 818,
+  "merged": "2026-11-21",
+  "kind": "wrong number",
+  "sha": "3b7c53b0184bd440ea7a18e8db953a8feb009feb",
+  "base": "320ba819bbcc6ec0bc8cb833c31f2af983bc9aef",
+  "functions_with_changed_code": [
+   "pylops.basicoperators.smoothing2d:Smoothing2D.__init__",
+   "pylops.basicoperators.smoothingnd:SmoothingND.__init__",
+   "pylops.signalprocessing.convolve2d:Convolve2D.__init__",
+   "pylops.signalprocessing.convolvend:ConvolveND.__init__"
+  ]
+ },
+ {
+  "repo": "pylops",
+  "n": 813,
+  "merged": "2026-11-28",
+  "kind": "other",
+  "sha": "58983bc4dc6ee451ce895d77a19b4b27efee5150",
+  "base": "15ee1791b810f7346aeab3b33e827faf77a4c165",
+  "functions_with_changed_code": [
+   "pylops.linearoperator:LinearOperator.lipschitz"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3069,
+  "merged": "2026-12-29",
+  "kind": "wrong number",
+  "sha": "acebbc68e2d0da64d3017dfeaa08a1cb8a46f124",
+  "base": "6ecdde2a7c82173514bf04936bd8366e45c81663",
+  "functions_with_changed_code": [
+   "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_extract_sdm_params"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3062,
+  "merged": "2026-12-28",
+  "kind": "special case",
+  "sha": "14b735b65e983ee84bc649d50a35a76c06905eb7",
+  "base": "97f34e689115798944cf73abb9cc167597b59c1c",
+  "functions_with_changed_code": [
+   "pvlib.pvsystem:sapm"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3028,
+  "merged": "2026-12-29",
+  "kind": "wrong number",
+  "sha": "463bae1f53f9bb843f2cea135ee02a865798b2c2",
+  "base": "acebbc68e2d0da64d3017dfeaa08a1cb8a46f124",
+  "functions_with_changed_code": [
+   "pvlib.irradiance:_gti_dirint_gte_90"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3024,
+  "merged": "2026-12-27",
+  "kind": "special case",
+  "sha": "23eedb2175b29a98ab0917549c508a6e0c6679a5",
+  "base": "a04ca7e83e2cf5608b98b07dae06aac8d954b510",
+  "functions_with_changed_code": [
+   "pvlib.singlediode:bishop88_v_from_i"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3009,
+  "merged": "2026-12-16",
+  "kind": "special case",
+  "sha": "2b7b3b91982c855095a56925cedaa84dcb774747",
+  "base": "14646924ad5450f3e76b2de063739d4ad0cf0943",
+  "functions_with_changed_code": [
+   "pvlib.shading:masking_angle_passias"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 3005,
+  "merged": "2026-12-13",
+  "kind": "other",
+  "sha": "b0261797e327be23a071d756a703b94e0faccda9",
+  "base": "35069d17201a0d0790b797c14e9c5d2b8a8d0be8",
+  "functions_with_changed_code": [
+   "pvlib.iotools.surfrad:get_surfrad"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2999,
+  "merged": "2026-12-16",
+  "kind": "special case",
+  "sha": "30dbf9d1b5496b2ff9e8347561e1e8b73420c04f",
+  "base": "2b7b3b91982c855095a56925cedaa84dcb774747",
+  "functions_with_changed_code": [
+   "pvlib.singlediode:bishop88_i_from_v",
+   "pvlib.singlediode:bishop88_v_from_i",
+   "pvlib.singlediode:bishop88_mpp",
+   "pvlib.singlediode:_brentq_nan"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2987,
+  "merged": "2026-12-15",
+  "kind": "special case",
+  "sha": "2663cd52a8182d74f773365deec2d9b171330bab",
+  "base": "6d06e84eeb912ef35aa2a2377f04de0dd69637b8",
+  "functions_with_changed_code": [
+   "pvlib.irradiance:dirint",
+   "pvlib.irradiance:_temp_dew_dirint",
+   "pvlib.irradiance:dirindex"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2981,
+  "merged": "2026-12-09",
+  "kind": "special case",
+  "sha": "f2aae4538e81a48fcacf8399d9ed0276ac8f4e6a",
+  "base": "494615005d134c66f62e3b9dd7b0378b186e32e9",
+  "functions_with_changed_code": [
+   "pvlib.modelchain:ModelChain._check_dc_voltage",
+   "pvlib.modelchain:ModelChain.sandia_inverter",
+   "pvlib.modelchain:ModelChain.adr_inverter"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2979,
+  "merged": "2026-12-12",
+  "kind": "special case",
+  "sha": "35069d17201a0d0790b797c14e9c5d2b8a8d0be8",
+  "base": "3a7206fe39578d7d0e5e191fab7e258a7d94493a",
+  "functions_with_changed_code": [
+   "pvlib.irradiance:klucher"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2978,
+  "merged": "2026-12-06",
+  "kind": "wrong number",
+  "sha": "62cb7b2c32dcb4e2030300d735757d6974d906c0",
+  "base": "75bf18359b13f8292231f6cb4cb688b731176cc1",
+  "functions_with_changed_code": [
+   "pvlib.clearsky:haurwitz"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2977,
+  "merged": "2026-12-06",
+  "kind": "special case",
+  "sha": "75bf18359b13f8292231f6cb4cb688b731176cc1",
+  "base": "35f601ff86eb0ccb102e06e38600c5e6c6a8678d",
+  "functions_with_changed_code": [
+   "pvlib.shading:masking_angle_passias"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2976,
+  "merged": "2026-12-15",
+  "kind": "special case",
+  "sha": "6d06e84eeb912ef35aa2a2377f04de0dd69637b8",
+  "base": "fb1773e81e7b14f3ce1647840eea0c519e7c67c3",
+  "functions_with_changed_code": [
+   "pvlib.inverter:_sandia_limits",
+   "pvlib.inverter:sandia"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2975,
+  "merged": "2026-12-09",
+  "kind": "other",
+  "sha": "494615005d134c66f62e3b9dd7b0378b186e32e9",
+  "base": "1ac14959ca7d573a7af6749dd83b389d4eb89282",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2948,
+  "merged": "2026-11-21",
+  "kind": "other",
+  "sha": "77c352874df19f30255b22d1d1a5169fb0c21acf",
+  "base": "c5a4feec2d8e0f8a366cf564cbffc97b723d6545",
+  "functions_with_changed_code": [
+   "pvlib.iotools.psm4:get_nsrdb_psm4_aggregated",
+   "pvlib.iotools.psm4:get_nsrdb_psm4_tmy",
+   "pvlib.iotools.psm4:get_nsrdb_psm4_conus",
+   "pvlib.iotools.psm4:get_nsrdb_psm4_full_disc",
+   "pvlib.iotools.psm4:get_nsrdb_psm4_polar",
+   "pvlib.iotools.psm4:get_nsrdb_psm4_polar_tmy",
+   "pvlib.tools:_format_wkt_point"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2942,
+  "merged": "2026-12-02",
+  "kind": "special case",
+  "sha": "35f601ff86eb0ccb102e06e38600c5e6c6a8678d",
+  "base": "b8a02a404ca3dc1bcb32437f3138d4d749c53f96",
+  "functions_with_changed_code": [
+   "pvlib.iam:_schlick_diffuse_sky",
+   "pvlib.iam:schlick_diffuse"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2931,
+  "merged": "2026-12-14",
+  "kind": "other",
+  "sha": "dff94be24587f9c6f7df2c823fb0cbe420cc6724",
+  "base": "b0261797e327be23a071d756a703b94e0faccda9",
+  "functions_with_changed_code": [
+   "pvlib.iotools.solcast:get_solcast_tmy",
+   "pvlib.iotools.solcast:get_solcast_historic",
+   "pvlib.iotools.solcast:get_solcast_forecast",
+   "pvlib.iotools.solcast:get_solcast_live",
+   "pvlib.iotools.solcast:_parse_period_end",
+   "pvlib.iotools.solcast:_solcast2pvlib"
+  ]
+ },
+ {
+  "repo": "pvlib-python",
+  "n": 2878,
+  "merged": "2026-12-16",
+  "kind": "other",
+  "sha": "ee9c0e7092092a9f3fc0ddcdee5760b42dfd6c8d",
+  "base": "30dbf9d1b5496b2ff9e8347561e1e8b73420c04f",
+  "functions_with_changed_code": [
+   "pvlib.ivtools.sdm.villalva:_villalva_params_at_rs",
+   "pvlib.ivtools.sdm.villalva:fit_villalva",
+   "pvlib.pvsystem:calcparams_villalva"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 595,
+  "merged": "2026-12-17",
+  "kind": "other",
+  "sha": "3b7e8e523e6985c29b1d3efb1ad8cd3f5adf3af5",
+  "base": "cd1c302974b42f6da92f5af824953764d7a91fa7",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 591,
+  "merged": "2026-12-16",
+  "kind": "release",
+  "sha": "884b66f0de272b6dbaa8bbfc24ee8c49736e0901",
+  "base": "42509e3b3641aa8607cbdc55c2843a7971a07888",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 589,
+  "merged": "2026-12-16",
+  "kind": "special case",
+  "sha": "f40ae9ccd2d493e7ce50ab47892e52aaf93bd171",
+  "base": "2144da0ea4d8b667eee986a533cd19b9d853669e",
+  "functions_with_changed_code": [
+   "pythermalcomfort._internal.ashrae55:_check_ashrae55_compliance",
+   "pythermalcomfort.models.ankle_draft:ankle_draft"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 586,
+  "merged": "2026-12-16",
+  "kind": "release",
+  "sha": "18c75cee3ee3c9ee38392b8e17480eb29114b420",
+  "base": "9f911bd11793330e7e5caf8708934dfd743842ff",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 585,
+  "merged": "2026-12-15",
+  "kind": "other",
+  "sha": "bdac12c68bc57bed9e802d911c2e1b1c35614ae9",
+  "base": "41168a45cc98def39c965b22d344cb50e3178a86",
+  "functions_with_changed_code": [
+   "pythermalcomfort.models.set_tmp:set_tmp"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 581,
+  "merged": "2026-12-14",
+  "kind": "special case",
+  "sha": "41168a45cc98def39c965b22d344cb50e3178a86",
+  "base": "87551a40aa47c7d09815d688183a65919b00c0c4",
+  "functions_with_changed_code": [
+   "pythermalcomfort.models.set_tmp:set_tmp"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 569,
+  "merged": "2026-12-09",
+  "kind": "other",
+  "sha": "e12ab361df9ecd3cec0d8cf179e2a643b531d246",
+  "base": "6dbfebd5880c42de0a56779c26c6034837a5b120",
+  "functions_with_changed_code": [
+   "pythermalcomfort.classes_input:SportsHeatStressInputs.__init__",
+   "pythermalcomfort.models.sports_heat_stress_risk:sports_heat_stress_risk",
+   "pythermalcomfort.models.sports_heat_stress_risk:_calc_risk_single_value"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 564,
+  "merged": "2026-12-08",
+  "kind": "special case",
+  "sha": "86b640187c5b8773dd0287b3b2abf8a303e06090",
+  "base": "440995fb35916ebc7e4188bbe32823eef8ad6b3b",
+  "functions_with_changed_code": [
+   "pythermalcomfort.models.phs:_phs_optimized_scalar"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 549,
+  "merged": "2026-12-08",
+  "kind": "special case",
+  "sha": "6dbfebd5880c42de0a56779c26c6034837a5b120",
+  "base": "86b640187c5b8773dd0287b3b2abf8a303e06090",
+  "functions_with_changed_code": [
+   "pythermalcomfort.models.phs:phs",
+   "pythermalcomfort.models.phs:_phs_nan_outputs",
+   "pythermalcomfort.models.phs:_phs_optimized_scalar",
+   "pythermalcomfort.models.sports_heat_stress_risk:sports_heat_stress_risk",
+   "pythermalcomfort.models.sports_heat_stress_risk:_calc_risk_single_value"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 546,
+  "merged": "2026-12-03",
+  "kind": "other",
+  "sha": "43bd562c560ab26999c9502e0cd3d249b65739f3",
+  "base": "c8ba162572f8297bafb8a63e67cac6fbd6763551",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 541,
+  "merged": "2026-12-03",
+  "kind": "special case",
+  "sha": "90d1bcbbf47e315dd1557f13298659d18965b15c",
+  "base": "af459613f9e41f4182247f97ea89c8ec316e4a16",
+  "functions_with_changed_code": [
+   "pythermalcomfort.models.ridge_regression_predict_t_re_t_sk:ridge_regression_predict_t_re_t_sk"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 540,
+  "merged": "2026-12-03",
+  "kind": "special case",
+  "sha": "c8ba162572f8297bafb8a63e67cac6fbd6763551",
+  "base": "90d1bcbbf47e315dd1557f13298659d18965b15c",
+  "functions_with_changed_code": [
+   "pythermalcomfort.models.clo_tout:clo_tout",
+   "pythermalcomfort.models.humidex:humidex"
+  ]
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 536,
+  "merged": "2026-11-05",
+  "kind": "release",
+  "sha": "a5941f845776f2137258e655c5d0bc23011260bf",
+  "base": "ef39f53f7730bc1211390bc83fccf86236638e64",
+  "functions_with_changed_code": []
+ },
+ {
+  "repo": "pythermalcomfort",
+  "n": 495,
+  "merged": "2026-11-13",
+  "kind": "other",
+  "sha": "64dd7590562cd998fac3d82905eca09475da8e86",
+  "base": "a0e7ae2a9a0178f24b33fdd75f06f27e9f00ba76",
+  "functions_with_changed_code": []
+ }
+]

@@ -17,5 +17,6 @@ Everything here was made on 29 and 30 December 2026. Numbers come from the files
 | [`statsmodels`](statsmodels) | How did a test that repeats a wrong formula get into a careful project, and does the check name it? |
 | [`agent-prs`](agent-prs) | What does the check say about two pull requests that an agent wrote? |
 | [`pulls`](pulls) | How many pull requests change both code and tests, and how many wait for a person? |
+| [`corrected`](corrected) | What did three projects correct in eight weeks, and would the check have pointed there? 55 pull requests, and thirteen results that had been wrong for two to nine years. |
 
 [`NUMBERS.md`](NUMBERS.md) names the source of every number in the proposal.

@@ -73,7 +73,7 @@ jobs:
           budget: 5m
 ```
 
-The page appears in the summary of the job. Nothing leaves your runner.
+The page appears in the summary of the job. Nothing leaves your runner. [This is such a page](evidence/released/pyet.md), made for the published package pyet 1.5.0.
 
 ### With an AI agent
 
@@ -107,6 +107,7 @@ The page appears in the summary of the job. Nothing leaves your runner.
 | Does an agent keep this order when it can open every file? | Mostly. In an ordinary repository, with the instruction as `AGENTS.md`, two low-cost models wrote their tests before they saw the code in 133 of 144 runs, and without it in none. A failing test showed the planted mistake in 94% of the runs instead of 33%. On right code a test failed for no good reason in 11% instead of 0%. These were small tasks, one function each. | [`evidence/pilot3`](evidence/pilot3) |
 | Does this happen in careful projects? | Yes. In November 2026 statsmodels merged a test, written with an AI agent, that repeats a wrong formula of the code. The pull request reported independent references and a successful mutation check. The project corrected both five weeks later. The check names that test, after we extended it for this case. | [`evidence/statsmodels`](evidence/statsmodels) |
 | Can it lead to a mistake in established code? | Yes. PySDM, a cloud model, has 1,671 passing unit tests. An adapted version of the check pointed to its heating formula, which has one factor too many in all 195 releases since July 2021. Near the ground the air gets 10% too much heat, and 7 km up 46% too little. The maintainers were told on 30 December 2026 and opened [a correction](https://github.com/open-atmos/PySDM/pull/2034) two hours later. | [`evidence/pysdm`](evidence/pysdm) |
+| How often do projects correct such mistakes, and would the check have pointed there? | In eight weeks PyLops, pvlib and pythermalcomfort merged 55 pull requests that changed both code and tests. Thirteen of them, all in PyLops and pvlib, corrected a result that had been wrong for two to nine years while the tests passed. On the code before them the check points at three. In five more the tests were strict, but no test had the case or the test had stored the wrong value. Five it cannot measure yet. | [`evidence/corrected`](evidence/corrected) |
 | What would the tests of released packages miss? | On six packages, 48 of 1,327 functions could return a result that is 10% wrong with every test green. For some helpers that is harmless. In pyet it was not: two of its functions do differ from the published equations, and in a made-up year of Dutch weather they come out about a quarter and a third too low. | [`evidence/released`](evidence/released) |
 | Is it any use for a pull request that waits for review? | We tried it on two that an AI agent had written for pythermalcomfort. The tests of both notice an error of 0.1%. In one, two new tests calculate the expected value with the code's own line, so a person knows which two numbers to compare with the standard. | [`evidence/agent-prs`](evidence/agent-prs) |
 | Does published code do what its description says? | In 22 of 135 functions the newest release does something else. | [`evidence/wild`](evidence/wild) |
@@ -116,7 +117,7 @@ The page appears in the summary of the job. Nothing leaves your runner.
 
 ## Try it with your group
 
-Three research groups will try the instruction, the check and the template on their own pull requests between mid-May and the end of July 2027, if the project is funded. [`PILOT.md`](PILOT.md) is the draft protocol: what a group does, what is recorded, what counts as success. If that could be you, open an issue.
+We plan to try the instruction, the check and the template with three research groups, on their own pull requests, between mid-May and the end of July 2027, if the project is funded. [`PILOT.md`](PILOT.md) is the draft protocol: what a group does, what is recorded, what counts as success. If that could be you, open an issue.
 
 ## Related work
 

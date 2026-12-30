@@ -3,7 +3,7 @@ from textwrap import dedent
 
 import pytest
 
-from howwrong.repeats import formulas, mentioned_functions, named_numbers, repeated_formulas
+from howwrong.repeats import code_formulas, formulas, mentioned_functions, named_numbers, repeated_formulas
 
 CODE = '''
 def vapour_pressure(t, rh):
@@ -13,7 +13,7 @@ def vapour_pressure(t, rh):
 
 
 def repeats(tests):
-    return repeated_formulas(dedent(tests), {"vapour_pressure": ast.parse(CODE).body[0]})
+    return repeated_formulas(dedent(tests), code_formulas({"vapour_pressure": ast.parse(CODE).body[0]}))
 
 
 def test_the_same_formula_with_other_names_and_another_order():
@@ -80,7 +80,7 @@ def test_another_constant_is_another_formula():
 def test_which_expressions_are_the_same_formula(in_the_code, in_the_test, same):
     code = ast.parse(f"def f(a, b):\n    return {in_the_code}\n").body[0]
     whole = max(formulas(code), key=len)
-    found = repeated_formulas(f"def test_f():\n    assert f(1, 2) == {in_the_test}\n", {"f": code})
+    found = repeated_formulas(f"def test_f():\n    assert f(1, 2) == {in_the_test}\n", code_formulas({"f": code}))
     assert (whole in found.get("test_f", {}).get("f", [])) is same
 
 
@@ -118,7 +118,7 @@ def test_numbers_that_have_a_name_in_the_file(function, expected, same):
     tree = ast.parse(NAMED)
     code = {n.name: n for n in tree.body if isinstance(n, ast.FunctionDef)}
     tests = f"A = 0.31\nB = 17.8\n\ndef test_f():\n    assert {function}(13) == {expected}\n"
-    found = repeated_formulas(tests, {function: code[function]}, {function: named_numbers(tree)})
+    found = repeated_formulas(tests, code_formulas({function: code[function]}, {function: named_numbers(tree)}))
     assert bool(found) is same
 
 
@@ -129,7 +129,7 @@ def test_numbers_that_have_a_name_in_the_file(function, expected, same):
 ])
 def test_a_shape_without_numbers_needs_three_operations(in_the_code, in_the_test, same):
     code = ast.parse(f"def f(a, b, c, d):\n    return {in_the_code}\n").body[0]
-    assert bool(repeated_formulas(f"def test_f():\n    assert f(1, 2, 3, 4) == {in_the_test}\n", {"f": code})) is same
+    assert bool(repeated_formulas(f"def test_f():\n    assert f(1, 2, 3, 4) == {in_the_test}\n", code_formulas({"f": code}))) is same
 
 
 def test_a_variable_that_changes_is_not_replaced_by_its_first_value():

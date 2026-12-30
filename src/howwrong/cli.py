@@ -13,7 +13,7 @@ from pathlib import Path
 
 from . import __version__, docs, report
 from .faults import find_function
-from .repeats import named_numbers, repeated_formulas
+from .repeats import code_formulas, named_numbers, repeated_formulas
 from .runner import Bench, Check
 from .source import Package, locate, scan
 
@@ -97,6 +97,10 @@ def _repeats(check: Check) -> dict[str, dict[str, list[str]]]:
         if group is None:
             groups.append(group := {})
         group[name] = key
+    wanted = [
+        code_formulas({n: code[key] for n, key in group.items()}, {n: numbers[check.package.functions[key].file] for n, key in group.items()})
+        for group in groups
+    ]
     found: dict[str, dict[str, dict[str, list[str]]]] = {}
     result: dict[str, dict[str, list[str]]] = {}
     for nodeid, info in check.tests.items():
@@ -107,9 +111,8 @@ def _repeats(check: Check) -> dict[str, dict[str, list[str]]]:
             found[file] = {}
             try:
                 source = Path(file).read_text(encoding="utf-8")
-                for group in groups:
-                    outside = {name: numbers[check.package.functions[key].file] for name, key in group.items()}
-                    for test, shared in repeated_formulas(source, {name: code[key] for name, key in group.items()}, outside).items():
+                for group, formulas in zip(groups, wanted):
+                    for test, shared in repeated_formulas(source, formulas).items():
                         found[file].setdefault(test, {}).update({group[name]: parts for name, parts in shared.items()})
             except (SyntaxError, UnicodeDecodeError, OSError):
                 pass

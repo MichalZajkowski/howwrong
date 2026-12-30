@@ -251,18 +251,22 @@ def mentioned_functions(test_source: str, names: set[str]) -> dict[str, set[str]
     return {name: tests.uses(name) & names for name in tests.funcs if name.startswith("test")}
 
 
-def repeated_formulas(
-    test_source: str, code: dict[str, ast.AST], numbers: dict[str, dict[str, ast.expr]] | None = None, min_size: int = 2
-) -> dict[str, dict[str, list[str]]]:
-    """For each test: which package functions it checks with that function's own formula.
+def code_formulas(code: dict[str, ast.AST], numbers: dict[str, dict[str, ast.expr]] | None = None) -> dict[str, tuple[set[str], set[str]]]:
+    """The formulas and the numbers of each function that has a formula.
 
-    ``code`` maps names to function definitions, ``numbers`` maps the same names to the named numbers of
-    their files. A match needs one shared sub-expression with at least ``min_size`` operations.
+    ``code`` maps names to function definitions, ``numbers`` maps the same names to the named numbers of their files.
     """
-    tests = _Tests(test_source)
     outside = numbers or {}
     wanted = {name: (formulas(func, None, outside.get(name)), constants(func, outside.get(name))) for name, func in code.items()}
-    wanted = {name: pair for name, pair in wanted.items() if pair[0]}
+    return {name: pair for name, pair in wanted.items() if pair[0]}
+
+
+def repeated_formulas(test_source: str, wanted: dict[str, tuple[set[str], set[str]]], min_size: int = 2) -> dict[str, dict[str, list[str]]]:
+    """For each test: which package functions it checks with that function's own formula.
+
+    ``wanted`` comes from ``code_formulas``. A match needs one shared sub-expression with at least ``min_size`` operations.
+    """
+    tests = _Tests(test_source)
     cache: dict[tuple[str, str], set[str]] = {}
 
     def have(part: str, target: str) -> set[str]:

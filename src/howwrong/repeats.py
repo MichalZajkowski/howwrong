@@ -261,10 +261,13 @@ def code_formulas(code: dict[str, ast.AST], numbers: dict[str, dict[str, ast.exp
     return {name: pair for name, pair in wanted.items() if pair[0]}
 
 
-def repeated_formulas(test_source: str, wanted: dict[str, tuple[set[str], set[str]]], min_size: int = 2) -> dict[str, dict[str, list[str]]]:
+def repeated_formulas(
+    test_source: str, wanted: dict[str, tuple[set[str], set[str]]], names: dict[str, str] | None = None, min_size: int = 2
+) -> dict[str, dict[str, list[str]]]:
     """For each test: which package functions it checks with that function's own formula.
 
-    ``wanted`` comes from ``code_formulas``. A match needs one shared sub-expression with at least ``min_size`` operations.
+    ``wanted`` comes from ``code_formulas``, and ``names`` says by which name a test uses a function if that is not its key.
+    A match needs one shared sub-expression with at least ``min_size`` operations.
     """
     tests = _Tests(test_source)
     cache: dict[tuple[str, str], set[str]] = {}
@@ -281,7 +284,9 @@ def repeated_formulas(test_source: str, wanted: dict[str, tuple[set[str], set[st
             continue
         used = tests.uses(name)
         parts = tests.reach(name) | {u for u in used if u in tests.values}
-        for target in wanted.keys() & used:
+        for target in wanted:
+            if (names or {}).get(target, target) not in used:
+                continue
             found = set().union(*(have(part, target) for part in parts))
             shared = sorted((s for s in found & wanted[target][0] if _telling(s, min_size)), key=lambda s: (-_size(s), s))
             if shared:

@@ -81,26 +81,24 @@ def _find_keys(package: Package, name: str) -> list[str]:
 
 
 def _repeats(check: Check) -> dict[str, dict[str, list[str]]]:
+    known = check.package.functions
+    names = {key: known[key].name for key in check.functions}  # the name by which a test uses the function
+    for key in known if check.wanted is None else check.wanted:
+        info = known[key]
+        if "." in info.qualname and not info.returns and not info.compiled:  # its result stays in the object, so a test names only the class
+            names.setdefault(key, info.qualname.split(".")[-2])
     trees: dict[str, ast.Module] = {}
     numbers: dict[str, dict[str, ast.expr]] = {}
     code: dict[str, ast.FunctionDef] = {}
-    for key in check.functions:
-        info = check.package.functions[key]
+    for key in names:
+        info = known[key]
         if info.file not in trees:
             trees[info.file] = ast.parse(Path(info.file).read_text(encoding="utf-8"))
             numbers[info.file] = named_numbers(trees[info.file])
         code[key] = find_function(trees[info.file], info.qualname)
-    groups: list[dict[str, str]] = []  # one name can belong to several functions, so look for them in turns
-    for key in code:
-        name = check.package.functions[key].name
-        group = next((g for g in groups if name not in g), None)
-        if group is None:
-            groups.append(group := {})
-        group[name] = key
-    wanted = [
-        code_formulas({n: code[key] for n, key in group.items()}, {n: numbers[check.package.functions[key].file] for n, key in group.items()})
-        for group in groups
-    ]
+    wanted = code_formulas(code, {key: numbers[known[key].file] for key in code})
+    by_name = {key: pair for key, pair in wanted.items() if key in check.functions}
+    by_class = {key: pair for key, pair in wanted.items() if key not in check.functions}
     found: dict[str, dict[str, dict[str, list[str]]]] = {}
     result: dict[str, dict[str, list[str]]] = {}
     for nodeid, info in check.tests.items():
@@ -111,14 +109,14 @@ def _repeats(check: Check) -> dict[str, dict[str, list[str]]]:
             found[file] = {}
             try:
                 source = Path(file).read_text(encoding="utf-8")
-                for group, formulas in zip(groups, wanted):
-                    for test, shared in repeated_formulas(source, formulas).items():
-                        found[file].setdefault(test, {}).update({group[name]: parts for name, parts in shared.items()})
+                for formulas, min_size in ((by_name, 2), (by_class, 4)):  # a class has many formulas, so a short one says little
+                    for test, shared in repeated_formulas(source, formulas, names, min_size).items():
+                        found[file].setdefault(test, {}).update(shared)
             except (SyntaxError, UnicodeDecodeError, OSError):
                 pass
         plain = nodeid.split("[")[0]
         for key, shared in found[file].get(plain.split("::")[-1], {}).items():
-            if nodeid in check.functions[key].tests:
+            if key not in check.functions or nodeid in check.functions[key].tests:
                 result.setdefault(plain, {})[key] = shared[:3]
     return result
 

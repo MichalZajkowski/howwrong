@@ -1,0 +1,1644 @@
+{
+ "power": {
+  "test_files": "test_power.py, test_proportion.py, test_rates_poisson.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 1753,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 188.9,
+   "runs": 82,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 27,
+   "functions_that_may_be_10_percent_wrong": 1,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.power:FTestAnovaPower._solve_effect_size": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.01,
+     "largest_error_missed": 0.001,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestAnovaPower::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:FTestAnovaPower.power": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestAnovaPower::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:FTestAnovaPower.solve_power": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestAnovaPower::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:FTestPower.power": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestPower::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:FTestPower.solve_power": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestPower::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:FTestPowerF2.power": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestPowerF2::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:FTestPowerF2.solve_power": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestPowerF2::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:GofChisquarePower.power": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestChisquarePower::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:GofChisquarePower.solve_power": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestChisquarePower::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:NormalIndPower.power": {
+     "tests": 18,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::test_normal_power_explicit",
+     "planted": []
+    },
+    "statsmodels.stats.power:NormalIndPower.solve_power": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::test_normal_power_explicit",
+     "planted": []
+    },
+    "statsmodels.stats.power:Power._power_identity": {
+     "tests": 24,
+     "numerical": true,
+     "smallest_error_noticed": null,
+     "largest_error_missed": 1.0,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.power:Power.plot_power": {
+     "tests": 18,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.power:Power.solve_power": {
+     "tests": 25,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerOneS2::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:TTestIndPower.power": {
+     "tests": 24,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerTwoS1::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:TTestIndPower.solve_power": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerTwoS1::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:TTestPower.power": {
+     "tests": 26,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerOneS1::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:TTestPower.solve_power": {
+     "tests": 8,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerOneS2::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:ftest_anova_power": {
+     "tests": 5,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::test_ftest_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:ftest_power": {
+     "tests": 5,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::test_ftest_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:ftest_power_f2": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestFtestPowerF2::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:ncf_sf": {
+     "tests": 12,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::test_ftest_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:nct_cdf": {
+     "tests": 32,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerOneS1::test_roots",
+     "planted": []
+    },
+    "statsmodels.stats.power:nct_sf": {
+     "tests": 44,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerOneS1::test_power",
+     "planted": []
+    },
+    "statsmodels.stats.power:normal_power": {
+     "tests": 19,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::test_normal_power_explicit",
+     "planted": []
+    },
+    "statsmodels.stats.power:normal_power_het": {
+     "tests": 5,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_proportion.py::test_power_2indep",
+     "planted": []
+    },
+    "statsmodels.stats.power:normal_sample_size_one_tail": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_proportion.py::test_power_2indep",
+     "planted": []
+    },
+    "statsmodels.stats.power:ttest_power": {
+     "tests": 52,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_power.py::TestTTPowerOneS1::test_power",
+     "planted": []
+    }
+   },
+   "no_test_runs": [
+    "statsmodels.stats.power:_GofChisquareIndPower.power",
+    "statsmodels.stats.power:_GofChisquareIndPower.solve_power",
+    "statsmodels.stats.power:ncf_cdf",
+    "statsmodels.stats.power:ncf_ppf"
+   ],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "oneway": {
+  "test_files": "test_oneway.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 19,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 81.0,
+   "runs": 48,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 17,
+   "functions_that_may_be_10_percent_wrong": 0,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.oneway:_fstat2effectsize": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::test_effectsize_fstat",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:_power_equivalence_oneway_emp": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.1,
+     "largest_error_missed": 0.01,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_welch",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:anova_generic": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_equal",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:anova_oneway": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_equal",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:confint_effectsize_oneway": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::test_oneway_effectsize",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:confint_noncentrality": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::test_oneway_effectsize",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:convert_effectsize_fsqu": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::test_oneway_effectsize",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:effectsize_oneway": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::test_effectsize_power",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:equivalence_oneway": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_equal",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:equivalence_oneway_generic": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_equal",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:equivalence_scale_oneway": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayScale::test_equivalence",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:f2_to_wellek": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.1,
+     "largest_error_missed": 0.01,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_welch",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:fstat_to_wellek": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.1,
+     "largest_error_missed": 0.01,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_welch",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:power_equivalence_oneway": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_welch",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:simulate_power_equivalence_oneway": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.1,
+     "largest_error_missed": 0.01,
+     "first_test_to_notice": "stats/tests/test_oneway.py::test_simulate_equivalence",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:test_scale_oneway": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayScale::test_levene",
+     "planted": []
+    },
+    "statsmodels.stats.oneway:wellek_to_f2": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.1,
+     "largest_error_missed": 0.01,
+     "first_test_to_notice": "stats/tests/test_oneway.py::TestOnewayEquivalenc::test_equivalence_welch",
+     "planted": []
+    }
+   },
+   "no_test_runs": [],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "meta_analysis": {
+  "test_files": "test_meta.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 11,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 53.4,
+   "runs": 30,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 10,
+   "functions_that_may_be_10_percent_wrong": 2,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {
+    "stats/tests/test_meta.py::TestMetaK1::test_pm": {
+     "statsmodels.stats.meta_analysis:_fit_tau_iterative": [
+      "div(1,sum(+v,+v))"
+     ]
+    }
+   },
+   "functions": {
+    "statsmodels.stats.meta_analysis:CombineResults.conf_int": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestMetaK1::test_pm",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:CombineResults.conf_int_samples": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::test_conf_int_samples",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:CombineResults.plot_forest": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:CombineResults.summary_array": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": null,
+     "largest_error_missed": 1.0,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:CombineResults.summary_frame": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": null,
+     "largest_error_missed": 1.0,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:CombineResults.test_homogeneity": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestMetaK1::test_pm",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:_fit_tau_iter_mm": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestMetaK1::test_tau_kacker",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:_fit_tau_iterative": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestMetaK1::test_tau_kacker",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:_fit_tau_mm": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestMetaK1::test_tau_kacker",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:combine_effects": {
+     "tests": 5,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:effectsize_2proportions": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestEffectsizeBinom::test_effectsize_risk_ratio",
+     "planted": []
+    },
+    "statsmodels.stats.meta_analysis:effectsize_smd": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_meta.py::TestEffSmdMeta::test_smd",
+     "planted": []
+    }
+   },
+   "no_test_runs": [],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "weightstats": {
+  "test_files": "test_weightstats.py, test_tost.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 73,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 191.9,
+   "runs": 128,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 42,
+   "functions_that_may_be_10_percent_wrong": 0,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.weightstats:CompareMeans.dof_satt": {
+     "tests": 17,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.from_data": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.std_meandiff_pooledvar": {
+     "tests": 16,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostip1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.std_meandiff_separatevar": {
+     "tests": 18,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.summary": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.tconfint_diff": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::test_ttest",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.ttest_ind": {
+     "tests": 20,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.ttost_ind": {
+     "tests": 10,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.zconfint_diff": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestZTest::test",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.ztest_ind": {
+     "tests": 5,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ztest_ztost",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:CompareMeans.ztost_ind": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ztost_ind_matches_two_one_sided_ztests",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW._quantile": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestSim1::test_quantiles",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW._var": {
+     "tests": 18,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.asrepeats": {
+     "tests": 22,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestWeightstats::test_weightstats_2",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.corrcoef": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestWeightstats::test_weightstats_3",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.cov": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestWeightstats::test_weightstats_2",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.demeaned": {
+     "tests": 33,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.get_compare": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.mean": {
+     "tests": 34,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.nobs": {
+     "tests": 23,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.quantile": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestSim1::test_quantiles",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.std": {
+     "tests": 24,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.std_ddof": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestWeightstats1d_ddof::test_basic",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.std_mean": {
+     "tests": 21,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.sum": {
+     "tests": 34,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.sum_weights": {
+     "tests": 34,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.sumsquares": {
+     "tests": 33,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.tconfint_mean": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_special",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.ttest_mean": {
+     "tests": 22,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.ttost_mean": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ttost_mean_matches_two_one_sided_ttests",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.var": {
+     "tests": 24,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.var_ddof": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestWeightstats1d_ddof::test_basic",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.zconfint_mean": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestZTest::test",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.ztest_mean": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ztest_ztost",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:DescrStatsW.ztost_mean": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ztest_ztost",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:_tconfint_generic": {
+     "tests": 14,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_special",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:_tstat_generic": {
+     "tests": 20,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:_zconfint_generic": {
+     "tests": 7,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestZTest::test",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:_zstat_generic": {
+     "tests": 9,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestZTest::test",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:_zstat_generic2": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ztest_ztost",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:ttest_ind": {
+     "tests": 9,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::test_ttest",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:ttost_ind": {
+     "tests": 10,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTosti1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:ttost_paired": {
+     "tests": 10,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_tost.py::TestTostp1::test_pval",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:zconfint": {
+     "tests": 5,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::TestZTest::test",
+     "planted": []
+    },
+    "statsmodels.stats.weightstats:ztest": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_weightstats.py::test_ztest_ztost",
+     "planted": []
+    }
+   },
+   "no_test_runs": [
+    "statsmodels.stats.weightstats:ztost"
+   ],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "effect_size": {
+  "test_files": "test_effectsize.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 91,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 20.9,
+   "runs": 11,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 3,
+   "functions_that_may_be_10_percent_wrong": 0,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.effect_size:_noncentrality_chisquare": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_effectsize.py::test_noncent_chi2",
+     "planted": []
+    },
+    "statsmodels.stats.effect_size:_noncentrality_f": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_effectsize.py::test_noncent_f",
+     "planted": []
+    },
+    "statsmodels.stats.effect_size:_noncentrality_t": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_effectsize.py::test_noncent_t",
+     "planted": []
+    }
+   },
+   "no_test_runs": [],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "multivariate": {
+  "test_files": "test_multivariate.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 8,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 52.8,
+   "runs": 35,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 11,
+   "functions_that_may_be_10_percent_wrong": 0,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.multivariate:_get_blocks": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::TestCovStructure::test_blockdiagonal",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:_logdet": {
+     "tests": 5,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::TestCovStructure::test_spherical",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:confint_mvmean": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::test_mv_mean",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:confint_mvmean_fromstats": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::test_mv_mean",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_cov": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::TestCovStructure::test_covmat",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_cov_blockdiagonal": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::TestCovStructure::test_blockdiagonal",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_cov_diagonal": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::TestCovStructure::test_diagonal",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_cov_oneway": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::test_cov_oneway",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_cov_spherical": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::TestCovStructure::test_spherical",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_mvmean": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::test_mv_mean",
+     "planted": []
+    },
+    "statsmodels.stats.multivariate:test_mvmean_2indep": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_multivariate.py::test_mvmean_2indep",
+     "planted": []
+    }
+   },
+   "no_test_runs": [],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "inter_rater": {
+  "test_files": "test_inter_rater.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 11,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 16.2,
+   "runs": 11,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 3,
+   "functions_that_may_be_10_percent_wrong": 0,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.inter_rater:KappaResults.__str__": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.inter_rater:_int_ifclose": {
+     "tests": 6,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.inter_rater:aggregate_raters": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.inter_rater:cohens_kappa": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_inter_rater.py::TestUnweightedCohens::test_results",
+     "planted": []
+    },
+    "statsmodels.stats.inter_rater:fleiss_kappa": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_inter_rater.py::test_fleis_randolph",
+     "planted": []
+    },
+    "statsmodels.stats.inter_rater:to_table": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_inter_rater.py::test_to_table",
+     "planted": []
+    }
+   },
+   "no_test_runs": [
+    "statsmodels.stats.inter_rater:ResultsBunch.__str__"
+   ],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ },
+ "contingency_tables": {
+  "test_files": "test_contingency_tables.py",
+  "report": {
+   "package": "statsmodels",
+   "tests_passing": 54,
+   "tests_failing_before_any_change": [],
+   "tests_not_repeatable": [],
+   "test_files_not_run": [],
+   "test_files_not_loaded": [],
+   "seconds": 204.9,
+   "runs": 90,
+   "error_sizes_tried": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "functions_measured": 30,
+   "functions_that_may_be_10_percent_wrong": 2,
+   "planted": {
+    "noticed": 0,
+    "crashed": 0,
+    "missed": 0,
+    "not run": 0,
+    "no effect": 0
+   },
+   "tests_that_repeat_the_formula": {},
+   "functions": {
+    "statsmodels.stats.contingency_tables:SquareTable.homogeneity": {
+     "tests": 3,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:SquareTable.summary": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:SquareTable.symmetry": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.from_data": {
+     "tests": 4,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.logodds_pooled": {
+     "tests": 10,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::TestStratified1::test_logodds_pooled",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.logodds_pooled_confint": {
+     "tests": 12,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::TestStratified1::test_oddsratio_pooled_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.logodds_pooled_se": {
+     "tests": 9,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::TestStratified1::test_oddsratio_pooled_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.oddsratio_pooled": {
+     "tests": 10,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::TestStratified1::test_oddsratio_pooled",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.oddsratio_pooled_confint": {
+     "tests": 9,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::TestStratified1::test_oddsratio_pooled_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.riskratio_pooled": {
+     "tests": 6,
+     "numerical": true,
+     "smallest_error_noticed": null,
+     "largest_error_missed": 1.0,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.summary": {
+     "tests": 6,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.test_equal_odds": {
+     "tests": 8,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:StratifiedTable.test_null_odds": {
+     "tests": 9,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.__str__": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.chi2_contribs": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_resids",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.cumulative_log_oddsratios": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_cumulative_odds",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.cumulative_oddsratios": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_cumulative_odds",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.fittedvalues": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_resids",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.from_data": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.independence_probabilities": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_resids",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.local_log_oddsratios": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_local_odds",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.local_oddsratios": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_local_odds",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.marginal_probabilities": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_resids",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.resid_pearson": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_resids",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.standardized_resids": {
+     "tests": 1,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_resids",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.test_nominal_association": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table.test_ordinal_association": {
+     "tests": 1,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.from_data": {
+     "tests": 14,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_oddsratio": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_oddsratio_confint": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_oddsratio_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_oddsratio_pvalue": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_oddsratio_pvalue",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_oddsratio_se": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_log_oddsratio_se",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_riskratio": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_riskratio_confint": {
+     "tests": 4,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_riskratio_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_riskratio_pvalue": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_riskratio_pvalue",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.log_riskratio_se": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_log_riskratio_se",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.oddsratio": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_oddsratio",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.oddsratio_confint": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_oddsratio_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.oddsratio_pvalue": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_oddsratio_pvalue",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.riskratio": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_riskratio",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.riskratio_confint": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_riskratio_confint",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.riskratio_pvalue": {
+     "tests": 3,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::Test2x2_1::test_riskratio_pvalue",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:Table2x2.summary": {
+     "tests": 2,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:_make_df_square": {
+     "tests": 21,
+     "numerical": true,
+     "smallest_error_noticed": null,
+     "largest_error_missed": 1.0,
+     "first_test_to_notice": null,
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:cochrans_q": {
+     "tests": 2,
+     "numerical": true,
+     "smallest_error_noticed": 0.001,
+     "largest_error_missed": null,
+     "first_test_to_notice": "stats/tests/test_contingency_tables.py::test_cochranq",
+     "planted": []
+    },
+    "statsmodels.stats.contingency_tables:mcnemar": {
+     "tests": 3,
+     "numerical": false,
+     "smallest_error_noticed": null,
+     "largest_error_missed": null,
+     "first_test_to_notice": null,
+     "planted": []
+    }
+   },
+   "no_test_runs": [
+    "statsmodels.stats.contingency_tables:_Bunch.__repr__",
+    "statsmodels.stats.contingency_tables:_Bunch.__str__"
+   ],
+   "compiled_not_checked": [],
+   "result_could_not_be_changed": [],
+   "out_of_time": []
+  }
+ }
+}

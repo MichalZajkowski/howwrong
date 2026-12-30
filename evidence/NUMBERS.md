@@ -15,6 +15,8 @@ One line for each number in the text, in the order of the text. "Repeat it" name
 | 10% too much, 46% too little | PySDM, rise of the potential temperature in a parcel that starts at 1000 hPa and at 400 hPa (about 7 km up), against the first law | `pysdm/heating/first_law.py` |
 | a temperature compared with itself | PySDM, `test_energy_conservation` | `pysdm/heating/energy_test.py` |
 | two hours later | e-mail to the maintainers at 10:04, their correction at 12:00 (Warsaw time), 30 December 2026 | [pull request 2034](https://github.com/open-atmos/PySDM/pull/2034) |
+| two quotes of the maintainers of PySDM | their public comment of 30 December 2026 | [pull request 2034](https://github.com/open-atmos/PySDM/pull/2034#issuecomment-8234182917) |
+| two quotes of the author of PyLops | an e-mail to the applicant of 30 December 2026, quoted with permission | not public |
 | six packages, 1,327 functions, 48 | smallest error that the tests notice | `released/README.md` |
 | five of 49 | pyet functions whose results could double | `released/pyet.md` |
 | 26% and 34% too low | pyet, `fao_24` and `kimberly_penman` against the published equations, in a made-up year of weather | `released/pyet_year.py` |

@@ -1,0 +1,31 @@
+# Calculates the numbers of the experiment again from the stored answers and test results. Asks no AI model.
+name: numbers
+on:
+  push:
+    branches: [main]
+    paths: ["evidence/pilot2/**", ".github/workflows/numbers.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recalculate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet numpy pytest
+      - name: Calculate and compare
+        working-directory: evidence/pilot2
+        run: |
+          python -m zipfile -e data.zip .
+          python final.py packages > again.txt
+          ANSWERS=answers_real PLANFILE=none.json python real_results.py | grep -v "^{" > again_real.txt
+          same() { if diff "$1" "$2" > /dev/null; then echo "the same as in $2"; else echo "DIFFERENT from $2"; fi; }
+          {
+            echo "## The experiment, calculated again: $(same again.txt final.txt)"; echo; echo '```'; head -60 again.txt; echo '```'
+            echo "## The six published mistakes, calculated again: $(same again_real.txt real_results.txt)"; echo; echo '```'; cat again_real.txt; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          diff -q again.txt final.txt && diff -q again_real.txt real_results.txt

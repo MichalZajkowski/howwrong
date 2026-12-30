@@ -1,0 +1,553 @@
+{
+ "package": "thermofeel",
+ "tests_passing": 106,
+ "tests_failing_before_any_change": [
+  "tests/test_thermofeel.py::TestThermalCalculator::test_apparent_temperature",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_apparent_temperature_radiation",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_bgt",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_dew_point_from_relative_humidity",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_discomfort_index",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_heat_force",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_heat_index",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_heat_index_adjusted",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_humidex",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_mean_radiant_temperature",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_mrt_from_bgt",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_nonsaturation_vapour_pressure",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_normal_effective_temperature",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_pmv",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_relative_humidity_percent",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_relative_strain_index",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_saturation_vapour_pressure",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_saturation_vapour_pressure_multiphase",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_scale_windspeed",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_summer_simmer_index",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_utci",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_wbgt",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_wbgt_liljegren",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_wbgt_simple",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_wbt",
+  "tests/test_thermofeel.py::TestThermalCalculator::test_wind_chill"
+ ],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 88.7,
+ "runs": 183,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 60,
+ "functions_that_may_be_10_percent_wrong": 0,
+ "planted": {
+  "noticed": 0,
+  "crashed": 0,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {
+  "tests/test_robustness.py::test_pmv_humidity_contract": {
+   "thermofeel.thermofeel:calculate_pmv": [
+    "mul(10,exp(sum(+16.6536,-div(4030.183,sum(+235,+v)))),v)",
+    "exp(sum(+16.6536,-div(4030.183,sum(+235,+v))))",
+    "sum(+16.6536,-div(4030.183,sum(+235,+v)))"
+   ]
+  },
+  "tests/test_scalars.py::TestThermalCalculator::test_summer_simmer_index": {
+   "thermofeel.thermofeel:calculate_summer_simmer_index": [
+    "sum(+mul(1.98,sum(+v,-mul(sum(+0.55,-mul(0.0055,v)),sum(+v,-58)))),-56.83)",
+    "mul(1.98,sum(+v,-mul(sum(+0.55,-mul(0.0055,v)),sum(+v,-58))))",
+    "sum(+v,-mul(sum(+0.55,-mul(0.0055,v)),sum(+v,-58)))"
+   ]
+  }
+ },
+ "functions": {
+  "thermofeel.approximations:_relative_airmass_kasten1966": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_approximations.py::test_approximate_fdir_disc_vs_pvlib[30.0-800.0-172-1013.25-508.095649]",
+   "planted": []
+  },
+  "thermofeel.approximations:approximate_fdir_disc": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_approximations.py::test_approximate_fdir_disc_vs_pvlib[30.0-800.0-172-1013.25-508.095649]",
+   "planted": []
+  },
+  "thermofeel.approximations:approximate_fdir_erbs": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_approximations.py::test_approximate_fdir_erbs_vs_pvlib[30.0-800.0-172-603.520225]",
+   "planted": []
+  },
+  "thermofeel.approximations:earth_sun_distance_factor": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_approximations.py::test_earth_sun_distance_factor",
+   "planted": []
+  },
+  "thermofeel.excess_heat:acclimatisation_index": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::test_acclimatisation_index",
+   "planted": []
+  },
+  "thermofeel.excess_heat:daily_mean_temperature": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::test_daily_mean_temperature",
+   "planted": []
+  },
+  "thermofeel.excess_heat:excess_cold_factor": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::TestExcessHeatAndColdFactors::test_excess_cold_factor_with_clip_false",
+   "planted": []
+  },
+  "thermofeel.excess_heat:excess_heat_factor": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::TestExcessHeatAndColdFactors::test_excess_heat_factor_with_clip_false",
+   "planted": []
+  },
+  "thermofeel.excess_heat:heatwave_severity": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::test_heatwave_severity",
+   "planted": []
+  },
+  "thermofeel.excess_heat:significance_index": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::test_significance_index",
+   "planted": []
+  },
+  "thermofeel.helpers:celsius_to_kelvin": {
+   "tests": 36,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_robustness.py::test_pmv_humidity_contract",
+   "planted": []
+  },
+  "thermofeel.helpers:fahrenheit_to_celsius": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_robustness.py::test_fahrenheit_to_celsius",
+   "planted": []
+  },
+  "thermofeel.helpers:fahrenheit_to_kelvin": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_heat_index_adjusted",
+   "planted": []
+  },
+  "thermofeel.helpers:kelvin_to_celsius": {
+   "tests": 39,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_robustness.py::test_pmv_humidity_contract",
+   "planted": []
+  },
+  "thermofeel.helpers:kelvin_to_fahrenheit": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_heat_index_adjusted",
+   "planted": []
+  },
+  "thermofeel.liljegren:dew_point": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:diffusivity": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:emis_atm": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:esat": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:evap": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:h_cylinder_in_air": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:h_sphere_in_air": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:solve_globe": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:solve_wetbulb": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:thermal_cond": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:viscosity": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:wbgt": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.liljegren:wind_speed_2m": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.thermofeel:approximate_dsrp": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_mean_radiant_temperature",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_apparent_temperature": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_apparent_temperature",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_apparent_temperature_radiation": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_apparent_temperature_radiation",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_bgt": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_robustness.py::test_bgt_zero_wind_returns_mrt",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_dew_point_from_relative_humidity": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_dew_point_from_relative_humidity",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_discomfort_index": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_discomfort_index",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_excess_cold_factor": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::test_calculate_excess_cold_factor_matches_submodule",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_excess_heat_factor": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_excess_heat.py::test_calculate_excess_heat_factor_matches_submodule",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_heat_force": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_heat_force",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_heat_index_adjusted": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_heat_index_adjusted",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_heat_index_simplified": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_heat_index_simplified",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_humidex": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_humidex",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_mean_radiant_temperature": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_mean_radiant_temperature",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_mrt_from_bgt": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_mrt_from_bgt",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_nonsaturation_vapour_pressure": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_apparent_temperature",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_normal_effective_temperature": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_normal_effective_temperature",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_pmv": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_pmv",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_ppd": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_properties.py::test_ppd_in_range_and_even",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_relative_humidity_percent": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_properties.py::test_relative_humidity_bounds",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_relative_strain_index": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_relative_strain_index",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_saturation_vapour_pressure": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_saturation_vapour_pressure",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_saturation_vapour_pressure_multiphase": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_saturation_vapour_pressure_multiphase",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_summer_simmer_index": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_summer_simmer_index",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_utci": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_utci",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_utci_polynomial": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_utci",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_wbgt": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_wbgt_liljegren": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_liljegren",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_wbgt_simple": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt_simple",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_wbt": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wbgt",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_wind_chill": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wind_chill",
+   "planted": []
+  },
+  "thermofeel.thermofeel:calculate_wind_speed_2m_liljegren": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_wind_speed_2m_liljegren",
+   "planted": []
+  },
+  "thermofeel.thermofeel:scale_windspeed": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scalars.py::TestThermalCalculator::test_bgt",
+   "planted": []
+  }
+ },
+ "no_test_runs": [],
+ "compiled_not_checked": [],
+ "out_of_time": []
+}

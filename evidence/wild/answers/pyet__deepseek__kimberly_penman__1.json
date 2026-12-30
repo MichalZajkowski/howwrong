@@ -1,0 +1,1 @@
+{"text": "```python\nimport pytest\nimport pandas as pd\n\nfrom target import kimberly_penman\n\n\ndef test_kimberly_penman_typical_summer_day():\n    idx = pd.DatetimeIndex", "cost": 0.002508248, "in": 1528, "out": 9000, "model": "deepseek/deepseek-v4.1-flash-1214", "finish": "length"}

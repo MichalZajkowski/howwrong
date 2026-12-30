@@ -1,0 +1,32 @@
+{
+ "listed": 169,
+ "read": 168,
+ "with_instructions": 22,
+ "mention_tests": 18,
+ "say_where_values_come_from": 4,
+ "names": [
+  "autogalaxy",
+  "blosc2",
+  "catalystcoop.pudl",
+  "clawpack",
+  "cvxpy",
+  "dask",
+  "econ-ark",
+  "great-tables",
+  "magpylib",
+  "marimo",
+  "montepy",
+  "pandera",
+  "pvlib",
+  "pylops",
+  "pymc",
+  "quantecon",
+  "scanpy",
+  "scikit-learn",
+  "solar-data-tools",
+  "statsmodels",
+  "xarray",
+  "xgi"
+ ],
+ "newest": "2026-12-29"
+}

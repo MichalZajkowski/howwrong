@@ -1,0 +1,6 @@
+metpy==1.7.1
+neurokit2==0.3.0
+pyet==1.5.0
+spotpy==1.6.7
+climate-indices==3.4.1
+pandas==3.1.2

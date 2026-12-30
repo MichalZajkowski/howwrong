@@ -1,0 +1,1752 @@
+[
+ {
+  "name": "aeon",
+  "version": "1.7.0",
+  "summary": "A toolkit for time series machine learning",
+  "released": "2026-12-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "aesara",
+  "version": "2.9.4",
+  "summary": "A library for defining, optimizing, and efficiently evaluating mathematical expressions involving multi-dimensional arra",
+  "released": "2024-08-28",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "afscgap",
+  "version": "2.0.2",
+  "summary": "Tools for interacting with the public bottom trawl surveys data from the NOAA AFSC GAP.",
+  "released": "2025-11-02",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "aiida-core",
+  "version": "2.9.4",
+  "summary": "AiiDA is a workflow manager for computational science with a strong focus on provenance, performance and extensibility.",
+  "released": "2026-10-22",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "albumentations",
+  "version": "2.0.8",
+  "summary": "Fast, flexible, and advanced augmentation library for deep learning, computer vision, and medical imaging. Albumentation",
+  "released": "2025-05-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "arviz",
+  "version": "1.4.0",
+  "summary": "Expose features from _ArviZverse_ refactored packages together in the ``arviz`` namespace.",
+  "released": "2026-12-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "asteroid",
+  "version": "0.7.0",
+  "summary": "PyTorch-based audio source separation toolkit",
+  "released": "2023-10-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "astrodata",
+  "version": "3.0.1",
+  "summary": "A package for managing astronomical data through a uniform interface",
+  "released": "2026-12-08",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "astromartini",
+  "version": "4.0.0",
+  "summary": "Synthetic datacube creation from simulations.",
+  "released": "2026-12-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "astropy",
+  "version": "8.0.3",
+  "summary": "Astronomy and astrophysics core library",
+  "released": "2026-11-17",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "autogalaxy",
+  "version": "2026.12.25.1",
+  "summary": "Open-Source Multi Wavelength Galaxy Structure & Morphology",
+  "released": "2026-12-25",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": false,
+  "instruction_files": {
+   ".github/copilot-instructions.md": "918067d741ba37da",
+   "AGENTS.md": "59c43f9173d13cb4"
+  }
+ },
+ {
+  "name": "automata-lib",
+  "version": "9.2.0",
+  "summary": "A Python library for simulating finite automata, pushdown automata, and Turing machines",
+  "released": "2026-01-02",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "awkward",
+  "version": "2.16.0",
+  "summary": "Manipulate JSON-like data with NumPy-like idioms.",
+  "released": "2026-12-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "bambi",
+  "version": "0.22.0",
+  "summary": "BAyesian Model Building Interface in Python",
+  "released": "2026-11-28",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "bayesflow",
+  "version": "2.1.1",
+  "summary": "Amortizing Bayesian Inference With Neural Networks",
+  "released": "2026-11-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "bibat",
+  "version": "0.3.4",
+  "summary": "Batteries-included Bayesian analysis template",
+  "released": "2024-04-05",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "biocypher",
+  "version": "0.19.0",
+  "summary": "A unifying framework for biomedical research knowledge graphs",
+  "released": "2026-12-24",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "blockingpy",
+  "version": "0.2.8",
+  "summary": "Blocking records for record linkage and data deduplication based on ANN algorithms.",
+  "released": "2025-10-10",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "blosc2",
+  "version": "4.18.0",
+  "summary": "A fast & compressed ndarray library with a flexible compute engine.",
+  "released": "2026-12-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   ".skills/wasm32-pyodide-dev/SKILL.md": "d9392da74b25eb92",
+   "AGENTS.md": "fee65708b515f2b6"
+  }
+ },
+ {
+  "name": "bokeh",
+  "version": "3.10.2",
+  "summary": "Interactive plots and applications in the browser from Python",
+  "released": "2026-11-05",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "bqplot",
+  "version": "0.13.1",
+  "summary": "Interactive plotting for the Jupyter notebook, using d3.js and ipywidgets.",
+  "released": "2026-05-07",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "brainglobe",
+  "version": "3.0.1",
+  "summary": "Python-based tools for computational neuroanatomy.",
+  "released": "2026-10-20",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "c4dynamics",
+  "version": "2.6.0",
+  "summary": "Python framework for state-space modeling and algorithm development",
+  "released": "2026-10-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "cantera",
+  "version": "3.2.0",
+  "summary": "Cantera is an open-source suite of tools for problems involving chemical kinetics, thermodynamics, and transport process",
+  "released": "2025-11-18",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "cardsort",
+  "version": "0.2.45",
+  "summary": "Analyse data from open card sorting",
+  "released": "2024-02-14",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "catalyst",
+  "version": "22.4",
+  "summary": "Catalyst. Accelerated deep learning R&D with PyTorch.",
+  "released": "2022-04-29",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "catalystcoop.pudl",
+  "version": "2025.12.1",
+  "summary": "An open data processing pipeline for US energy data",
+  "released": "2025-12-13",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "c0d95a4e1a48f09c"
+  }
+ },
+ {
+  "name": "cheminformant",
+  "version": "2.5.0",
+  "summary": "A robust, AI-optimized Python client for the PubChem API, designed for automated data retrieval, machine learning workfl",
+  "released": "2026-05-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "clawpack",
+  "version": "5.15.0",
+  "summary": "Finite volume methods for hyperbolic conservation laws",
+  "released": "2026-12-07",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "5e1b92d0945b0d5a"
+  }
+ },
+ {
+  "name": "cmdstanpy",
+  "version": "2.0.0",
+  "summary": "Python interface to CmdStan",
+  "released": "2026-12-15",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "colour-science",
+  "version": "0.4.7",
+  "summary": "Colour Science for Python",
+  "released": "2025-12-06",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "cooltools",
+  "version": "0.7.1",
+  "summary": "Analysis tools for genomic interaction data stored in .cool format",
+  "released": "2024-07-01",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "crowsetta",
+  "version": "5.1.3.post1",
+  "summary": "A Python tool to work with any format for annotating animal sounds and bioacoustics data",
+  "released": "2025-12-16",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "cupy",
+  "version": "14.3.0",
+  "summary": "CuPy: NumPy & SciPy for GPU",
+  "released": "2026-12-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "cvxpy",
+  "version": "1.10.0",
+  "summary": "A domain-specific language for modeling convex optimization problems in Python.",
+  "released": "2026-12-20",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "5258a3e735cf65c4",
+   "CLAUDE.md": "5258a3e735cf65c4"
+  }
+ },
+ {
+  "name": "cynetdiff",
+  "version": "0.5.0",
+  "summary": "A fast network diffusion library",
+  "released": "2026-12-24",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "cython",
+  "version": "3.3.2",
+  "summary": "The Cython compiler for writing C extensions in the Python language.",
+  "released": "2026-11-25",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "dash",
+  "version": "4.5.2",
+  "summary": "A Python framework for building reactive web-apps. Developed by Plotly.",
+  "released": "2026-11-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "dask",
+  "version": "2026.11.0",
+  "summary": "Parallel PyData with Task Scheduling",
+  "released": "2026-11-23",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   ".agents/skills/open-pr/SKILL.md": "a5701f07d932efb4",
+   "AGENTS.md": "126b3b32157773ad",
+   "CLAUDE.md": "126b3b32157773ad"
+  }
+ },
+ {
+  "name": "devicely",
+  "version": "1.1.1",
+  "summary": "Devicely: A Python package for reading, timeshifting and writing sensor data.",
+  "released": "2021-10-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "devito",
+  "version": "4.8.23",
+  "summary": "Finite Difference DSL for symbolic computation.",
+  "released": "2026-08-07",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "earthpy",
+  "version": "1.0.0",
+  "summary": "A set of helper functions to make working with spatial data in open source tools easier. This package is maintained by E",
+  "released": "2026-10-02",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "econ-ark",
+  "version": "0.17.2",
+  "summary": "Heterogenous Agents Resources & toolKit",
+  "released": "2026-05-01",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "5689f32457276a21"
+  }
+ },
+ {
+  "name": "eomaps",
+  "version": "8.4",
+  "summary": "A library to create interactive maps of geographical datasets.",
+  "released": "2026-01-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "equadratures",
+  "version": "10",
+  "summary": "Polynomial approximations",
+  "released": "2022-03-30",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "felupe",
+  "version": "12.8.0",
+  "summary": "Open finite element infrastructure for nonlinear computational mechanics. ",
+  "released": "2026-12-29",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "fenics-ufl",
+  "version": "2026.3.0",
+  "summary": "Unified Form Language",
+  "released": "2026-12-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "festim",
+  "version": "2.2",
+  "summary": "Finite element simulations of hydrogen transport",
+  "released": "2026-11-10",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "fluidimage",
+  "version": "0.5.5",
+  "summary": "Fluid image processing with Python.",
+  "released": "2025-12-19",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "folium",
+  "version": "1.1.0",
+  "summary": "Make beautiful maps with Leaflet.js & Python",
+  "released": "2026-12-29",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "freemocap",
+  "version": "1.8.2",
+  "summary": "A free and open source markerless motion capture system for everyone \ud83d\udc80\u2728",
+  "released": "2026-04-22",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "galassify",
+  "version": "2.0.0",
+  "summary": "A tool to manually classify galaxies",
+  "released": "2025-10-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "galfitools",
+  "version": "1.36.0",
+  "summary": "A library for GALFIT package",
+  "released": "2026-06-26",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "gammapy",
+  "version": "2.2",
+  "summary": "A Python package for gamma-ray astronomy",
+  "released": "2026-11-27",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "gdal",
+  "version": "3.13.4",
+  "summary": "GDAL: Geospatial Data Abstraction Library",
+  "released": "2026-12-11",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "gensim",
+  "version": "4.4.0",
+  "summary": "Python framework for fast Vector Space Modelling",
+  "released": "2025-10-18",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "geomstats",
+  "version": "2.8.0",
+  "summary": "Geometric statistics on manifolds",
+  "released": "2024-09-09",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "geopandas",
+  "version": "1.2.1",
+  "summary": "Geographic pandas extensions",
+  "released": "2026-12-02",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "gpjax",
+  "version": "1.5.0",
+  "summary": "Gaussian processes in JAX.",
+  "released": "2026-12-20",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "great-tables",
+  "version": "1.3.0",
+  "summary": "Easily generate information-rich, publication-quality tables from Python.",
+  "released": "2026-12-08",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "skills/great-tables/SKILL.md": "e0baff7d3b310f21"
+  }
+ },
+ {
+  "name": "greopy",
+  "version": "1.0",
+  "summary": "Solve the general-relativistic Emitter-Observer problem.",
+  "released": "2025-08-04",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "harmonize-wq",
+  "version": "0.6.1",
+  "summary": "Package to standardize, clean, and wrangle Water Quality Portal data into more analytic-ready formats",
+  "released": "2026-08-11",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "highspy",
+  "version": "1.16.1",
+  "summary": "A thin set of pybind11 wrappers to HiGHS",
+  "released": "2026-12-02",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "ibis-framework",
+  "version": "12.0.0",
+  "summary": "The portable Python dataframe library",
+  "released": "2026-02-07",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "ipyvizzu",
+  "version": "0.18.0",
+  "summary": "Build animated charts in Jupyter Notebook and similar environments with a simple Python syntax.",
+  "released": "2025-02-26",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "jointly",
+  "version": "1.0.4",
+  "summary": "Synchronize sensor data from accelerometer shakes",
+  "released": "2022-01-10",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "lintquarto",
+  "version": "0.14.0",
+  "summary": "Package for running linters, formatters, static type checkers and code analysis tools on python code in quarto (.qmd) fi",
+  "released": "2026-07-06",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "magpylib",
+  "version": "6.3.0",
+  "summary": "Python package for computation of magnetic fields of magnets, currents and moments.",
+  "released": "2026-11-07",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "d6c18fcaf52bf2b0",
+   "src/magpylib/.agents/skills/magpylib/SKILL.md": "6d51a2518a8aced3"
+  }
+ },
+ {
+  "name": "manim",
+  "version": "0.22.1",
+  "summary": "Animation engine for explanatory math videos.",
+  "released": "2026-10-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "marimo",
+  "version": "0.26.1",
+  "summary": "A library for making reactive notebooks and apps",
+  "released": "2026-12-03",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {
+   "marimo/AGENTS.md": "ba4beb87c8e6e888",
+   "marimo/_server/ai/skills/marimo-pair/SKILL.md": "092b6e4f4d60d676",
+   "marimo/_static/CLAUDE.md": "76bd26db2ecc9f6b"
+  }
+ },
+ {
+  "name": "matplotlib",
+  "version": "3.11.2",
+  "summary": "Python plotting package",
+  "released": "2026-09-11",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "mdanalysis",
+  "version": "2.11.0",
+  "summary": "An object-oriented toolkit to analyze molecular dynamics trajectories.",
+  "released": "2026-10-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "mesa",
+  "version": "3.5.5",
+  "summary": "Agent-based modeling (ABM) in Python",
+  "released": "2026-12-21",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "docs/apis/agent.md": "04972ab910c3459f"
+  }
+ },
+ {
+  "name": "montepy",
+  "version": "1.5.1",
+  "summary": "A library for reading, editing, and writing MCNP input files",
+  "released": "2026-11-15",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "b010107ef086ae47",
+   "CLAUDE.md": "336cc4fbf19beaad"
+  }
+ },
+ {
+  "name": "movingpandas",
+  "version": "0.23.0",
+  "summary": "MovingPandas provides trajectory data structures and functions for handling movement data based on Pandas, GeoPandas, an",
+  "released": "2026-08-09",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "napari",
+  "version": "0.10.1",
+  "summary": "n-dimensional array viewer in Python",
+  "released": "2026-12-17",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "narwhals",
+  "version": "2.31.0",
+  "summary": "Extremely lightweight compatibility layer between dataframe libraries",
+  "released": "2026-12-08",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "nbless",
+  "version": "0.2.38",
+  "summary": "Construct, deconstruct, convert, and run Jupyter notebooks.",
+  "released": "2019-06-20",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "ncompare",
+  "version": "1.14.1",
+  "summary": "Compare the structure of two NetCDF files at the command line",
+  "released": "2025-12-30",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "neo",
+  "version": "0.14.6",
+  "summary": "Neo is a package for representing electrophysiology data in Python, together with support for reading a wide range of ne",
+  "released": "2026-10-15",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "neonutilities",
+  "version": "2.0.2",
+  "summary": "A package for accessing and wrangling data generated and published by the National Ecological Observatory Network.",
+  "released": "2026-09-09",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "netket",
+  "version": "3.24.0",
+  "summary": "Netket : Machine Learning toolbox for many-body quantum systems.",
+  "released": "2026-12-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "networkx",
+  "version": "3.7",
+  "summary": "Python package for creating and manipulating graphs and networks",
+  "released": "2026-09-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "nibabel",
+  "version": "5.5.0",
+  "summary": "Access a multitude of neuroimaging data formats",
+  "released": "2026-11-09",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "numba",
+  "version": "0.68.1",
+  "summary": "compiling Python code using LLVM",
+  "released": "2026-10-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "numpy",
+  "version": "2.6.0",
+  "summary": "Fundamental package for array computing in Python",
+  "released": "2026-12-28",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "obspy",
+  "version": "1.5.2",
+  "summary": "ObsPy - a Python framework for seismological observatories.",
+  "released": "2026-11-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "openomics",
+  "version": "0.8.8",
+  "summary": "OpenOmics provides a bioinformatics API and web-app platform integrate and visualize the multiomics and clinical data.",
+  "released": "2021-03-18",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "optimagic",
+  "version": "0.5.4",
+  "summary": "Tools to solve difficult numerical optimization problems.",
+  "released": "2026-07-28",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "optuna",
+  "version": "5.1.0",
+  "summary": "A hyperparameter optimization framework",
+  "released": "2026-11-16",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "orange3",
+  "version": "3.41.0",
+  "summary": "Orange, a component-based data mining framework.",
+  "released": "2026-11-08",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pandas",
+  "version": "3.1.2",
+  "summary": "Powerful data structures for data analysis, time series, and statistics",
+  "released": "2026-11-30",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pandera",
+  "version": "0.37.1",
+  "summary": "A light-weight and flexible data validation and testing tool for statistical data objects.",
+  "released": "2026-12-17",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "db6dcca599e21323"
+  }
+ },
+ {
+  "name": "panel",
+  "version": "1.12.0",
+  "summary": "The powerful data exploration & web app framework for Python.",
+  "released": "2026-12-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "papermill",
+  "version": "2.7.0",
+  "summary": "Parameterize and run Jupyter and nteract Notebooks",
+  "released": "2026-02-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "parsl",
+  "version": "2026.12.14",
+  "summary": "Simple data dependent workflows in Python",
+  "released": "2026-12-14",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "petrofit",
+  "version": "0.6.0",
+  "summary": "Python package for calculating Petrosian properties and fitting galaxy light profiles.",
+  "released": "2025-03-03",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "petsc4py",
+  "version": "3.26.2",
+  "summary": "PETSc for Python",
+  "released": "2026-11-29",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "phenopype",
+  "version": "6.1.0",
+  "summary": "A phenotyping pipeline for python",
+  "released": "2025-02-03",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "piva",
+  "version": "3.0.0",
+  "summary": "PIVA - Photoemission Interface for Visualization and Analysis",
+  "released": "2025-08-06",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "plenoptic",
+  "version": "2.1.2",
+  "summary": "Python library for model-based stimulus synthesis.",
+  "released": "2026-10-27",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "plot-phylo",
+  "version": "1.0.1",
+  "summary": "This module allows the user to plot a phylogenetic tree on an existing matplotlib axis.",
+  "released": "2025-07-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "polars",
+  "version": "2.2.0",
+  "summary": "Blazingly fast DataFrame library",
+  "released": "2026-11-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "poliastro",
+  "version": "0.17.0",
+  "summary": "Utilities and Python wrappers for Orbital Mechanics",
+  "released": "2022-07-10",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pomegranate",
+  "version": "1.1.2",
+  "summary": "A PyTorch implementation of probabilistic models.",
+  "released": "2025-02-07",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pooltool-billiards",
+  "version": "1.0.1",
+  "summary": "A sandbox billiards game that emphasizes realistic physics.",
+  "released": "2026-12-09",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pvlib",
+  "version": "0.16.2",
+  "summary": "A set of functions and classes for simulating the performance of photovoltaic energy systems.",
+  "released": "2026-12-19",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "96b573b25cbd4953"
+  }
+ },
+ {
+  "name": "pybamm",
+  "version": "26.12.1.0",
+  "summary": "Python Battery Mathematical Modelling",
+  "released": "2026-12-18",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pydmd",
+  "version": "2025.8.1",
+  "summary": "Python Dynamic Mode Decomposition.",
+  "released": "2025-08-01",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pyhf",
+  "version": "0.8.0",
+  "summary": "pure-Python HistFactory implementation with tensors and autodiff",
+  "released": "2026-11-15",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pyinterpolate",
+  "version": "1.2.1",
+  "summary": "",
+  "released": "2025-12-26",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pyiron",
+  "version": "0.5.2",
+  "summary": "pyiron - an integrated development environment (IDE) for computational materials science.",
+  "released": "2024-01-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pylops",
+  "version": "2.9.0",
+  "summary": "Python library implementing linear operators to allow solving large-scale optimization problems",
+  "released": "2026-11-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {
+   ".claude/skills/newop/SKILL.md": "8ab68c10d6ff8d59",
+   ".claude/skills/optest/SKILL.md": "4dcddfe024e826f6",
+   "AGENTS.md": "8da0e19333dbbc17",
+   "CLAUDE.md": "8da0e19333dbbc17"
+  }
+ },
+ {
+  "name": "pymatgen",
+  "version": "2026.10.24",
+  "summary": "Python Materials Genomics is a robust materials analysis code that defines core object representations for structures an",
+  "released": "2026-10-23",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pymc",
+  "version": "6.5.1",
+  "summary": "Probabilistic Programming in Python: Bayesian Modeling and Probabilistic Machine Learning with PyTensor",
+  "released": "2026-12-19",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "e9ad2b981af76878"
+  }
+ },
+ {
+  "name": "pymor",
+  "version": "2026.2.0",
+  "summary": "Library for building model order reduction applications with Python",
+  "released": "2026-12-11",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pymultifit",
+  "version": "2.0.1",
+  "summary": "A library to fit data with multiple fitters.",
+  "released": "2026-12-29",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pynteny",
+  "version": "1.3.0",
+  "summary": "Synteny-aware hmm searches made easy in Python",
+  "released": "2026-06-19",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pypartmc",
+  "version": "2.2.0",
+  "summary": "Python interface to PartMC",
+  "released": "2026-11-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pyrolite",
+  "version": "0.3.10",
+  "summary": "Tools for geochemical data analysis.",
+  "released": "2026-12-11",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "pysal",
+  "version": "26.7",
+  "summary": "Meta Package for PySAL - A library of spatial analysis functions",
+  "released": "2026-07-31",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pysat",
+  "version": "3.2.2",
+  "summary": "Supports science analysis across disparate data platforms",
+  "released": "2025-03-20",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pystiche",
+  "version": "1.0.1",
+  "summary": "Framework for Neural Style Transfer built upon PyTorch",
+  "released": "2021-08-20",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "python-graphblas",
+  "version": "2026.11.0",
+  "summary": "Python library for GraphBLAS: high-performance sparse linear algebra for scalable graph analytics",
+  "released": "2026-11-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pytorch-ignite",
+  "version": "0.5.5",
+  "summary": "A lightweight library to help with training neural networks in PyTorch.",
+  "released": "2026-07-22",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "pyvista",
+  "version": "0.49.3",
+  "summary": "3D visualization and mesh analysis for science and engineering.",
+  "released": "2026-11-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "quadratik",
+  "version": "1.2.0",
+  "summary": "QuadratiK includes test for multivariate normality, test for uniformity on the Sphere, non-parametric two- and k-sample ",
+  "released": "2026-05-01",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "quantecon",
+  "version": "0.13.1",
+  "summary": "Import the main names to top level.",
+  "released": "2026-10-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "d8604020df9bb823"
+  }
+ },
+ {
+  "name": "qutip",
+  "version": "5.4.0",
+  "summary": "QuTiP: The Quantum Toolbox in Python",
+  "released": "2026-12-14",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "radis",
+  "version": "0.17.1",
+  "summary": "A fast line-by-line code for high-resolution infrared molecular spectra",
+  "released": "2026-08-12",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "retriever",
+  "version": "3.1.0",
+  "summary": "Data Retriever",
+  "released": "2022-04-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sbi",
+  "version": "0.28.1",
+  "summary": "Simulation-based inference.",
+  "released": "2026-12-19",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "scanpy",
+  "version": "1.13.1",
+  "summary": "Single-Cell Analysis in Python.",
+  "released": "2026-12-14",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "41030a68554a7137"
+  }
+ },
+ {
+  "name": "sciform",
+  "version": "0.39.1",
+  "summary": "A package for formatting numbers into scientific formatted strings.",
+  "released": "2025-09-11",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "scikit-bio",
+  "version": "0.7.4",
+  "summary": "Data structures, algorithms and educational resources for bioinformatics.",
+  "released": "2026-09-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "scikit-image",
+  "version": "0.26.0",
+  "summary": "Image processing in Python",
+  "released": "2025-12-20",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "scikit-learn",
+  "version": "1.10.0",
+  "summary": "A set of python modules for machine learning and data mining",
+  "released": "2026-12-09",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "1c3209d3ade6b776"
+  }
+ },
+ {
+  "name": "scipy",
+  "version": "1.18.1",
+  "summary": "Fundamental algorithms for scientific computing in Python",
+  "released": "2026-08-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sgkit",
+  "version": "0.10.0",
+  "summary": "Statistical genetics toolkit",
+  "released": "2025-04-07",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "signac",
+  "version": "2.4.2",
+  "summary": "Manage large and heterogeneous data spaces on the file system.",
+  "released": "2026-11-13",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "skforecast",
+  "version": "0.28.0",
+  "summary": "Python library for time series forecasting using scikit-learn compatible models, statistical methods, and foundation mod",
+  "released": "2026-12-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "skypy",
+  "version": "0.5.5",
+  "summary": "A package for modelling the Universe.",
+  "released": "2025-02-09",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sleplet",
+  "version": "1.5.5",
+  "summary": "Slepian Scale-Discretised Wavelets in Python",
+  "released": "2026-11-13",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "snakemake",
+  "version": "9.27.2",
+  "summary": "Workflow management system to create reproducible and scalable data analyses",
+  "released": "2026-11-15",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "solar-data-tools",
+  "version": "2.1.5",
+  "summary": "Tools for performing common tasks on solar PV data signals",
+  "released": "2026-06-02",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": false,
+  "instruction_files": {
+   "CLAUDE.md": "5bcd315f51eeef38"
+  }
+ },
+ {
+  "name": "solcore",
+  "version": "5.10.1",
+  "summary": "Python-based solar cell simulator",
+  "released": "2025-07-02",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sourmash",
+  "version": "4.10.0",
+  "summary": "tools for comparing biological sequences with k-mer sketches",
+  "released": "2026-12-26",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sparse",
+  "version": "0.19.3",
+  "summary": "Sparse n-dimensional arrays for the PyData ecosystem",
+  "released": "2026-10-26",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "spyder",
+  "version": "6.1.9",
+  "summary": "The Scientific Python Development Environment",
+  "released": "2026-11-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "statsmodels",
+  "version": "0.15.0",
+  "summary": "Statistical computations and models for Python",
+  "released": "2026-08-27",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   "AGENTS.md": "977bc02023e231f7"
+  }
+ },
+ {
+  "name": "stingray",
+  "version": "2.5.0",
+  "summary": "Time Series Methods For Astronomical X-ray Data",
+  "released": "2026-12-24",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "stumpy",
+  "version": "1.14.1",
+  "summary": "A powerful and scalable library that can be used for a variety of time series data mining tasks",
+  "released": "2026-02-08",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sunpeek",
+  "version": "0.8.5",
+  "summary": "Large Solar Thermal Monitoring Tool. Implements the Power Check Method of ISO 24194",
+  "status": "no source archive",
+  "instruction_files": {}
+ },
+ {
+  "name": "sunpy",
+  "version": "8.0.2",
+  "summary": "SunPy core package: Python for Solar Physics",
+  "released": "2026-12-17",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "swiftgalaxy",
+  "version": "3.1.0",
+  "summary": "Code abstraction of objects (galaxies) in simulations.",
+  "released": "2026-10-20",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "sympy",
+  "version": "1.14.0",
+  "summary": "Computer algebra system (CAS) in Python",
+  "released": "2025-04-27",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "tables",
+  "version": "3.12.0",
+  "summary": "Hierarchical datasets for Python",
+  "released": "2026-12-28",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "tda-mapper",
+  "version": "0.13.0",
+  "summary": "A simple and efficient Python implementation of Mapper algorithm for Topological Data Analysis",
+  "released": "2026-12-10",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "thztools",
+  "version": "0.6.1",
+  "summary": "Data analysis software tools for terahertz time-domain spectroscopy (THz-TDS)",
+  "released": "2026-07-23",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "toqito",
+  "version": "1.3.1",
+  "summary": "Python tools for the study of quantum information.",
+  "released": "2026-07-24",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "uxarray",
+  "version": "2026.11.1",
+  "summary": "Xarray extension for unstructured climate and global weather data analysis and visualization.",
+  "released": "2026-11-30",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ },
+ {
+  "name": "westpa",
+  "version": "2022.16",
+  "summary": "WESTPA is a package for constructing and running stochastic simulations using the \"weighted ensemble\" approach of Huber ",
+  "released": "2026-09-30",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "xarray",
+  "version": "2026.12.0",
+  "summary": "N-D labeled arrays and datasets in Python",
+  "released": "2026-12-03",
+  "status": "read",
+  "repository_files": true,
+  "has_tests": true,
+  "instruction_files": {
+   ".claude/skills/drop-python-version/SKILL.md": "100913ae2ded7740",
+   ".claude/skills/upgrade-min-versions/SKILL.md": "42b2c2c71011af0e",
+   "AGENTS.md": "1096b675a60b4ad0",
+   "CLAUDE.md": "336cc4fbf19beaad",
+   "xarray/tests/AGENTS.md": "468ece0a3b84ba81",
+   "xarray/tests/CLAUDE.md": "336cc4fbf19beaad"
+  }
+ },
+ {
+  "name": "xgi",
+  "version": "1.1",
+  "summary": "XGI is a Python package for higher-order networks.",
+  "released": "2026-11-13",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {
+   "xgi/skill/SKILL.md": "170790a2f2b3ac89"
+  }
+ },
+ {
+  "name": "xnemogcm",
+  "version": "0.6.0",
+  "summary": "Interface to open NEMO global circulation model output dataset and create a xgcm grid.",
+  "released": "2026-07-22",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "yellowbrick",
+  "version": "1.5",
+  "summary": "A suite of visual analysis and diagnostic tools for machine learning.",
+  "released": "2022-08-21",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "yt",
+  "version": "4.4.4",
+  "summary": "An analysis and visualization toolkit for volumetric data",
+  "released": "2026-11-04",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "zarr",
+  "version": "3.5.0",
+  "summary": "An implementation of chunked, compressed, N-dimensional arrays for Python",
+  "released": "2026-12-23",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": true,
+  "instruction_files": {}
+ },
+ {
+  "name": "zodipy",
+  "version": "1.1.5",
+  "summary": "A Python package for zodiacal light simulations",
+  "released": "2026-08-19",
+  "status": "read",
+  "repository_files": false,
+  "has_tests": false,
+  "instruction_files": {}
+ }
+]

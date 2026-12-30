@@ -1,0 +1,464 @@
+{
+ "package": "pyet",
+ "tests_passing": 41,
+ "tests_failing_before_any_change": [],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 102.4,
+ "runs": 144,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 49,
+ "functions_that_may_be_10_percent_wrong": 5,
+ "planted": {
+  "noticed": 0,
+  "crashed": 0,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {
+  "tests/testalternative.py::Testalternative::test_blaney_criddle": {
+   "pyet.temperature:blaney_criddle": [
+    "div(mul(v,v),v)"
+   ]
+  },
+  "tests/testalternative.py::Testalternative::test_blaney_criddle1": {
+   "pyet.temperature:blaney_criddle": [
+    "div(mul(v,v),v)"
+   ]
+  },
+  "tests/testfao56.py::TestFAO56::test_calc_rad_sol_in": {
+   "pyet.rad_utils:calc_rad_sol_in": [
+    "div(mul(v,v),v)"
+   ]
+  },
+  "tests/testfao56.py::TestFAO56::test_et_fao56": {
+   "pyet.combination:pm_fao56": [
+    "div(sum(+v,+v),2)"
+   ]
+  }
+ },
+ "functions": {
+  "pyet.combination:_lambda_gamma_dlt_ea_es": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_asce_pm",
+   "planted": []
+  },
+  "pyet.combination:calculate_all": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.combination:kimberly_penman": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.combination:penman": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_penman",
+   "planted": []
+  },
+  "pyet.combination:pm": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  },
+  "pyet.combination:pm_asce": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_asce_pm",
+   "planted": []
+  },
+  "pyet.combination:pm_fao56": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_fao56",
+   "planted": []
+  },
+  "pyet.combination:priestley_taylor": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.combination:thom_oliver": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_e0": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_ea": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_penman",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_es": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_lambda": {
+   "tests": 22,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_hargreaves",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_press": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/testfao56.py::TestFAO56::test_press_calc",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_psy": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_asce_pm",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_res_aero": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_res_surf": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_rho": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  },
+  "pyet.meteo_utils:calc_vpc": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_asce_pm",
+   "planted": []
+  },
+  "pyet.meteo_utils:day_of_year": {
+   "tests": 19,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.meteo_utils:daylight_hours": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/testalternative.py::Testalternative::test_blaney_criddle",
+   "planted": []
+  },
+  "pyet.meteo_utils:extraterrestrial_r": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.meteo_utils:relative_distance": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.meteo_utils:solar_declination": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.meteo_utils:sunset_angle": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/testalternative.py::Testalternative::test_blaney_criddle",
+   "planted": []
+  },
+  "pyet.rad_utils:calc_rad_long": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_penman",
+   "planted": []
+  },
+  "pyet.rad_utils:calc_rad_net": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.rad_utils:calc_rad_short": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  },
+  "pyet.rad_utils:calc_rad_sol_in": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/testfao56.py::TestFAO56::test_calc_rad_sol_in",
+   "planted": []
+  },
+  "pyet.rad_utils:calc_rso": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pt",
+   "planted": []
+  },
+  "pyet.radiation:abtew": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_abtew",
+   "planted": []
+  },
+  "pyet.radiation:fao_24": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.radiation:hargreaves": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/testalternative.py::Testalternative::test_hargreaves_samani",
+   "planted": []
+  },
+  "pyet.radiation:jensen_haise": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_jensen_haise",
+   "planted": []
+  },
+  "pyet.radiation:makkink": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/testalternative.py::Testalternative::test_makkink",
+   "planted": []
+  },
+  "pyet.radiation:makkink_knmi": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_makkink_knmi",
+   "planted": []
+  },
+  "pyet.radiation:mcguinness_bordne": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_mcguinnessbordne",
+   "planted": []
+  },
+  "pyet.radiation:oudin": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.radiation:turc": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_turc",
+   "planted": []
+  },
+  "pyet.temperature:blaney_criddle": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_blaney_criddle",
+   "planted": []
+  },
+  "pyet.temperature:hamon": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_hamon",
+   "planted": []
+  },
+  "pyet.temperature:haude": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/testalternative.py::Testalternative::test_haude",
+   "planted": []
+  },
+  "pyet.temperature:linacre": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_linacre",
+   "planted": []
+  },
+  "pyet.temperature:romanenko": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_romanenko",
+   "planted": []
+  },
+  "pyet.utils:check_lat": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_linacre",
+   "planted": []
+  },
+  "pyet.utils:check_rad": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_abtew",
+   "planted": []
+  },
+  "pyet.utils:check_rh": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/testalternative.py::Testalternative::test_haude",
+   "planted": []
+  },
+  "pyet.utils:clip_zeros": {
+   "tests": 27,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_abtew",
+   "planted": []
+  },
+  "pyet.utils:get_index": {
+   "tests": 17,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pyet.utils:pet_out": {
+   "tests": 25,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_abtew",
+   "planted": []
+  },
+  "pyet.utils:vectorize": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_rpackage.py::Testr::test_pm",
+   "planted": []
+  }
+ },
+ "no_test_runs": [
+  "pyet.meteo_utils:calc_laieff",
+  "pyet.utils:deg_to_rad",
+  "pyet.utils:show_versions"
+ ],
+ "compiled_not_checked": [],
+ "out_of_time": []
+}

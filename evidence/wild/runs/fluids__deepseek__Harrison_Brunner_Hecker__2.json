@@ -1,0 +1,1 @@
+{"status": "ok", "tests": {"test_typical_with_wall_correction": "passed", "test_without_wall_correction": "passed", "test_low_reynolds_edge": "passed", "test_high_reynolds_edge": "passed", "test_low_voidage_edge": "passed"}, "output": ".....                                                                    [100%]\n5 passed in 0.16s\n"}

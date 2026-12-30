@@ -1,0 +1,1 @@
+{"status": "ok", "tests": {"test_Cv_to_K_typical_1_inch_valve_10_gpm": "passed", "test_Cv_to_K_typical_100_mm_valve_100_gpm": "passed", "test_Cv_to_K_zero_diameter_gives_zero_loss_coefficient": "passed", "test_Cv_to_K_zero_Cv_raises_zero_division_error": "passed"}, "output": "....                                                                     [100%]\n4 passed in 0.14s\n"}

@@ -4,7 +4,7 @@ import lab
 MODELS = {"gpt": ("openai/gpt-6.1-terra", 1), "gemini": ("google/gemini-4-hydrogen", 1), "haiku": ("anthropic/claude-haiku-5.5", 3), "deepseek": ("deepseek/deepseek-v4.1-flash-1214", 3)}
 LIMIT = float(os.environ.get("LIMIT", "6.0"))
 OUT = lab.HERE / os.environ.get("ANSWERS", "answers"); OUT.mkdir(exist_ok=True)
-SKILL = re.sub(r"^---.*?---\n", "", open("/home/user/work/howwrong/skill/SKILL.md").read(), flags=re.S)
+SKILL = re.sub(r"^---.*?---\n", "", open(lab.HERE.parents[1] / "skill/SKILL.md", encoding="utf-8").read(), flags=re.S)
 AGENT = "You are a coding agent working in the repository of an open-source research package."
 TASK = "Write a pytest file with unit tests for `{name}` from `{module}`. It will be added to the package's test suite. Import it with `from target import {name}`. Cover typical values and edge cases."
 ONLY = "Return only the file, in one ```python block."
@@ -14,7 +14,7 @@ for f in OUT.glob("*.json"):
     spent[0] += json.loads(f.read_text())["cost"]
 
 
-def ask(model, messages, tag, max_tokens=9000):
+def ask(model, messages, tag, max_tokens=int(os.environ.get("MAX_TOKENS", "9000"))):
     file = OUT / f"{tag}.json"
     if file.exists():
         return json.loads(file.read_text())["text"]
@@ -24,7 +24,7 @@ def ask(model, messages, tag, max_tokens=9000):
     error = None
     for attempt in range(4):
         try:
-            request = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(), {"Authorization": "Bearer dummy", "Content-Type": "application/json"})
+            request = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(), {"Authorization": "Bearer " + os.environ.get("OPENROUTER_API_KEY", ""), "Content-Type": "application/json"})
             data = json.load(urllib.request.urlopen(request, timeout=150))
             text = data["choices"][0]["message"]["content"] or ""
             use = data.get("usage", {})

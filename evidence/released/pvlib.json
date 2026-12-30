@@ -1,0 +1,4383 @@
+{
+ "package": "pvlib",
+ "tests_passing": 1428,
+ "tests_failing_before_any_change": [],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 720.3,
+ "runs": 617,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 210,
+ "functions_that_may_be_10_percent_wrong": 7,
+ "planted": {
+  "noticed": 0,
+  "crashed": 0,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {
+  "tests/bifacial/test_ants2d.py::test__apply_sky_diffuse_model": {
+   "pvlib.irradiance:perez_driesse": [
+    "sum(+mul(v,v),+v)"
+   ]
+  },
+  "tests/bifacial/test_losses_models.py::test_power_mismatch_deline": {
+   "pvlib.bifacial.loss_models:power_mismatch_deline": [
+    "div(mul(v,v),v)"
+   ]
+  },
+  "tests/test_temperature.py::test_fuentes": {
+   "pvlib.temperature:fuentes": [
+    "abs(sum(+v,-v))"
+   ]
+  }
+ },
+ "functions": {
+  "pvlib._deprecation:_generate_deprecation_message": {
+   "tests": 1428,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib._deprecation:deprecated": {
+   "tests": 1428,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib._deprecation:renamed_kwarg_warning": {
+   "tests": 1428,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.albedo:inland_water_dvoracek": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_albedo.py::test_inland_water_dvoracek_ndarray",
+   "planted": []
+  },
+  "pvlib.atmosphere:alt2pres": {
+   "tests": 142,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.atmosphere:angstrom_alpha": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_angstrom_aod",
+   "planted": []
+  },
+  "pvlib.atmosphere:angstrom_aod_at_lambda": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_spectrl2.py::test_spectrl2",
+   "planted": []
+  },
+  "pvlib.atmosphere:bird_hulstrom80_aod_bb": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_bird_hulstrom80_aod_bb",
+   "planted": []
+  },
+  "pvlib.atmosphere:get_absolute_airmass": {
+   "tests": 150,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.atmosphere:get_relative_airmass": {
+   "tests": 184,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.atmosphere:gueymard94_pw": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_gueymard94_pw",
+   "planted": []
+  },
+  "pvlib.atmosphere:kasten96_lt": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_kasten96_lt",
+   "planted": []
+  },
+  "pvlib.atmosphere:pres2alt": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_pres2alt",
+   "planted": []
+  },
+  "pvlib.atmosphere:rh_from_tdew": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_tdew_to_rh_to_tdew",
+   "planted": []
+  },
+  "pvlib.atmosphere:tdew_from_rh": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_tdew_to_rh_to_tdew",
+   "planted": []
+  },
+  "pvlib.atmosphere:windspeed_powerlaw": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_atmosphere.py::test_windspeed_powerlaw_ndarray",
+   "planted": []
+  },
+  "pvlib.bifacial.ants2d:_ants2d_singleside": {
+   "tests": 25,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.ants2d:_apply_ground_slope": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_ants2d.py::test__apply_ground_slope_cross_axis_slope",
+   "planted": []
+  },
+  "pvlib.bifacial.ants2d:_apply_sky_diffuse_model": {
+   "tests": 28,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.ants2d:_shaded_fraction": {
+   "tests": 27,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.ants2d:get_irradiance": {
+   "tests": 25,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:_backside": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test__backside_tilt",
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:_poa_ground_pv": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test_get_irradiance_limiting_gcr",
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:_poa_ground_shadows": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test__poa_ground_shadows",
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:_poa_sky_diffuse_pv": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test_get_irradiance_poa",
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:_shaded_fraction": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test__shaded_fraction_floats",
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:get_irradiance": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test_get_irradiance[True]",
+   "planted": []
+  },
+  "pvlib.bifacial.infinite_sheds:get_irradiance_poa": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test_get_irradiance_poa",
+   "planted": []
+  },
+  "pvlib.bifacial.loss_models:power_mismatch_deline": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_losses_models.py::test_power_mismatch_deline",
+   "planted": []
+  },
+  "pvlib.bifacial.utils:_angle": {
+   "tests": 36,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:_dist": {
+   "tests": 36,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:_obstructed_string_lengths": {
+   "tests": 36,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:_solar_projection_tangent": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test__shaded_fraction_floats",
+   "planted": []
+  },
+  "pvlib.bifacial.utils:_unshaded_ground_fraction": {
+   "tests": 42,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:_vf_poly": {
+   "tests": 35,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:vf_ground_sky_2d": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_utils.py::test_vf_ground_sky_2d",
+   "planted": []
+  },
+  "pvlib.bifacial.utils:vf_ground_sky_2d_integ": {
+   "tests": 34,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:vf_row_ground_2d": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_utils.py::test_vf_row_ground_2d",
+   "planted": []
+  },
+  "pvlib.bifacial.utils:vf_row_ground_2d_integ": {
+   "tests": 33,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:vf_row_sky_2d": {
+   "tests": 33,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.bifacial.utils:vf_row_sky_2d_integ": {
+   "tests": 32,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_b": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_d": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_g": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_i0p": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_stats": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test__calc_stats",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_taub": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_taud": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calc_taug": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.clearsky:_calendar_month_middles": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_lookup_linke_turbidity",
+   "planted": []
+  },
+  "pvlib.clearsky:_clear_sample_index": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.clearsky:_clearsky_get_threshold": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_clearsky_get_threshold",
+   "planted": []
+  },
+  "pvlib.clearsky:_interpolate_turbidity": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_lookup_linke_turbidity",
+   "planted": []
+  },
+  "pvlib.clearsky:_line_length_windowed": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test__line_length_windowed",
+   "planted": []
+  },
+  "pvlib.clearsky:_max_diff_windowed": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test__max_diff_windowed",
+   "planted": []
+  },
+  "pvlib.clearsky:_slope_nstd_windowed": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test__calc_stats",
+   "planted": []
+  },
+  "pvlib.clearsky:_to_centered_series": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_detect_clearsky_iterations",
+   "planted": []
+  },
+  "pvlib.clearsky:bird": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_clearsky.py::test_bird",
+   "planted": []
+  },
+  "pvlib.clearsky:detect_clearsky": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.clearsky:haurwitz": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_haurwitz",
+   "planted": []
+  },
+  "pvlib.clearsky:ineichen": {
+   "tests": 31,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.clearsky:lookup_linke_turbidity": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_lookup_linke_turbidity",
+   "planted": []
+  },
+  "pvlib.clearsky:simplified_solis": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_simplified_solis_scalar_elevation",
+   "planted": []
+  },
+  "pvlib.iam:_ashrae_to_physical": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert[ashrae-source_params2-physical-expected2]",
+   "planted": []
+  },
+  "pvlib.iam:_get_ashrae_intercept": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert[ashrae-source_params2-physical-expected2]",
+   "planted": []
+  },
+  "pvlib.iam:_get_model": {
+   "tests": 19,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iam:_martin_ruiz_to_physical": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert[martin_ruiz-source_params4-physical-expected4]",
+   "planted": []
+  },
+  "pvlib.iam:_minimize": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert[physical-source_params0-martin_ruiz-expected0]",
+   "planted": []
+  },
+  "pvlib.iam:_process_return": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert[physical-source_params0-martin_ruiz-expected0]",
+   "planted": []
+  },
+  "pvlib.iam:_residual": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert_custom_weight_func",
+   "planted": []
+  },
+  "pvlib.iam:_schlick_diffuse_sky": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_schlick_diffuse",
+   "planted": []
+  },
+  "pvlib.iam:_sin_weight": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iam:ashrae": {
+   "tests": 30,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_ashrae",
+   "planted": []
+  },
+  "pvlib.iam:convert": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_convert[physical-source_params0-martin_ruiz-expected0]",
+   "planted": []
+  },
+  "pvlib.iam:fit": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_fit",
+   "planted": []
+  },
+  "pvlib.iam:interp": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_iam_interp",
+   "planted": []
+  },
+  "pvlib.iam:marion_diffuse": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_marion_diffuse_model",
+   "planted": []
+  },
+  "pvlib.iam:marion_integrate": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_marion_diffuse_model",
+   "planted": []
+  },
+  "pvlib.iam:martin_ruiz": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_martin_ruiz",
+   "planted": []
+  },
+  "pvlib.iam:martin_ruiz_diffuse": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_martin_ruiz_diffuse",
+   "planted": []
+  },
+  "pvlib.iam:physical": {
+   "tests": 21,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_physical",
+   "planted": []
+  },
+  "pvlib.iam:sapm": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iam:schlick": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_schlick",
+   "planted": []
+  },
+  "pvlib.iam:schlick_diffuse": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_iam.py::test_schlick_diffuse",
+   "planted": []
+  },
+  "pvlib.inverter:_sandia_eff": {
+   "tests": 89,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.inverter:_sandia_limits": {
+   "tests": 89,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.inverter:adr": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.inverter:fit_sandia": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_inverter.py::test_fit_sandia[False-infilen0-expected0]",
+   "planted": []
+  },
+  "pvlib.inverter:pvwatts": {
+   "tests": 21,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_inverter.py::test_pvwatts_scalars",
+   "planted": []
+  },
+  "pvlib.inverter:pvwatts_multi": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_inverter.py::test_pvwatts_multi",
+   "planted": []
+  },
+  "pvlib.inverter:sandia": {
+   "tests": 71,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.inverter:sandia_multi": {
+   "tests": 23,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iotools.epw:_parse_epw": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iotools.epw:read_epw": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iotools.tmy:_parsemeta_tmy2": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iotools.tmy:_read_tmy2": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iotools.tmy:read_tmy2": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.iotools.tmy:read_tmy3": {
+   "tests": 5,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:__getattr__": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_SURFACE_ALBEDO_equals",
+   "planted": []
+  },
+  "pvlib.irradiance:_calc_delta": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_ants2d.py::test_get_irradiance_regression[perez-driesse-expected3]",
+   "planted": []
+  },
+  "pvlib.irradiance:_calc_zeta": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_ants2d.py::test_get_irradiance_regression[perez-driesse-expected3]",
+   "planted": []
+  },
+  "pvlib.irradiance:_delta_kt_prime_dirint": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_dirint_bins": {
+   "tests": 12,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_dirint_coeffs": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_dirint_from_dni_ktprime": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_disc_kn": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_f": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_ants2d.py::test_get_irradiance_regression[perez-driesse-expected3]",
+   "planted": []
+  },
+  "pvlib.irradiance:_get_dirint_coeffs": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_get_perez_coefficients": {
+   "tests": 37,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_ghi_from_poa": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_ghi_from_poa_driesse",
+   "planted": []
+  },
+  "pvlib.irradiance:_gti_dirint_gte_90": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_gti_dirint_gte_90_kt_prime": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_gti_dirint_lt_90": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_handle_extra_radiation_types": {
+   "tests": 179,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_kt_kt_prime_factor": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:_poa_from_ghi": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_ghi_from_poa_driesse",
+   "planted": []
+  },
+  "pvlib.irradiance:_temp_dew_dirint": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:aoi": {
+   "tests": 158,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:aoi_projection": {
+   "tests": 211,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:beam_component": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_infinite_sheds.py::test_get_irradiance_poa",
+   "planted": []
+  },
+  "pvlib.irradiance:boland": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_boland",
+   "planted": []
+  },
+  "pvlib.irradiance:campbell_norman": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_campbell_norman",
+   "planted": []
+  },
+  "pvlib.irradiance:clearness_index": {
+   "tests": 27,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:clearness_index_zenith_independent": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:clearsky_index": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_clearsky_index",
+   "planted": []
+  },
+  "pvlib.irradiance:complete_irradiance": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_complete_irradiance",
+   "planted": []
+  },
+  "pvlib.irradiance:diffuse_par_spitters": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_diffuse_par_spitters",
+   "planted": []
+  },
+  "pvlib.irradiance:dirindex": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:dirint": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:disc": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:dni": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_dni",
+   "planted": []
+  },
+  "pvlib.irradiance:erbs": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_erbs",
+   "planted": []
+  },
+  "pvlib.irradiance:erbs_driesse": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_ghi_from_poa_driesse",
+   "planted": []
+  },
+  "pvlib.irradiance:get_extra_radiation": {
+   "tests": 178,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:get_ground_diffuse": {
+   "tests": 125,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:get_sky_diffuse": {
+   "tests": 120,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:get_total_irradiance": {
+   "tests": 113,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:ghi_from_poa_driesse_2024": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_ghi_from_poa_driesse",
+   "planted": []
+  },
+  "pvlib.irradiance:gti_dirint": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:haydavies": {
+   "tests": 100,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:isotropic": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_ants2d.py::test__apply_sky_diffuse_model[perez]",
+   "planted": []
+  },
+  "pvlib.irradiance:king": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_king",
+   "planted": []
+  },
+  "pvlib.irradiance:klucher": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_klucher_series",
+   "planted": []
+  },
+  "pvlib.irradiance:louche": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_louche",
+   "planted": []
+  },
+  "pvlib.irradiance:orgill_hollands": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_orgill_hollands",
+   "planted": []
+  },
+  "pvlib.irradiance:perez": {
+   "tests": 37,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:perez_driesse": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_ants2d.py::test__apply_sky_diffuse_model[perez-driesse]",
+   "planted": []
+  },
+  "pvlib.irradiance:poa_components": {
+   "tests": 116,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.irradiance:reindl": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_reindl",
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_calc_I0": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_sde.py::test_fit_sandia_simple_bad_iv",
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_cocontent": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_cocontent_regress": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_find_mp": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_sde.py::test_fit_sandia_simple_bad_iv",
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_fit_sandia_cocontent": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_sandia_beta0_beta1": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_sde.py::test_fit_sandia_simple",
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_sandia_beta3_beta4": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_sde.py::test_fit_sandia_simple",
+   "planted": []
+  },
+  "pvlib.ivtools.sde:_sandia_simple_params": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_sde.py::test_fit_sandia_simple",
+   "planted": []
+  },
+  "pvlib.ivtools.sde:fit_sandia_simple": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_sde.py::test_fit_sandia_simple",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_calc_theta_phi_exact": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_check_converge": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_extract_sdm_params": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_filter_params": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_initial_iv_params": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_update_io": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_update_iv_params": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_update_rsh_fixed_pt": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.desoto:_fit_desoto_sandia_diode": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.desoto:_system_of_equations_desoto": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.desoto:fit_desoto": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_desoto.py::test_fit_desoto",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.desoto:fit_desoto_batzelis": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_desoto.py::test_fit_desoto_batzelis",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.desoto:fit_desoto_sandia": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_diode_ideality_factor_post_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_diode_ideality_factor_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_photocurrent_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_pvsyst_sandia_gamma": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_saturation_current_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_series_resistance_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_shunt_resistances_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:_fit_tempco_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:fit_pvsyst_iec61853_sandia_2025": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_fit_pvsyst_iec61853_sandia_2025",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:fit_pvsyst_sandia": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.pvsyst:pvsyst_temperature_coeff": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_pvsyst_temperature_coeff",
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.villalva:_villalva_params_at_rs": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.sdm.villalva:fit_villalva": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.utils:_lambertw_pvlib": {
+   "tests": 92,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.utils:_log_lambertw": {
+   "tests": 92,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.utils:_numdiff": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.utils:_schumaker_qspline": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.ivtools.utils:astm_e1036": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/test_utils.py::test_astm_e1036",
+   "planted": []
+  },
+  "pvlib.ivtools.utils:rectify_iv_curve": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.__repr__": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.from_epw": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.from_tmy": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.get_airmass": {
+   "tests": 123,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.get_clearsky": {
+   "tests": 30,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.get_solarposition": {
+   "tests": 139,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.pytz": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:Location.tz": {
+   "tests": 81,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.location:lookup_altitude": {
+   "tests": 35,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_location.py::test_lookup_altitude[Canberra, Australia]",
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.__repr__": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._assign_total_irrad": {
+   "tests": 27,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._assign_weather": {
+   "tests": 108,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._get_cell_temperature": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_modelchain.py::test__prepare_temperature",
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._prep_inputs_airmass": {
+   "tests": 90,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._prep_inputs_albedo": {
+   "tests": 82,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._prep_inputs_fixed": {
+   "tests": 90,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._prep_inputs_solar_pos": {
+   "tests": 90,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._prepare_temperature": {
+   "tests": 94,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._prepare_temperature_single_array": {
+   "tests": 55,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._run_from_effective_irrad": {
+   "tests": 89,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._set_celltemp": {
+   "tests": 95,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain._singlediode": {
+   "tests": 17,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.ac_model": {
+   "tests": 93,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.adr_inverter": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.aoi_model": {
+   "tests": 78,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.ashrae_aoi_loss": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.cec": {
+   "tests": 12,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.complete_irradiance": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.dc_model": {
+   "tests": 93,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.dc_ohmic_model": {
+   "tests": 92,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.dc_ohms_from_percent": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.desoto": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.effective_irradiance_model": {
+   "tests": 77,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.faiman_temp": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.first_solar_spectral_loss": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.fuentes_temp": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.infer_ac_model": {
+   "tests": 141,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.infer_aoi_model": {
+   "tests": 52,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.infer_dc_model": {
+   "tests": 123,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.infer_temperature_model": {
+   "tests": 145,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.interp_aoi_loss": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.losses_model": {
+   "tests": 93,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.martin_ruiz_aoi_loss": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.no_aoi_loss": {
+   "tests": 51,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.no_dc_ohmic_loss": {
+   "tests": 88,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.no_extra_losses": {
+   "tests": 90,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.no_spectral_loss": {
+   "tests": 66,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.noct_sam_temp": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.physical_aoi_loss": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.prepare_inputs": {
+   "tests": 82,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.prepare_inputs_from_poa": {
+   "tests": 9,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.pvsyst": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.pvsyst_temp": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.pvwatts_dc": {
+   "tests": 15,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.pvwatts_inverter": {
+   "tests": 12,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.pvwatts_losses": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.run_model": {
+   "tests": 69,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.run_model_from_effective_irradiance": {
+   "tests": 16,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.run_model_from_poa": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.sandia_inverter": {
+   "tests": 75,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.sapm": {
+   "tests": 59,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.sapm_aoi_loss": {
+   "tests": 13,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.sapm_spectral_loss": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.sapm_temp": {
+   "tests": 85,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.schlick_aoi_loss": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.spectral_model": {
+   "tests": 78,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.temperature_model": {
+   "tests": 97,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.with_pvwatts": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChain.with_sapm": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChainResult.__repr__": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:ModelChainResult._result_type": {
+   "tests": 143,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_adr_params": {
+   "tests": 20,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_common_keys": {
+   "tests": 160,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_copy": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_modelchain.py::test_complete_irradiance",
+   "planted": []
+  },
+  "pvlib.modelchain:_getmcattr": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_irrad_for_celltemp": {
+   "tests": 100,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_mcr_repr": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_pvwatts_params": {
+   "tests": 18,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_snl_params": {
+   "tests": 143,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_to_tuple": {
+   "tests": 125,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.modelchain:_tuple_from_dfs": {
+   "tests": 105,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvarray:_infer_k_huld": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvarray.py::test_huld_params",
+   "planted": []
+  },
+  "pvlib.pvarray:batzelis": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvarray.py::test_batzelis",
+   "planted": []
+  },
+  "pvlib.pvarray:fit_pvefficiency_adr": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvarray.py::test_fit_pvefficiency_adr",
+   "planted": []
+  },
+  "pvlib.pvarray:huld": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvarray.py::test_huld",
+   "planted": []
+  },
+  "pvlib.pvarray:pvefficiency_adr": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvarray.py::test_pvefficiency_adr",
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.__repr__": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:Array._infer_cell_type": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:Array._infer_temperature_model_params": {
+   "tests": 71,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_Array__infer_temperature_model_params",
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.dc_ohms_from_percent": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_dc_ohms_from_percent",
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.get_aoi": {
+   "tests": 92,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.get_cell_temperature": {
+   "tests": 120,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.get_iam": {
+   "tests": 32,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.get_iam_diffuse": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:Array.get_irradiance": {
+   "tests": 89,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:FixedMount.get_orientation": {
+   "tests": 100,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.__repr__": {
+   "tests": 2,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem._validate_per_array": {
+   "tests": 204,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.calcparams_cec": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.calcparams_desoto": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_calcparams_desoto",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.calcparams_pvsyst": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_calcparams_pvsyst",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.dc_ohms_from_percent": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_dc_ohms_from_percent",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.first_solar_spectral_loss": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 1.0,
+   "largest_error_missed": 0.1,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_first_solar_spectral_loss[module_parameters0-multisi-None]",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.get_ac": {
+   "tests": 97,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.get_aoi": {
+   "tests": 92,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.get_cell_temperature": {
+   "tests": 119,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.get_iam": {
+   "tests": 32,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.get_iam_diffuse": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.get_irradiance": {
+   "tests": 88,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.i_from_v": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.num_arrays": {
+   "tests": 182,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.pvwatts_dc": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_multiple_array_pvwatts_dc",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.pvwatts_losses": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_pvwatts_losses",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.sapm": {
+   "tests": 61,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.sapm_effective_irradiance": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_sapm_effective_irradiance",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.sapm_spectral_loss": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_modelchain.py::test_run_model_with_irradiance",
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.scale_voltage_current_power": {
+   "tests": 93,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:PVSystem.singlediode": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:SingleAxisTrackerMount.get_orientation": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_SingleAxisTrackerMount_get_orientation",
+   "planted": []
+  },
+  "pvlib.pvsystem:_normalize_sam_product_names": {
+   "tests": 8,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_parse_raw_sam_df": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_pvsyst_IL": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_pvsyst_Io": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_pvsyst_Rsh": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_pvsyst_gamma": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_pvsyst_nNsVth": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:_unwrap_single_value": {
+   "tests": 1428,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:calcparams_cec": {
+   "tests": 32,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:calcparams_desoto": {
+   "tests": 65,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:calcparams_pvsyst": {
+   "tests": 56,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:calcparams_villalva": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_calcparams_villalva_returns_correct_Python_type[numeric_type_funcs1]",
+   "planted": []
+  },
+  "pvlib.pvsystem:combine_loss_factors": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_combine_loss_factors",
+   "planted": []
+  },
+  "pvlib.pvsystem:dc_ohmic_losses": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_dc_ohmic_losses",
+   "planted": []
+  },
+  "pvlib.pvsystem:dc_ohms_from_percent": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_dc_ohms_from_percent",
+   "planted": []
+  },
+  "pvlib.pvsystem:i_from_v": {
+   "tests": 53,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:max_power_point": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:pvwatts_dc": {
+   "tests": 26,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_pvwatts_dc_scalars",
+   "planted": []
+  },
+  "pvlib.pvsystem:pvwatts_losses": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_pvwatts_losses_default",
+   "planted": []
+  },
+  "pvlib.pvsystem:retrieve_sam": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:sapm": {
+   "tests": 62,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:sapm_effective_irradiance": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_sapm_effective_irradiance[test_input0-1140.0510967821876]",
+   "planted": []
+  },
+  "pvlib.pvsystem:scale_voltage_current_power": {
+   "tests": 92,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:singlediode": {
+   "tests": 46,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.pvsystem:v_from_i": {
+   "tests": 53,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.scaling:_compute_vr": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scaling.py::test_compute_vr",
+   "planted": []
+  },
+  "pvlib.scaling:_compute_wavelet": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scaling.py::test_compute_wavelet_series",
+   "planted": []
+  },
+  "pvlib.scaling:latlon_to_xy": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scaling.py::test_latlon_to_xy_single",
+   "planted": []
+  },
+  "pvlib.scaling:wvm": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_scaling.py::test_wvm_series",
+   "planted": []
+  },
+  "pvlib.shading:direct_martinez": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_shading.py::test_direct_martinez",
+   "planted": []
+  },
+  "pvlib.shading:ground_angle": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_utils.py::test_vf_row_ground_2d",
+   "planted": []
+  },
+  "pvlib.shading:masking_angle": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/bifacial/test_utils.py::test_vf_row_sky_2d",
+   "planted": []
+  },
+  "pvlib.shading:masking_angle_passias": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_shading.py::test_masking_angle_passias_series",
+   "planted": []
+  },
+  "pvlib.shading:projected_solar_zenith_angle": {
+   "tests": 52,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.shading:shaded_fraction1d": {
+   "tests": 29,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.shading:sky_diffuse_passias": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_shading.py::test_sky_diffuse_passias_series",
+   "planted": []
+  },
+  "pvlib.singlediode:_brentq_nan": {
+   "tests": 12,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:_lambertw": {
+   "tests": 39,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:_lambertw_i_from_v": {
+   "tests": 59,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:_lambertw_v_from_i": {
+   "tests": 58,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:_prepare_newton_inputs": {
+   "tests": 41,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:_shape_of_max_size": {
+   "tests": 76,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:_vmp_opt": {
+   "tests": 39,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:batzelis": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_singlediode.py::test_batzelis",
+   "planted": []
+  },
+  "pvlib.singlediode:bishop88": {
+   "tests": 114,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:bishop88_i_from_v": {
+   "tests": 68,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:bishop88_mpp": {
+   "tests": 54,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:bishop88_v_from_i": {
+   "tests": 69,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.singlediode:estimate_voc": {
+   "tests": 113,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.snow:_time_delta_in_hours": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_snow.py::test_coverage_nrel_hourly",
+   "planted": []
+  },
+  "pvlib.snow:_townsend_effective_snow": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_snow.py::test__townsend_effective_snow",
+   "planted": []
+  },
+  "pvlib.snow:coverage_nrel": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_snow.py::test_coverage_nrel_hourly",
+   "planted": []
+  },
+  "pvlib.snow:dc_loss_nrel": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_snow.py::test_dc_loss_nrel",
+   "planted": []
+  },
+  "pvlib.snow:fully_covered_nrel": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.snow:loss_townsend": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_snow.py::test_loss_townsend",
+   "planted": []
+  },
+  "pvlib.soiling:hsu": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_soiling.py::test_hsu_no_cleaning",
+   "planted": []
+  },
+  "pvlib.soiling:kimber": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:_calculate_simple_day_angle": {
+   "tests": 173,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:_datetime_to_unixtime": {
+   "tests": 196,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:_hour_angle_to_hours": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_solarposition.py::test_hour_angle",
+   "planted": []
+  },
+  "pvlib.solarposition:_local_times_from_hours_since_midnight": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:_spa_python_import": {
+   "tests": 183,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:_times_to_hours_after_local_midnight": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_bird",
+   "planted": []
+  },
+  "pvlib.solarposition:declination_cooper69": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_solarposition.py::test_analytical_azimuth",
+   "planted": []
+  },
+  "pvlib.solarposition:declination_spencer71": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_bird",
+   "planted": []
+  },
+  "pvlib.solarposition:ephemeris": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_solarposition.py::test_ephemeris_physical",
+   "planted": []
+  },
+  "pvlib.solarposition:equation_of_time_pvcdrom": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_solarposition.py::test_analytical_azimuth",
+   "planted": []
+  },
+  "pvlib.solarposition:equation_of_time_spencer71": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_bird",
+   "planted": []
+  },
+  "pvlib.solarposition:get_solarposition": {
+   "tests": 159,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:hour_angle": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_bird",
+   "planted": []
+  },
+  "pvlib.solarposition:nrel_earthsun_distance": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_get_extra_radiation_epoch_year",
+   "planted": []
+  },
+  "pvlib.solarposition:solar_azimuth_analytical": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_solarposition.py::test_analytical_azimuth",
+   "planted": []
+  },
+  "pvlib.solarposition:solar_zenith_analytical": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clearsky.py::test_bird",
+   "planted": []
+  },
+  "pvlib.solarposition:spa_python": {
+   "tests": 161,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:sun_rise_set_transit_geometric": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.solarposition:sun_rise_set_transit_spa": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:aberration_correction": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:apparent_sidereal_time": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:apparent_sun_longitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:atmospheric_refraction_correction": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:calculate_deltat": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_spa.py::NumpySpaTest::test_calculate_deltat",
+   "planted": []
+  },
+  "pvlib.spa:earthsun_distance": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_irradiance.py::test_get_extra_radiation_epoch_year",
+   "planted": []
+  },
+  "pvlib.spa:equation_of_time": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:equatorial_horizontal_parallax": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:geocentric_latitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:geocentric_longitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:geocentric_sun_declination": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:geocentric_sun_right_ascension": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:heliocentric_latitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:heliocentric_longitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:heliocentric_radius_vector": {
+   "tests": 188,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:julian_century": {
+   "tests": 188,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:julian_day": {
+   "tests": 188,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:julian_day_dt": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_spa.py::NumpySpaTest::test_julian_day_dt",
+   "planted": []
+  },
+  "pvlib.spa:julian_ephemeris_century": {
+   "tests": 188,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:julian_ephemeris_day": {
+   "tests": 188,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:julian_ephemeris_millennium": {
+   "tests": 188,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:local_hour_angle": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:mean_anomaly_moon": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:mean_anomaly_sun": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:mean_ecliptic_obliquity": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:mean_elongation": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:mean_sidereal_time": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:moon_argument_latitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:moon_ascending_longitude": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:nocompile": {
+   "tests": 1428,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:parallax_sun_right_ascension": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:solar_position": {
+   "tests": 187,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:solar_position_numpy": {
+   "tests": 187,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:sum_mult_cos_add_mult": {
+   "tests": 190,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:sun_mean_longitude": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_astronomers_azimuth": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_azimuth_angle": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_elevation_angle": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_elevation_angle_without_atmosphere": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_local_hour_angle": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_sun_declination": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:topocentric_sun_right_ascension": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_spa.py::NumpySpaTest::test_topocentric_sun_right_ascension",
+   "planted": []
+  },
+  "pvlib.spa:topocentric_zenith_angle": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:transit_sunrise_sunset": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_solarposition.py::test_sun_rise_set_transit_spa[65.0]",
+   "planted": []
+  },
+  "pvlib.spa:true_ecliptic_obliquity": {
+   "tests": 171,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:uterm": {
+   "tests": 164,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:xterm": {
+   "tests": 164,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spa:yterm": {
+   "tests": 163,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.spectrum.irradiance:average_photon_energy": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_irradiance.py::test_average_photon_energy_series",
+   "planted": []
+  },
+  "pvlib.spectrum.irradiance:get_reference_spectra": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_irradiance.py::test_get_reference_spectra_am15g",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:calc_spectral_mismatch_field": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_calc_spectral_mismatch_field",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:spectral_factor_caballero": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_spectral_factor_caballero[asi-expected0]",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:spectral_factor_firstsolar": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_spectral_factor_firstsolar[cdte-expect0]",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:spectral_factor_jrc": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_spectral_factor_jrc[multisi-expected0]",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:spectral_factor_polo": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_spectral_factor_polo[cdte-expected0]",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:spectral_factor_pvspec": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_spectral_factor_pvspec[asi-expected0]",
+   "planted": []
+  },
+  "pvlib.spectrum.mismatch:spectral_factor_sapm": {
+   "tests": 17,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_mismatch.py::test_spectral_factor_sapm[1.5-1.00028714375]",
+   "planted": []
+  },
+  "pvlib.spectrum.response:get_example_spectral_response": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_response.py::test_get_example_spectral_response",
+   "planted": []
+  },
+  "pvlib.spectrum.response:qe_to_sr": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_response.py::test_qe_to_sr",
+   "planted": []
+  },
+  "pvlib.spectrum.response:sr_to_qe": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_response.py::test_sr_to_qe",
+   "planted": []
+  },
+  "pvlib.spectrum.spectrl2:_spectrl2_transmittances": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_spectrl2.py::test_spectrl2",
+   "planted": []
+  },
+  "pvlib.spectrum.spectrl2:spectrl2": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_spectrl2.py::test_spectrl2",
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.__call__": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_glm_simulations",
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.__init__": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.__repr__": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.get_generic_linear": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.to_faiman": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_glm_conversions",
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.to_noct_sam": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_glm_conversions",
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.to_pvsyst": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_glm_conversions",
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.to_sapm": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_glm_conversions",
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.use_faiman": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.use_noct_sam": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.use_pvsyst": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:GenericLinearModel.use_sapm": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:_adj_for_mounting_standoff": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_noct_celltemp",
+   "planted": []
+  },
+  "pvlib.temperature:_fuentes_hconv": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_fuentes_celltemp",
+   "planted": []
+  },
+  "pvlib.temperature:_hydraulic_diameter": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_fuentes_celltemp",
+   "planted": []
+  },
+  "pvlib.temperature:_temperature_model_params": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_Array__infer_temperature_model_params",
+   "planted": []
+  },
+  "pvlib.temperature:faiman": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_faiman_default",
+   "planted": []
+  },
+  "pvlib.temperature:faiman_rad": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_faiman_rad_no_ir",
+   "planted": []
+  },
+  "pvlib.temperature:fuentes": {
+   "tests": 11,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_fuentes_celltemp",
+   "planted": []
+  },
+  "pvlib.temperature:generic_linear": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_glm_simulations",
+   "planted": []
+  },
+  "pvlib.temperature:noct_sam": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_PVSystem_noct_celltemp",
+   "planted": []
+  },
+  "pvlib.temperature:prilliman": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_prilliman",
+   "planted": []
+  },
+  "pvlib.temperature:pvsyst_cell": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_pvsyst_cell_default",
+   "planted": []
+  },
+  "pvlib.temperature:ross": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_temperature.py::test_ross",
+   "planted": []
+  },
+  "pvlib.temperature:sapm_cell": {
+   "tests": 94,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:sapm_cell_from_module": {
+   "tests": 96,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.temperature:sapm_module": {
+   "tests": 95,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_array_out": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_irradiance.py::test_get_extra_radiation[asce-testval5-expected5]",
+   "planted": []
+  },
+  "pvlib.tools:_build_args": {
+   "tests": 104,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_build_kwargs": {
+   "tests": 156,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_datetimelike_scalar_to_datetimeindex": {
+   "tests": 10,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_datetimelike_scalar_to_doy": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_degrees_to_index": {
+   "tests": 46,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_doy_to_datetimeindex": {
+   "tests": 5,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_file_context_manager": {
+   "tests": 7,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_first_order_centered_difference": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/ivtools/sdm/test_pvsyst.py::test_pvsyst_temperature_coeff",
+   "planted": []
+  },
+  "pvlib.tools:_format_wkt_point": {
+   "tests": 10,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_get_sample_intervals": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_golden_sect_DataFrame": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_tools.py::test__golden_sect_DataFrame[params0-0.0-1.0-0.5-_obj_test_golden_sect]",
+   "planted": []
+  },
+  "pvlib.tools:_pandas_infer_freq_BaseOffset_transition_handler": {
+   "tests": 28,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_pandas_to_doy": {
+   "tests": 156,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_pandas_to_utc": {
+   "tests": 172,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:_scalar_out": {
+   "tests": 22,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_spectrl2.py::test_spectrl2",
+   "planted": []
+  },
+  "pvlib.tools:acosd": {
+   "tests": 58,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:atand": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_shading.py::test_shaded_fraction1d",
+   "planted": []
+  },
+  "pvlib.tools:cosd": {
+   "tests": 368,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:datetime_to_djd": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_tools.py::test_datetime_to_djd",
+   "planted": []
+  },
+  "pvlib.tools:djd_to_datetime": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:get_pandas_index": {
+   "tests": 104,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:localize_to_utc": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:normalize_max2one": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/spectrum/test_response.py::test_sr_to_qe",
+   "planted": []
+  },
+  "pvlib.tools:sind": {
+   "tests": 290,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tools:tand": {
+   "tests": 54,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tracking:_calc_beta_c": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_tracking.py::test_calc_axis_tilt",
+   "planted": []
+  },
+  "pvlib.tracking:_calc_tracker_norm": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tracking:_unit_normal": {
+   "tests": 52,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tracking:calc_axis_tilt": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_tracking.py::test_calc_axis_tilt",
+   "planted": []
+  },
+  "pvlib.tracking:calc_cross_axis_tilt": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_tracking.py::test_calc_axis_tilt",
+   "planted": []
+  },
+  "pvlib.tracking:calc_surface_orientation": {
+   "tests": 51,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pvlib.tracking:singleaxis": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pvsystem.py::test_SingleAxisTrackerMount_get_orientation",
+   "planted": []
+  },
+  "pvlib.transformer:simple_efficiency": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_transformer.py::test_simple_efficiency",
+   "planted": []
+  }
+ },
+ "no_test_runs": [
+  "pvlib.bifacial.pvfactors:pvfactors_timeseries",
+  "pvlib.iotools.acis:_get_acis",
+  "pvlib.iotools.acis:get_acis_available_stations",
+  "pvlib.iotools.acis:get_acis_mpe",
+  "pvlib.iotools.acis:get_acis_nrcc",
+  "pvlib.iotools.acis:get_acis_prism",
+  "pvlib.iotools.acis:get_acis_station_data",
+  "pvlib.iotools.bsrn:_empty_dataframe_from_logical_records",
+  "pvlib.iotools.bsrn:_parse_bsrn",
+  "pvlib.iotools.bsrn:get_bsrn",
+  "pvlib.iotools.bsrn:read_bsrn",
+  "pvlib.iotools.crn:read_crn",
+  "pvlib.iotools.era5:_j_to_w",
+  "pvlib.iotools.era5:_k_to_c",
+  "pvlib.iotools.era5:_m_to_cm",
+  "pvlib.iotools.era5:_same",
+  "pvlib.iotools.era5:get_era5",
+  "pvlib.iotools.merra2:_k_to_c",
+  "pvlib.iotools.merra2:get_merra2",
+  "pvlib.iotools.meteonorm:_get_meteonorm",
+  "pvlib.iotools.meteonorm:_parse_meteonorm",
+  "pvlib.iotools.meteonorm:get_meteonorm_forecast_basic",
+  "pvlib.iotools.meteonorm:get_meteonorm_forecast_precision",
+  "pvlib.iotools.meteonorm:get_meteonorm_observation_realtime",
+  "pvlib.iotools.meteonorm:get_meteonorm_observation_training",
+  "pvlib.iotools.meteonorm:get_meteonorm_tmy",
+  "pvlib.iotools.midc:_format_index",
+  "pvlib.iotools.midc:_format_index_raw",
+  "pvlib.iotools.midc:read_midc",
+  "pvlib.iotools.midc:read_midc_raw_data_from_nrel",
+  "pvlib.iotools.nasa_power:get_nasa_power",
+  "pvlib.iotools.panond:_element_type",
+  "pvlib.iotools.panond:_num_type",
+  "pvlib.iotools.panond:_parse_panond",
+  "pvlib.iotools.panond:read_panond",
+  "pvlib.iotools.psm4:get_nsrdb_psm4_aggregated",
+  "pvlib.iotools.psm4:get_nsrdb_psm4_conus",
+  "pvlib.iotools.psm4:get_nsrdb_psm4_full_disc",
+  "pvlib.iotools.psm4:get_nsrdb_psm4_polar",
+  "pvlib.iotools.psm4:get_nsrdb_psm4_polar_tmy",
+  "pvlib.iotools.psm4:get_nsrdb_psm4_tmy",
+  "pvlib.iotools.psm4:read_nsrdb_psm4",
+  "pvlib.iotools.pvgis:_coerce_and_roll_tmy",
+  "pvlib.iotools.pvgis:_parse_pvgis_hourly_csv",
+  "pvlib.iotools.pvgis:_parse_pvgis_hourly_json",
+  "pvlib.iotools.pvgis:_parse_pvgis_tmy_csv",
+  "pvlib.iotools.pvgis:_parse_pvgis_tmy_json",
+  "pvlib.iotools.pvgis:get_pvgis_horizon",
+  "pvlib.iotools.pvgis:get_pvgis_hourly",
+  "pvlib.iotools.pvgis:get_pvgis_tmy",
+  "pvlib.iotools.pvgis:read_pvgis_hourly",
+  "pvlib.iotools.pvgis:read_pvgis_tmy",
+  "pvlib.iotools.sodapro:get_cams",
+  "pvlib.iotools.sodapro:read_cams",
+  "pvlib.iotools.solaranywhere:get_solaranywhere",
+  "pvlib.iotools.solaranywhere:read_solaranywhere",
+  "pvlib.iotools.solargis:get_solargis",
+  "pvlib.iotools.solcast:_get_solcast",
+  "pvlib.iotools.solcast:_parse_period_end",
+  "pvlib.iotools.solcast:_solcast2pvlib",
+  "pvlib.iotools.solcast:get_solcast_forecast",
+  "pvlib.iotools.solcast:get_solcast_historic",
+  "pvlib.iotools.solcast:get_solcast_live",
+  "pvlib.iotools.solcast:get_solcast_tmy",
+  "pvlib.iotools.solrad:get_solrad",
+  "pvlib.iotools.solrad:read_solrad",
+  "pvlib.iotools.srml:_format_index",
+  "pvlib.iotools.srml:_map_columns",
+  "pvlib.iotools.srml:get_srml",
+  "pvlib.iotools.srml:read_srml",
+  "pvlib.iotools.surfrad:_format_index",
+  "pvlib.iotools.surfrad:get_surfrad",
+  "pvlib.iotools.surfrad:read_surfrad",
+  "pvlib.ivtools.sdm.cec:fit_cec_sam",
+  "pvlib.location:Location.get_sun_rise_set_transit",
+  "pvlib.modelchain:ModelChain._prep_inputs_tracking",
+  "pvlib.pvsystem:PVSystem._infer_cell_type",
+  "pvlib.singlediode:_pwr_optfcn",
+  "pvlib.solarposition:_ephem_convert_to_seconds_and_microseconds",
+  "pvlib.solarposition:_ephem_setup",
+  "pvlib.solarposition:_ephem_to_timezone",
+  "pvlib.solarposition:calc_time",
+  "pvlib.solarposition:pyephem",
+  "pvlib.solarposition:pyephem_earthsun_distance",
+  "pvlib.solarposition:spa_c",
+  "pvlib.solarposition:sun_rise_set_transit_ephem",
+  "pvlib.spa:solar_position_numba",
+  "pvlib.spa_c_files.spa_py_example:spa_calc_example",
+  "pvlib.tools:asind"
+ ],
+ "compiled_not_checked": [],
+ "out_of_time": [
+  "pvlib.atmosphere:alt2pres",
+  "pvlib.atmosphere:get_absolute_airmass",
+  "pvlib.atmosphere:get_relative_airmass",
+  "pvlib.bifacial.ants2d:_ants2d_singleside",
+  "pvlib.bifacial.ants2d:_apply_sky_diffuse_model",
+  "pvlib.bifacial.ants2d:_shaded_fraction",
+  "pvlib.bifacial.ants2d:get_irradiance",
+  "pvlib.bifacial.utils:_angle",
+  "pvlib.bifacial.utils:_dist",
+  "pvlib.bifacial.utils:_obstructed_string_lengths",
+  "pvlib.bifacial.utils:_unshaded_ground_fraction",
+  "pvlib.bifacial.utils:_vf_poly",
+  "pvlib.bifacial.utils:vf_ground_sky_2d_integ",
+  "pvlib.bifacial.utils:vf_row_ground_2d_integ",
+  "pvlib.bifacial.utils:vf_row_sky_2d",
+  "pvlib.bifacial.utils:vf_row_sky_2d_integ",
+  "pvlib.clearsky:ineichen",
+  "pvlib.iam:sapm",
+  "pvlib.inverter:_sandia_eff",
+  "pvlib.inverter:_sandia_limits",
+  "pvlib.inverter:adr",
+  "pvlib.inverter:sandia",
+  "pvlib.inverter:sandia_multi",
+  "pvlib.iotools.tmy:_parsemeta_tmy2",
+  "pvlib.iotools.tmy:_read_tmy2",
+  "pvlib.iotools.tmy:read_tmy2",
+  "pvlib.irradiance:_delta_kt_prime_dirint",
+  "pvlib.irradiance:_dirint_coeffs",
+  "pvlib.irradiance:_dirint_from_dni_ktprime",
+  "pvlib.irradiance:_disc_kn",
+  "pvlib.irradiance:_get_dirint_coeffs",
+  "pvlib.irradiance:_get_perez_coefficients",
+  "pvlib.irradiance:_gti_dirint_gte_90",
+  "pvlib.irradiance:_gti_dirint_gte_90_kt_prime",
+  "pvlib.irradiance:_gti_dirint_lt_90",
+  "pvlib.irradiance:_kt_kt_prime_factor",
+  "pvlib.irradiance:_temp_dew_dirint",
+  "pvlib.irradiance:aoi",
+  "pvlib.irradiance:aoi_projection",
+  "pvlib.irradiance:clearness_index",
+  "pvlib.irradiance:clearness_index_zenith_independent",
+  "pvlib.irradiance:dirindex",
+  "pvlib.irradiance:dirint",
+  "pvlib.irradiance:disc",
+  "pvlib.irradiance:get_extra_radiation",
+  "pvlib.irradiance:get_ground_diffuse",
+  "pvlib.irradiance:get_sky_diffuse",
+  "pvlib.irradiance:get_total_irradiance",
+  "pvlib.irradiance:gti_dirint",
+  "pvlib.irradiance:haydavies",
+  "pvlib.irradiance:perez",
+  "pvlib.irradiance:poa_components",
+  "pvlib.ivtools.sde:_cocontent",
+  "pvlib.ivtools.sde:_cocontent_regress",
+  "pvlib.ivtools.sde:_fit_sandia_cocontent",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_calc_theta_phi_exact",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_check_converge",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_extract_sdm_params",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_initial_iv_params",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_update_io",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_update_iv_params",
+  "pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia:_update_rsh_fixed_pt",
+  "pvlib.ivtools.sdm.desoto:_fit_desoto_sandia_diode",
+  "pvlib.ivtools.sdm.desoto:fit_desoto_sandia",
+  "pvlib.ivtools.sdm.pvsyst:_fit_pvsyst_sandia_gamma",
+  "pvlib.ivtools.sdm.pvsyst:fit_pvsyst_sandia",
+  "pvlib.ivtools.sdm.villalva:_villalva_params_at_rs",
+  "pvlib.ivtools.sdm.villalva:fit_villalva",
+  "pvlib.ivtools.utils:_lambertw_pvlib",
+  "pvlib.ivtools.utils:_log_lambertw",
+  "pvlib.ivtools.utils:_numdiff",
+  "pvlib.ivtools.utils:_schumaker_qspline",
+  "pvlib.ivtools.utils:rectify_iv_curve",
+  "pvlib.location:Location.get_airmass",
+  "pvlib.location:Location.get_clearsky",
+  "pvlib.location:Location.get_solarposition",
+  "pvlib.modelchain:_irrad_for_celltemp",
+  "pvlib.modelchain:_to_tuple",
+  "pvlib.modelchain:_tuple_from_dfs",
+  "pvlib.pvsystem:Array.get_aoi",
+  "pvlib.pvsystem:Array.get_cell_temperature",
+  "pvlib.pvsystem:Array.get_iam",
+  "pvlib.pvsystem:Array.get_irradiance",
+  "pvlib.pvsystem:FixedMount.get_orientation",
+  "pvlib.pvsystem:PVSystem._validate_per_array",
+  "pvlib.pvsystem:PVSystem.calcparams_cec",
+  "pvlib.pvsystem:PVSystem.get_ac",
+  "pvlib.pvsystem:PVSystem.get_aoi",
+  "pvlib.pvsystem:PVSystem.get_cell_temperature",
+  "pvlib.pvsystem:PVSystem.get_iam",
+  "pvlib.pvsystem:PVSystem.get_irradiance",
+  "pvlib.pvsystem:PVSystem.sapm",
+  "pvlib.pvsystem:PVSystem.scale_voltage_current_power",
+  "pvlib.pvsystem:PVSystem.singlediode",
+  "pvlib.pvsystem:_parse_raw_sam_df",
+  "pvlib.pvsystem:_pvsyst_IL",
+  "pvlib.pvsystem:_pvsyst_Io",
+  "pvlib.pvsystem:_pvsyst_Rsh",
+  "pvlib.pvsystem:_pvsyst_gamma",
+  "pvlib.pvsystem:_pvsyst_nNsVth",
+  "pvlib.pvsystem:calcparams_cec",
+  "pvlib.pvsystem:calcparams_desoto",
+  "pvlib.pvsystem:calcparams_pvsyst",
+  "pvlib.pvsystem:i_from_v",
+  "pvlib.pvsystem:max_power_point",
+  "pvlib.pvsystem:retrieve_sam",
+  "pvlib.pvsystem:sapm",
+  "pvlib.pvsystem:scale_voltage_current_power",
+  "pvlib.pvsystem:singlediode",
+  "pvlib.pvsystem:v_from_i",
+  "pvlib.shading:projected_solar_zenith_angle",
+  "pvlib.shading:shaded_fraction1d",
+  "pvlib.singlediode:_lambertw",
+  "pvlib.singlediode:_lambertw_i_from_v",
+  "pvlib.singlediode:_lambertw_v_from_i",
+  "pvlib.singlediode:_prepare_newton_inputs",
+  "pvlib.singlediode:_vmp_opt",
+  "pvlib.singlediode:bishop88",
+  "pvlib.singlediode:bishop88_i_from_v",
+  "pvlib.singlediode:bishop88_mpp",
+  "pvlib.singlediode:bishop88_v_from_i",
+  "pvlib.singlediode:estimate_voc",
+  "pvlib.soiling:kimber",
+  "pvlib.solarposition:_calculate_simple_day_angle",
+  "pvlib.solarposition:_datetime_to_unixtime",
+  "pvlib.solarposition:get_solarposition",
+  "pvlib.solarposition:spa_python",
+  "pvlib.spa:aberration_correction",
+  "pvlib.spa:apparent_sidereal_time",
+  "pvlib.spa:apparent_sun_longitude",
+  "pvlib.spa:atmospheric_refraction_correction",
+  "pvlib.spa:equation_of_time",
+  "pvlib.spa:equatorial_horizontal_parallax",
+  "pvlib.spa:geocentric_latitude",
+  "pvlib.spa:geocentric_longitude",
+  "pvlib.spa:geocentric_sun_declination",
+  "pvlib.spa:geocentric_sun_right_ascension",
+  "pvlib.spa:heliocentric_latitude",
+  "pvlib.spa:heliocentric_longitude",
+  "pvlib.spa:heliocentric_radius_vector",
+  "pvlib.spa:julian_century",
+  "pvlib.spa:julian_day",
+  "pvlib.spa:julian_ephemeris_century",
+  "pvlib.spa:julian_ephemeris_day",
+  "pvlib.spa:julian_ephemeris_millennium",
+  "pvlib.spa:local_hour_angle",
+  "pvlib.spa:mean_anomaly_moon",
+  "pvlib.spa:mean_anomaly_sun",
+  "pvlib.spa:mean_ecliptic_obliquity",
+  "pvlib.spa:mean_elongation",
+  "pvlib.spa:mean_sidereal_time",
+  "pvlib.spa:moon_argument_latitude",
+  "pvlib.spa:moon_ascending_longitude",
+  "pvlib.spa:parallax_sun_right_ascension",
+  "pvlib.spa:solar_position",
+  "pvlib.spa:solar_position_numpy",
+  "pvlib.spa:sum_mult_cos_add_mult",
+  "pvlib.spa:sun_mean_longitude",
+  "pvlib.spa:topocentric_astronomers_azimuth",
+  "pvlib.spa:topocentric_azimuth_angle",
+  "pvlib.spa:topocentric_elevation_angle",
+  "pvlib.spa:topocentric_elevation_angle_without_atmosphere",
+  "pvlib.spa:topocentric_local_hour_angle",
+  "pvlib.spa:topocentric_sun_declination",
+  "pvlib.spa:topocentric_zenith_angle",
+  "pvlib.spa:true_ecliptic_obliquity",
+  "pvlib.spa:uterm",
+  "pvlib.spa:xterm",
+  "pvlib.spa:yterm",
+  "pvlib.temperature:sapm_cell",
+  "pvlib.temperature:sapm_cell_from_module",
+  "pvlib.temperature:sapm_module",
+  "pvlib.tools:_build_args",
+  "pvlib.tools:_build_kwargs",
+  "pvlib.tools:_get_sample_intervals",
+  "pvlib.tools:acosd",
+  "pvlib.tools:cosd",
+  "pvlib.tools:sind",
+  "pvlib.tools:tand",
+  "pvlib.tracking:_unit_normal",
+  "pvlib.tracking:calc_surface_orientation"
+ ]
+}

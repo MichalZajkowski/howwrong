@@ -1,11 +1,12 @@
 """Choose the functions and plant one silent, material mistake in each. Seeded, automatic, no hand picking."""
-import ast, importlib, json, math, random, re, sys, warnings
+import ast, importlib, json, math, random, re, sys, sysconfig, warnings
+from pathlib import Path
 import numpy as np
-sys.path.insert(0, "/home/user/work/howwrong/src")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from howwrong import faults, source
 from howwrong.numbers import difference, sample
 warnings.filterwarnings("ignore")
-R = "/tmp/real/venv/lib/python3.12/site-packages"
+R = sysconfig.get_paths()["purelib"]
 ROOT = {"thermofeel": f"{R}/thermofeel", "HydroErr": f"{R}/HydroErr", "pvlib": f"{R}/pvlib", "skbio": f"{R}/skbio"}
 FIELD = {"thermofeel": "heat and health", "HydroErr": "hydrology", "pvlib": "solar energy", "skbio": "ecology"}
 MODULES = {

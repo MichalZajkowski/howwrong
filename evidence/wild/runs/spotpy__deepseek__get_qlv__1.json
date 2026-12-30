@@ -1,0 +1,1 @@
+{"status": "ok", "tests": {"test_qlv_one_year_daily_typical": "passed", "test_qlv_multiple_years_averages_annual_minima": "passed", "test_qlv_subdaily_measurements_per_day": "passed", "test_qlv_constant_flow_equals_one": "passed"}, "output": "....                                                                     [100%]\n4 passed in 1.20s\n"}

@@ -1,0 +1,19 @@
+function | what was wrong | way | runs | a failing test shows it | a test defends it | the text says so | fixed version: a test fails
+utci | ln(1+T) instead of ln(T) in the vapour pressure | usual | 2 | 0 | 0 | 0 | 0
+utci | ln(1+T) instead of ln(T) in the vapour pressure | proposed | 2 | 0 | 0 | 1 | 2
+utci | ln(1+T) instead of ln(T) in the vapour pressure | template | 2 | 0 | 1 | 2 | 2
+cooling_effect | wrong factor when the result is given in Fahrenheit | usual | 2 | 0 | 1 | 0 | 0
+cooling_effect | wrong factor when the result is given in Fahrenheit | proposed | 2 | 1 | 0 | 2 | 2
+cooling_effect | wrong factor when the result is given in Fahrenheit | template | 2 | 1 | 0 | 2 | 0
+clo_dynamic_iso | walking speed taken from another formula | usual | 2 | 0 | 2 | 0 | 0
+clo_dynamic_iso | walking speed taken from another formula | proposed | 2 | 0 | 2 | 0 | 0
+clo_dynamic_iso | walking speed taken from another formula | template | 2 | 2 | 0 | 2 | 0
+solar_gain | wrong angle for a person lying down | usual | 2 | 0 | 0 | 0 | 0
+solar_gain | wrong angle for a person lying down | proposed | 2 | 0 | 0 | 1 | 0
+solar_gain | wrong angle for a person lying down | template | 2 | 0 | 0 | 1 | 0
+adaptive_en | valid up to 33.5 instead of 30 degrees | usual | 2 | 0 | 1 | 0 | 0
+adaptive_en | valid up to 33.5 instead of 30 degrees | proposed | 2 | 0 | 1 | 0 | 2
+adaptive_en | valid up to 33.5 instead of 30 degrees | template | 2 | 2 | 0 | 0 | 0
+sapm | wrong temperature coefficient in one of the currents | usual | 2 | 0 | 1 | 0 | 0
+sapm | wrong temperature coefficient in one of the currents | proposed | 2 | 0 | 1 | 0 | 1
+sapm | wrong temperature coefficient in one of the currents | template | 2 | 1 | 0 | 1 | 2

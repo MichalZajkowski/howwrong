@@ -30,9 +30,10 @@ def jobs():
                     yield ask.block(first), item, ("wrong", "right")
                 for way in ("usual", "proposed"):
                     for v in ("wrong", "right"):
-                        final = answer(f"{base}{way}_{v}_2")
-                        if final:
-                            yield ask.block(final), item, ("wrong", "right") if v == "wrong" else ("right",)
+                        for turn in "23":  # 3 is the extra round of third.py
+                            final = answer(f"{base}{way}_{v}_{turn}")
+                            if final:
+                                yield ask.block(final), item, ("wrong", "right") if v == "wrong" else ("right",)
 
 
 def main(workers=4, limit=100):

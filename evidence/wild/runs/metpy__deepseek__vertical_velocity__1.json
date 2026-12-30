@@ -1,0 +1,1 @@
+{"status": "ok", "tests": {"test_vertical_velocity_dry_typical": "passed", "test_vertical_velocity_positive_omega_gives_descent": "passed", "test_vertical_velocity_with_virtual_temperature_correction": "passed", "test_vertical_velocity_zero_omega_is_zero": "passed"}, "output": "....                                                                     [100%]\n4 passed in 2.73s\n"}

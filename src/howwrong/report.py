@@ -72,6 +72,7 @@ def summary(check: Check, repeats: dict[str, dict[str, list[str]]]) -> dict:
         "functions": functions,
         "no_test_runs": sorted(check.untested),
         "compiled_not_checked": sorted(check.compiled),
+        "result_could_not_be_changed": check.unchanged,
         "out_of_time": check.unchecked,
     }
 
@@ -138,6 +139,8 @@ def markdown(data: dict) -> str:
         notes.append(f"The time limit was reached before {len(data['out_of_time'])} functions: {_list(data['out_of_time'], package)}.")
     if data["compiled_not_checked"]:
         notes.append(f"{len(data['compiled_not_checked'])} functions are compiled with numba or similar and were not checked.")
+    if data["result_could_not_be_changed"]:
+        notes.append(f"Results that howwrong could not multiply, so nothing is known about them: {_list(data['result_could_not_be_changed'], package)}.")
     if data["test_files_not_loaded"]:
         files = data["test_files_not_loaded"]
         notes.append(f"{len(files)} test files could not be loaded: {', '.join(f'`{f}`' for f in files[:5])}.")

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this software or its data, please cite it as below.
+title: "howwrong: how wrong could your results be before a test notices?"
+type: software
+authors:
+  - family-names: Zajkowski
+    given-names: Michał
+version: 0.1.0
+date-released: "2026-12-30"
+license: Apache-2.0
+repository-code: "https://github.com/OWNER/howwrong"
+keywords:
+  - testing
+  - research software
+  - scientific computing
+  - AI coding agents

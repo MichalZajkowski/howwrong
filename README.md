@@ -1,5 +1,7 @@
 # howwrong
 
+[![tests](https://github.com/OWNER/howwrong/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/howwrong/actions/workflows/test.yml)
+
 **How wrong could your results be before a test notices?**
 
 Tests of research software often run a function without checking its result. Tests written by an AI tool after reading the code can do worse: they repeat the code's formula, so a mistake in the formula appears in both and the test passes. Coverage does not show either problem.
@@ -81,7 +83,7 @@ The page appears in the summary of the job. Nothing leaves your runner.
 
 | Part | Meaning |
 |---|---|
-| Smallest error noticed | The result was multiplied by 1.001, 1.01, 1.1 or 2 while the tests ran. Real numbers in floats, arrays, tables and containers are changed; counts, flags and text are not. |
+| Smallest error noticed | The result was multiplied by 1.001, 1.01, 1.1 or 2 while the tests ran. Real numbers in floats, arrays, tables, containers and results with named fields are changed; counts, flags and text are not. |
 | Planted mistakes | One change in one formula at a time. "Changed a result and no test noticed" is the line to act on. |
 | Tests with the code's own formula | Found by comparing expressions. Names, order of terms and helper variables do not matter. |
 | 25% rule in `compare` | A single failing test is usually a mistake in the test. When a quarter or more of the tests written from the description fail, a person should look at the code. |
@@ -90,12 +92,30 @@ The page appears in the summary of the job. Nothing leaves your runner.
 
 - It shows what the tests would miss. It does not show that the code is right.
 - A result is only made larger, not smaller, so a test that checks only an upper limit looks better than it is.
-- Functions compiled with numba and code outside Python are listed, not checked.
+- Functions compiled with numba or JAX are listed, not checked. Code outside Python is not looked at.
 - Tests that need the network, or that give another answer each time, are left out and listed.
+- A helper that only feeds a solver can be listed although a larger value there changes nothing. Helpers come last on the page.
+
+## What we know so far
+
+| Question | Answer | Data |
+|---|---|---|
+| Does the instruction change what an AI agent hands over? | In 36 functions with one planted mistake each, a failing test showed the mistake in 90% of the runs instead of 8%. The instruction did this on its own: tests written before the model had seen the code or the check already showed the mistake in 91%. On right code a test failed for no good reason in 15% instead of 1%. Six mistakes that had really been published stayed hidden in 11 of 12 runs, because the descriptions do not say what is right. With the one-page template filled in, a test showed them in 6 of 12. | [`evidence/pilot2`](evidence/pilot2) |
+| What would the tests of released packages miss? | SURVEY | [`evidence/released`](evidence/released) |
+| Does published code do what its description says? | In 22 of 135 functions the newest release does something else. | [`evidence/wild`](evidence/wild) |
+| Do projects tell agents where expected values should come from? | 4 of 168 packages do. | [`evidence/audit`](evidence/audit) |
+
+## Try it with your group
+
+Three research groups will try the instruction, the check and the template on their own pull requests between mid-May and the end of July 2027, if the project is funded. [`PILOT.md`](PILOT.md) is the draft protocol: what a group does, what is recorded, what counts as success. If that could be you, open an issue.
 
 ## Related work
 
-The idea of making a scientific result slightly wrong and asking which tests notice goes back to the mutation sensitivity testing of Daniel Hook and Diane Kelly. General mutation testing tools for Python, such as [mutmut](https://pypi.org/project/mutmut/) and [cosmic-ray](https://pypi.org/project/cosmic-ray/), change code and report which changes survive. `howwrong` answers a narrower question that matters for numerical results: how large an error can pass, within a time limit, on one page.
+The idea of making a scientific result slightly wrong and asking which tests notice goes back to the mutation sensitivity testing of Daniel Hook and Diane Kelly ([2009](https://doi.org/10.1109/MCSE.2009.200)).
+
+General mutation testing tools for Python, such as [mutmut](https://pypi.org/project/mutmut/) and [cosmic-ray](https://pypi.org/project/cosmic-ray/), change code and report which changes survive. `howwrong` answers a narrower question that matters for numerical results: how large an error can pass, within a time limit, on one page. The two answers can differ. On the example above, mutmut 3.10.0 reports that the tests notice 15 of 18 changes, which sounds good. The same tests let `vapour_pressure` return twice the right value.
+
+[Second Witness](https://github.com/KarimHassan/second-witness) lets an AI model write tests from the description alone and lists where the code disagrees. If you look for mistakes in code you already have, try it, and read its author's own trial first: an AI review of the code found far more real mistakes. `howwrong` needs no model for its check, and it looks at the tests you keep: what they would miss, today and after later changes.
 
 ## Licence
 

@@ -1,12 +1,12 @@
 """Everything the pilot needs to show code to a model and to run what it writes."""
 import ast, json, os, re, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
-sys.path.insert(0, "/home/user/work/howwrong/src")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from howwrong import docs, faults, report, runner, source
 from howwrong.cli import _repeats
 from choose import ROOT
-HERE = Path("/home/user/work/pilot2")
-PY = "/tmp/real/venv/bin/python"
+HERE = Path(__file__).resolve().parent
+PY = sys.executable
 PLANFILE = HERE / os.environ.get("PLANFILE", "plan.json")
 PLAN = {p["name"]: p for p in json.load(open(PLANFILE))} if PLANFILE.exists() else {}
 UNSAFE = re.compile(r"\b(subprocess|socket|shutil|os\.system|os\.remove|os\.unlink|rmtree|requests|urllib|httpx|eval\(|exec\(|__import__|open\()")
@@ -39,6 +39,8 @@ def tree(item, version):
             changed = wrong_source(item)
             file.unlink()
             file.write_text(changed, encoding="utf-8")
+        for libs in root.parent.glob("*.libs"):  # compiled parts look for their libraries next to the package
+            os.symlink(libs, part / libs.name)
         top.parent.mkdir(exist_ok=True)
         os.rename(part, top)
     return top
@@ -115,7 +117,7 @@ def run(text, item, version, folder=None, tb="short"):
         plan = Path(box, "plan.json")
         plan.write_text(json.dumps({"modules": {}, "watch": [], "out": f"{box}/out.json"}))
         env = {k: v for k, v in os.environ.items() if not k.startswith(("PYTHON", "PYTEST"))}
-        env.update(PYTHONPATH=f"{top}:/home/user/work/howwrong/src", HOWWRONG_PLAN=str(plan), OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", NUMBA_CACHE_DIR="/tmp/p2-numba", PYTHONHASHSEED="0")
+        env.update(PYTHONPATH=f"{top}{os.pathsep}{HERE.parents[1] / 'src'}", HOWWRONG_PLAN=str(plan), OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", NUMBA_CACHE_DIR="/tmp/p2-numba", PYTHONHASHSEED="0")
         command = [PY, "-m", "pytest", "-q", f"--tb={tb}", "--no-header", "-p", "howwrong.plugin", "-p", "no:cacheprovider", "-p", "no:xdist", "-p", "no:cov", "--timeout=20", "test_target.py"]
         try:
             done = subprocess.run(command, cwd=box, env=env, capture_output=True, text=True, timeout=90)
@@ -125,7 +127,7 @@ def run(text, item, version, folder=None, tb="short"):
         data = json.loads(out.read_text()) if out.exists() else {"tests": {}, "failures": []}
         tests = {k.split("::", 1)[1]: v["outcome"] for k, v in data["tests"].items()}
         broken = [f for f in data["failures"] if f["when"] == "collect"]
-        text_out = re.sub(r"/tmp/p2-\w+/|/home/user/work/pilot2/trees/\w+/|/tmp/real/venv/lib/python3.12/site-packages/", "", done.stdout)
+        text_out = re.sub(r"\S*/p2-\w+/|\S*/trees/\w+/|\S*/site-packages/", "", done.stdout)
         return {"tests": tests, "output": text_out, "status": "not loaded" if broken else "ok"}
 
 

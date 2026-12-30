@@ -1,0 +1,2001 @@
+{
+ "package": "pythermalcomfort",
+ "tests_passing": 1012,
+ "tests_failing_before_any_change": [],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 721.5,
+ "runs": 398,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 137,
+ "functions_that_may_be_10_percent_wrong": 12,
+ "planted": {
+  "noticed": 0,
+  "crashed": 0,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {
+  "tests/test_adaptive_ashrae.py::test_ip_temperature_rounding_preserves_acceptability": {
+   "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae": [
+    "sum(+mul(v,v),+v)"
+   ]
+  },
+  "tests/test_adaptive_ashrae.py::test_round_output_never_changes_acceptability": {
+   "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae": [
+    "sum(+mul(v,v),+v)"
+   ]
+  },
+  "tests/test_jos3.py::test_fixed_hc": {
+   "pythermalcomfort.jos3_functions.thermoregulation:fixed_hc": [
+    "max(3,mul(8.600001,pow(v,0.53)))",
+    "mul(8.600001,pow(v,0.53))"
+   ]
+  },
+  "tests/test_jos3.py::test_operative_temp": {
+   "pythermalcomfort.jos3_functions.thermoregulation:operative_temp": [
+    "div(sum(+mul(v,v),+mul(v,v)),sum(+v,+v))",
+    "sum(+mul(v,v),+mul(v,v))"
+   ]
+  },
+  "tests/test_jos3.py::test_resp_heat_loss": {
+   "pythermalcomfort.jos3_functions.thermoregulation:resp_heat_loss": [
+    "mul(0.0014,sum(+34,-v),v)",
+    "mul(0.0173,sum(+5.87,-v),v)"
+   ]
+  },
+  "tests/test_sports_heat_stress_risk.py::test_risk_thresholds_match_public_phs_solver": {
+   "pythermalcomfort.models.sports_heat_stress_risk:_calc_risk_single_value": [
+    "sum(+mul(45,div(v,v)),-850)",
+    "mul(45,div(v,v))"
+   ]
+  },
+  "tests/test_thi.py::test_scalar_no_rounding": {
+   "pythermalcomfort.models.thi:thi": [
+    "sum(+32,+mul(1.8,v),-mul(0.55,sum(+1,-mul(0.01,v)),sum(+mul(1.8,v),-26)))",
+    "mul(0.55,sum(+1,-mul(0.01,v)),sum(+mul(1.8,v),-26))",
+    "mul(0.55,sum(+1,-mul(0.01,v)))"
+   ]
+  },
+  "tests/test_utci.py::test_utci_saturation_vapour_pressure_matches_p_sat": {
+   "pythermalcomfort.models.utci:utci": [
+    "mul(div(v,100),v)"
+   ]
+  },
+  "tests/test_wind_chill_temperature.py::TestWct::test_wct_round_output_false_returns_unrounded": {
+   "pythermalcomfort.models.wind_chill_temperature:wind_chill_temperature": [
+    "mul(0.3965,pow(v,0.16),v)",
+    "mul(11.37,pow(v,0.16))"
+   ]
+  },
+  "tests/test_work_capacity_dunne.py::test_heavy_array_and_clipping": {
+   "pythermalcomfort.models.work_capacity_dunne:work_capacity_dunne": [
+    "sum(+100,-mul(25,pow(v,div(2,3))))",
+    "mul(25,pow(v,div(2,3)))",
+    "pow(v,div(2,3))"
+   ]
+  },
+  "tests/test_work_capacity_dunne.py::test_moderate_and_light_intensity": {
+   "pythermalcomfort.models.work_capacity_dunne:work_capacity_dunne": [
+    "sum(+100,-mul(25,pow(v,div(2,3))))",
+    "mul(25,pow(v,div(2,3)))",
+    "pow(v,div(2,3))"
+   ]
+  },
+  "tests/test_work_capacity_hothaps.py::test_scalar_heavy": {
+   "pythermalcomfort.models.work_capacity_hothaps:work_capacity_hothaps": [
+    "mul(100,sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v)))))",
+    "sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v))))",
+    "div(0.9,sum(+1,+pow(div(v,v),v)))"
+   ]
+  },
+  "tests/test_work_capacity_hothaps.py::test_scalar_moderate": {
+   "pythermalcomfort.models.work_capacity_hothaps:work_capacity_hothaps": [
+    "mul(100,sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v)))))",
+    "sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v))))",
+    "div(0.9,sum(+1,+pow(div(v,v),v)))"
+   ]
+  },
+  "tests/test_work_capacity_hothaps.py::test_scalar_light": {
+   "pythermalcomfort.models.work_capacity_hothaps:work_capacity_hothaps": [
+    "mul(100,sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v)))))",
+    "sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v))))",
+    "div(0.9,sum(+1,+pow(div(v,v),v)))"
+   ]
+  },
+  "tests/test_work_capacity_hothaps.py::test_list_input": {
+   "pythermalcomfort.models.work_capacity_hothaps:work_capacity_hothaps": [
+    "mul(100,sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v)))))",
+    "sum(+0.1,+div(0.9,sum(+1,+pow(div(v,v),v))))",
+    "div(0.9,sum(+1,+pow(div(v,v),v)))"
+   ]
+  },
+  "tests/test_work_capacity_iso.py::test_scalar_typical": {
+   "pythermalcomfort.models.work_capacity_iso:work_capacity_iso": [
+    "mul(100,div(sum(+sum(+34.9,-div(117,46)),-v),sum(+sum(+34.9,-div(117,46)),-sum(+34.9,-div(v,46)))))",
+    "div(sum(+sum(+34.9,-div(117,46)),-v),sum(+sum(+34.9,-div(117,46)),-sum(+34.9,-div(v,46))))",
+    "sum(+sum(+34.9,-div(117,46)),-sum(+34.9,-div(v,46)))"
+   ]
+  },
+  "tests/test_work_capacity_iso.py::test_list_input_pairwise": {
+   "pythermalcomfort.models.work_capacity_iso:work_capacity_iso": [
+    "mul(100,div(sum(+sum(+34.9,-div(117,46)),-v),sum(+sum(+34.9,-div(117,46)),-sum(+34.9,-div(v,46)))))",
+    "div(sum(+sum(+34.9,-div(117,46)),-v),sum(+sum(+34.9,-div(117,46)),-sum(+34.9,-div(v,46))))",
+    "sum(+sum(+34.9,-div(117,46)),-sum(+34.9,-div(v,46)))"
+   ]
+  },
+  "tests/test_work_capacity_iso.py::test_exact_wbgt_lim_full_capacity": {
+   "pythermalcomfort.models.work_capacity_iso:work_capacity_iso": [
+    "sum(+34.9,-div(v,46))"
+   ]
+  },
+  "tests/test_work_capacity_iso.py::test_resting_limit_zero_capacity": {
+   "pythermalcomfort.models.work_capacity_iso:work_capacity_iso": [
+    "sum(+34.9,-div(117,46))"
+   ]
+  },
+  "tests/test_work_capacity_niosh.py::test_scalar_typical": {
+   "pythermalcomfort.models.work_capacity_niosh:work_capacity_niosh": [
+    "mul(100,div(sum(+sum(+56.7,-mul(11.5,log10(117))),-v),sum(+sum(+56.7,-mul(11.5,log10(117))),-sum(+56.7,-mul(11.5,log10(v))))))",
+    "div(sum(+sum(+56.7,-mul(11.5,log10(117))),-v),sum(+sum(+56.7,-mul(11.5,log10(117))),-sum(+56.7,-mul(11.5,log10(v)))))",
+    "sum(+sum(+56.7,-mul(11.5,log10(117))),-sum(+56.7,-mul(11.5,log10(v))))"
+   ]
+  },
+  "tests/test_work_capacity_niosh.py::test_list_input_pairwise": {
+   "pythermalcomfort.models.work_capacity_niosh:work_capacity_niosh": [
+    "mul(100,div(sum(+sum(+56.7,-mul(11.5,log10(117))),-v),sum(+sum(+56.7,-mul(11.5,log10(117))),-sum(+56.7,-mul(11.5,log10(v))))))",
+    "div(sum(+sum(+56.7,-mul(11.5,log10(117))),-v),sum(+sum(+56.7,-mul(11.5,log10(117))),-sum(+56.7,-mul(11.5,log10(v)))))",
+    "sum(+sum(+56.7,-mul(11.5,log10(117))),-sum(+56.7,-mul(11.5,log10(v))))"
+   ]
+  },
+  "tests/test_work_capacity_niosh.py::test_exact_wbgt_lim_full_capacity": {
+   "pythermalcomfort.models.work_capacity_niosh:work_capacity_niosh": [
+    "sum(+56.7,-mul(11.5,log10(v)))",
+    "mul(11.5,log10(v))"
+   ]
+  },
+  "tests/test_work_capacity_niosh.py::test_resting_limit_zero_capacity": {
+   "pythermalcomfort.models.work_capacity_niosh:work_capacity_niosh": [
+    "sum(+56.7,-mul(11.5,log10(117)))",
+    "mul(11.5,log10(117))"
+   ]
+  }
+ },
+ "functions": {
+  "pythermalcomfort._internal.adaptive_cooling_effect:adaptive_cooling_effect": {
+   "tests": 72,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.ashrae55:_check_ashrae55_compliance": {
+   "tests": 41,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_CategoryBins.labels": {
+   "tests": 26,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_CategoryBins.map": {
+   "tests": 140,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_CategoryBins.thresholds": {
+   "tests": 28,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_model_regions.py::test_values_on_an_edge_follow_the_model_closure[pmv_ppd_iso-False]",
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_as_flag": {
+   "tests": 67,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_extract_caller_argname": {
+   "tests": 107,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_format_violation_detail": {
+   "tests": 86,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_mapping": {
+   "tests": 141,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:_valid_range": {
+   "tests": 142,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort._internal.validation:validate_type": {
+   "tests": 1012,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_input:BaseInputs._convert_series_to_list": {
+   "tests": 648,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_input:BaseInputs._is_pandas_series": {
+   "tests": 648,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_input:choice_field": {
+   "tests": 1012,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_input:numeric_field": {
+   "tests": 1012,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_return:AutoStrMixin.__getitem__": {
+   "tests": 31,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_return:AutoStrMixin.__repr__": {
+   "tests": 3,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_return:AutoStrMixin.__str__": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.classes_return:JOS3BodyParts.get_attribute_names": {
+   "tests": 1012,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.clothing._correction_clothing:_correction_normal_clothing": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_total_insulation",
+   "planted": []
+  },
+  "pythermalcomfort.clothing._correction_clothing:_correction_nude": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_correction_factor_environment",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_area_factor:clo_area_factor": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_area_factor",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_correction_factor_environment:clo_correction_factor_environment": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_correction_factor_environment",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_dynamic_ashrae:clo_dynamic_ashrae": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_dynamic_ashrae",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_dynamic_iso:clo_dynamic_iso": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_utilities.py::test_moved_public_utility_shims[clo_dynamic_iso]",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_insulation_air_layer:clo_insulation_air_layer": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_air_layer_insulation",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_intrinsic_insulation_ensemble:clo_intrinsic_insulation_ensemble": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_intrinsic_insulation_ensemble",
+   "planted": []
+  },
+  "pythermalcomfort.clothing.clo_total_insulation:clo_total_insulation": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clothing.py::test_clo_total_insulation",
+   "planted": []
+  },
+  "pythermalcomfort.environment.f_svv:f_svv": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_utilities.py::test_moved_public_utility_shims[f_svv]",
+   "planted": []
+  },
+  "pythermalcomfort.environment.mean_radiant_tmp:mean_radiant_tmp": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_environment.py::test_t_mrt",
+   "planted": []
+  },
+  "pythermalcomfort.environment.operative_tmp:operative_tmp": {
+   "tests": 32,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.environment.running_mean_outdoor_temperature:running_mean_outdoor_temperature": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_environment.py::test_running_mean_outdoor_temperature",
+   "planted": []
+  },
+  "pythermalcomfort.environment.scale_wind_speed_log:scale_wind_speed_log": {
+   "tests": 9,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_environment.py::test_scale_winds_speed_scalar",
+   "planted": []
+  },
+  "pythermalcomfort.environment.v_relative:v_relative": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_ankle_draft.py::test_ankle_draft_limit_matches_v_relative[1.2]",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:bfb_rate": {
+   "tests": 22,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:bsa_rate": {
+   "tests": 29,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:capacity": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:conductance": {
+   "tests": 19,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:local_bsa": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:pass_values_to_jos3_body_parts": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:to_array_body_parts": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.construction:weight_rate": {
+   "tests": 21,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.matrix:index_by_layer": {
+   "tests": 1012,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.matrix:index_order": {
+   "tests": 1012,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.matrix:local_arr": {
+   "tests": 19,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.matrix:valid_index_by_layer": {
+   "tests": 1012,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.matrix:vessel_blood_flow": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.matrix:whole_body": {
+   "tests": 18,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:ava_blood_flow": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_ava_blood_flow",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:basal_met": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:clo_area_factor": {
+   "tests": 21,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:conv_coef": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_conv_coef",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:cr_ms_fat_blood_flow": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:dry_r": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:error_signals": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:evaporation": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:fixed_hc": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:fixed_hr": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:forced_convection": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_conv_coef",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:local_mbase": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:local_q_work": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:natural_convection": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_conv_coef",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:nonshivering": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:operative_temp": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:rad_coef": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_rad_coef",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:resp_heat_loss": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:shivering": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:skin_blood_flow": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:sum_bf": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_sum_bf",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:sum_m": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.jos3_functions.thermoregulation:wet_r": {
+   "tests": 19,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae": {
+   "tests": 15,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_adaptive_ashrae.py::test_ip_temperature_rounding_preserves_acceptability[True]",
+   "planted": []
+  },
+  "pythermalcomfort.models.adaptive_en:adaptive_en": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_adaptive_en.py::test_adaptive_en",
+   "planted": []
+  },
+  "pythermalcomfort.models.ankle_draft:ankle_draft": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_ankle_draft.py::test_ankle_draft_acceptability_nan_where_ppd_undefined",
+   "planted": []
+  },
+  "pythermalcomfort.models.at:at": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_at.py::test_at",
+   "planted": []
+  },
+  "pythermalcomfort.models.clo_tout:clo_tout": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_clo_tout.py::test_clo_tout_returns_nan_for_a_nan_input[SI]",
+   "planted": []
+  },
+  "pythermalcomfort.models.cooling_effect:_cooling_effect_vectorised": {
+   "tests": 41,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.cooling_effect:cooling_effect": {
+   "tests": 41,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.discomfort_index:discomfort_index": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_discomfort_index.py::test_discomfort_index",
+   "planted": []
+  },
+  "pythermalcomfort.models.esi:esi": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_esi.py::test_esi",
+   "planted": []
+  },
+  "pythermalcomfort.models.heat_index_lu:heat_index_lu": {
+   "tests": 3,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_heat_index_lu.py::test_heat_index_lu_regression_values",
+   "planted": []
+  },
+  "pythermalcomfort.models.heat_index_rothfusz:heat_index_rothfusz": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_heat_index_rothfusz.py::test_category_uses_unrounded_heat_index[26.583615-27.0-caution]",
+   "planted": []
+  },
+  "pythermalcomfort.models.heat_index_schoen:heat_index_schoen": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_heat_index_schoen.py::test_scalar_rounding_default",
+   "planted": []
+  },
+  "pythermalcomfort.models.humidex:humidex": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_humidex.py::test_humidex_masterson",
+   "planted": []
+  },
+  "pythermalcomfort.models.ireq:_format_dle": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_ireq.py::test_ireq_vectorized_inputs",
+   "planted": []
+  },
+  "pythermalcomfort.models.ireq:_scalar": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_ireq.py::test_ireq_scalar_example",
+   "planted": []
+  },
+  "pythermalcomfort.models.ireq:_solve_ireq_criterion": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_ireq.py::test_ireq_scalar_example",
+   "planted": []
+  },
+  "pythermalcomfort.models.ireq:_valid_iso_11079_inputs": {
+   "tests": 16,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.ireq:ireq": {
+   "tests": 16,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_ireq.py::test_ireq_scalar_example",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3._calculate_operative_temp_when_pmv_is_zero": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_neutral_temperature_for_low_metabolic_rates[0.9-29.599326]",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3._reset_setpt": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3._run": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.bmr": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.bsa": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.clo": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.dict_results": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.par": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.results": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_dict_results_subset_variables_align_with_results",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.rh": {
+   "tests": 1,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_artery": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_cb": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_core": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_fat": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_muscle": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_skin": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_skin_mean": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_superficial_vein": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.t_vein": {
+   "tests": 18,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.to": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.jos3:JOS3.v": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.models.net:net": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_net.py::test_net",
+   "planted": []
+  },
+  "pythermalcomfort.models.pet_steady:_pet_steady_vectorised": {
+   "tests": 28,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pet_steady.py::test_pet_array[20-20-50-0.15-1.37-0.5-18.85-shape0]",
+   "planted": []
+  },
+  "pythermalcomfort.models.pet_steady:pet_steady": {
+   "tests": 28,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_pet_steady.py::test_pet_array[20-20-50-0.15-1.37-0.5-18.85-shape0]",
+   "planted": []
+  },
+  "pythermalcomfort.models.phs:_posture_to_code": {
+   "tests": 146,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.phs:phs": {
+   "tests": 146,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.pmv_a:pmv_a": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_a_pmv.py::test_a_pmv",
+   "planted": []
+  },
+  "pythermalcomfort.models.pmv_athb:pmv_athb": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_athb.py::test_athb",
+   "planted": []
+  },
+  "pythermalcomfort.models.pmv_e:pmv_e": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.1,
+   "largest_error_missed": 0.01,
+   "first_test_to_notice": "tests/test_e_pmv.py::test_e_pmv",
+   "planted": []
+  },
+  "pythermalcomfort.models.pmv_ppd_ashrae:pmv_ppd_ashrae": {
+   "tests": 34,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.pmv_ppd_iso:pmv_ppd_iso": {
+   "tests": 47,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.ridge_regression_predict_t_re_t_sk:_check_ridge_regression_compliance": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.ridge_regression_predict_t_re_t_sk:_inverse_scale_output": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/data_driven/test_ridge_regression_body_temperature_predictor.py::test_ridge_regression_inverse_scale_output",
+   "planted": []
+  },
+  "pythermalcomfort.models.ridge_regression_predict_t_re_t_sk:_predict_temperature_simulation": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/data_driven/test_ridge_regression_body_temperature_predictor.py::test_ridge_regression_scalar_parametrised[Sex.male]",
+   "planted": []
+  },
+  "pythermalcomfort.models.ridge_regression_predict_t_re_t_sk:_scale_features": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/data_driven/test_ridge_regression_body_temperature_predictor.py::test_ridge_regression_scale_features",
+   "planted": []
+  },
+  "pythermalcomfort.models.ridge_regression_predict_t_re_t_sk:ridge_regression_predict_t_re_t_sk": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/data_driven/test_ridge_regression_body_temperature_predictor.py::test_ridge_regression_scalar_parametrised[Sex.male]",
+   "planted": []
+  },
+  "pythermalcomfort.models.set_tmp:set_tmp": {
+   "tests": 8,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.solar_gain:solar_gain": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_solar_gain.py::test_solar_gain_regression_values",
+   "planted": []
+  },
+  "pythermalcomfort.models.sports_heat_stress_risk:_calc_risk_single_value": {
+   "tests": 89,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.sports_heat_stress_risk:_get_recommendation": {
+   "tests": 80,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.sports_heat_stress_risk:_phs_scalar": {
+   "tests": 112,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.sports_heat_stress_risk:sports_heat_stress_risk": {
+   "tests": 53,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_sports_heat_stress_risk.py::test_sports_heat_stress_risk_extreme_interpolation",
+   "planted": []
+  },
+  "pythermalcomfort.models.thi:thi": {
+   "tests": 4,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_thi.py::test_scalar_rounding_default[30.0-70.0-81.4]",
+   "planted": []
+  },
+  "pythermalcomfort.models.two_nodes_gagge:two_nodes_gagge": {
+   "tests": 32,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.two_nodes_gagge_ji:two_nodes_gagge_ji": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.models.two_nodes_gagge_sleep:two_nodes_gagge_sleep": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_two_nodes_gagge_sleep.py::test_two_nodes_gagge_sleep_numba_full_time_series_parity",
+   "planted": []
+  },
+  "pythermalcomfort.models.use_fans_heatwaves:use_fans_heatwaves": {
+   "tests": 10,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_use_fans_heatwaves.py::test_use_fans_heatwaves_limit_inputs_false_scalar",
+   "planted": []
+  },
+  "pythermalcomfort.models.utci:utci": {
+   "tests": 22,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_utci.py::test_utci_explicit_extrapolation_preserves_original_polynomial",
+   "planted": []
+  },
+  "pythermalcomfort.models.vertical_tmp_grad_ppd:vertical_tmp_grad_ppd": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_vertical_tmp_grad_ppd.py::test_vertical_tmp_grad_ppd",
+   "planted": []
+  },
+  "pythermalcomfort.models.wbgt:wbgt": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_wbgt.py::test_wbgt_with_url_cases",
+   "planted": []
+  },
+  "pythermalcomfort.models.wci:wci": {
+   "tests": 1,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_wind_chill_index.py::test_calculates_wci",
+   "planted": []
+  },
+  "pythermalcomfort.models.wind_chill_temperature:wind_chill_temperature": {
+   "tests": 5,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_wind_chill_temperature.py::TestWct::test_wct_round_output_false_returns_unrounded",
+   "planted": []
+  },
+  "pythermalcomfort.models.work_capacity_dunne:work_capacity_dunne": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_work_capacity_dunne.py::test_heavy_scalar_at_25",
+   "planted": []
+  },
+  "pythermalcomfort.models.work_capacity_hothaps:work_capacity_hothaps": {
+   "tests": 7,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_work_capacity_hothaps.py::test_low_wbgt_clamped_to_100",
+   "planted": []
+  },
+  "pythermalcomfort.models.work_capacity_iso:work_capacity_iso": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_work_capacity_iso.py::test_exact_wbgt_lim_full_capacity",
+   "planted": []
+  },
+  "pythermalcomfort.models.work_capacity_niosh:work_capacity_niosh": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_work_capacity_niosh.py::test_exact_wbgt_lim_full_capacity",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot._build_call_kwargs": {
+   "tests": 44,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot._evaluate_grid_output": {
+   "tests": 43,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot._prefer_unrounded_output": {
+   "tests": 59,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_psychrometric.py::test_grid_is_evaluated_as_g_per_kg",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot._require_axes": {
+   "tests": 64,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_psychrometric.py::test_basic_plot_renders_and_preserves_limits",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot._require_region_config": {
+   "tests": 58,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_plot_exposes_one_boundary_curve_per_threshold",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot._set_axis": {
+   "tests": 74,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot.set_params": {
+   "tests": 22,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot.set_x_axis": {
+   "tests": 72,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._base:GridBasePlot.set_y_axis": {
+   "tests": 54,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_align_to_branches": {
+   "tests": 53,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_bisect": {
+   "tests": 52,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_canonical_branches": {
+   "tests": 53,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_cut_index": {
+   "tests": 47,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_lay_out_bands": {
+   "tests": 53,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_scan_rows": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_plot_all_valid_regions_do_not_add_invalid_legend_entry",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:_to_xy": {
+   "tests": 47,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._boundaries:solve_region_bands": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._model_regions:_get_model_regions": {
+   "tests": 32,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_apply_default_links_to_kwargs": {
+   "tests": 59,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_psychrometric.py::test_grid_is_evaluated_as_g_per_kg",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_build_region_labels": {
+   "tests": 119,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_caller_texts": {
+   "tests": 122,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_configure_regions": {
+   "tests": 115,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_default_region_colors": {
+   "tests": 111,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_extract_output_by_name": {
+   "tests": 57,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_psychrometric.py::test_grid_is_evaluated_as_g_per_kg",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_inspect_model_signature": {
+   "tests": 91,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_is_light_color": {
+   "tests": 37,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_legend_anchor_y": {
+   "tests": 48,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_title_offset_accepts_every_bbox_to_anchor_form",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_normalize_levels": {
+   "tests": 122,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_parse_axis_range": {
+   "tests": 79,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_psychrometric.py::test_set_y_axis_accepts_cold_climate_range",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_plot_rc": {
+   "tests": 160,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_resolve_region_colors": {
+   "tests": 115,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_title_y_above_legend": {
+   "tests": 48,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_title_offset_accepts_every_bbox_to_anchor_form",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib._shared:_validate_resolution": {
+   "tests": 65,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.adaptive:AdaptivePlot._resolve_bands": {
+   "tests": 52,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.adaptive:AdaptivePlot.plot": {
+   "tests": 50,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.adaptive:AdaptivePlot.set_params": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.adaptive:AdaptivePlot.set_regions": {
+   "tests": 16,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.adaptive:AdaptivePlot.set_x_axis": {
+   "tests": 4,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.adaptive:AdaptivePlot.set_y_axis": {
+   "tests": 5,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.psychrometric:PsychrometricPlot._evaluate_grid_output": {
+   "tests": 13,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_psychrometric.py::test_grid_is_evaluated_as_g_per_kg",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.psychrometric:PsychrometricPlot.plot": {
+   "tests": 12,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": 1.0,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.psychrometric:PsychrometricPlot.set_x_axis": {
+   "tests": 17,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.psychrometric:PsychrometricPlot.set_y_axis": {
+   "tests": 19,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.psychrometric:_label_split_index": {
+   "tests": 12,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:SummaryPlot.plot": {
+   "tests": 37,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_summary.py::test_plot_returns_percentages",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:SummaryPlot.set_categories": {
+   "tests": 6,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:SummaryPlot.set_regions": {
+   "tests": 36,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_add_center_text": {
+   "tests": 37,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_compute_category_percentages": {
+   "tests": 6,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_summary.py::test_set_categories_returns_expected_percentages",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_compute_region_percentages": {
+   "tests": 34,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_summary.py::test_plot_returns_percentages",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_default_legend_ncol": {
+   "tests": 34,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_plot_summary": {
+   "tests": 37,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_should_show_region_labels": {
+   "tests": 37,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_summary_figsize": {
+   "tests": 34,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_summary.py::test_plot_uses_compact_default_figsize",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.summary:_validate_output_column": {
+   "tests": 46,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.threshold:ThresholdPlot._axis_samples": {
+   "tests": 58,
+   "numerical": true,
+   "smallest_error_noticed": 0.01,
+   "largest_error_missed": 0.001,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_are_nan_where_the_threshold_is_not_crossed",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.threshold:ThresholdPlot._draw_bands": {
+   "tests": 50,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.threshold:ThresholdPlot._solve_bands": {
+   "tests": 55,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.threshold:ThresholdPlot.plot": {
+   "tests": 50,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_plot_threshold.py::test_curve_boundaries_match_the_analytic_solution",
+   "planted": []
+  },
+  "pythermalcomfort.plots.matplotlib.threshold:ThresholdPlot.set_regions": {
+   "tests": 79,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.antoine:antoine": {
+   "tests": 20,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_jos3.py::test_jos3_class",
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.dew_point_tmp:dew_point_tmp": {
+   "tests": 34,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_heat_index_schoen.py::test_category_uses_unrounded_heat_index[35.979625-41.0-danger]",
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.enthalpy_air:enthalpy_air": {
+   "tests": 31,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_psychrometrics.py::test_enthalpy",
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.hr_to_rh:hr_to_rh": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_utilities.py::test_moved_public_utility_shims[hr_to_rh]",
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.p_sat:p_sat": {
+   "tests": 96,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.p_sat_torr:p_sat_torr": {
+   "tests": 43,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.psy_ta_rh:psy_ta_rh": {
+   "tests": 29,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_heat_index_schoen.py::test_category_uses_unrounded_heat_index[35.979625-41.0-danger]",
+   "planted": []
+  },
+  "pythermalcomfort.psychrometrics.wet_bulb_tmp:wet_bulb_tmp": {
+   "tests": 31,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_utilities.py::test_moved_public_utility_shims[psy_ta_rh]",
+   "planted": []
+  },
+  "pythermalcomfort.utilities:__getattr__": {
+   "tests": 21,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.utilities:_deprecated_utility": {
+   "tests": 21,
+   "numerical": false,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.utilities:body_surface_area": {
+   "tests": 67,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.utilities:units_converter": {
+   "tests": 27,
+   "numerical": true,
+   "smallest_error_noticed": null,
+   "largest_error_missed": null,
+   "first_test_to_notice": null,
+   "planted": []
+  },
+  "pythermalcomfort.utils.scale_wind_speed_log:scale_wind_speed_log": {
+   "tests": 2,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_environment.py::test_legacy_scale_wind_speed_log_shims[package]",
+   "planted": []
+  }
+ },
+ "no_test_runs": [
+  "pythermalcomfort._internal.validation:_finalize_scalar_or_array",
+  "pythermalcomfort.classes_return:get_attribute_values",
+  "pythermalcomfort.cli:main",
+  "pythermalcomfort.jos3_functions.matrix:remove_body_name",
+  "pythermalcomfort.jos3_functions.parameters:add_prompt_to_code",
+  "pythermalcomfort.jos3_functions.parameters:show_out_param_docs",
+  "pythermalcomfort.jos3_functions.thermoregulation:tetens",
+  "pythermalcomfort.models.jos3:JOS3._set_ex_q",
+  "pythermalcomfort.models.jos3:JOS3.body_names",
+  "pythermalcomfort.models.jos3:JOS3.posture",
+  "pythermalcomfort.models.jos3:JOS3.r_et",
+  "pythermalcomfort.models.jos3:JOS3.r_t",
+  "pythermalcomfort.models.jos3:JOS3.t_body",
+  "pythermalcomfort.models.jos3:JOS3.tdb",
+  "pythermalcomfort.models.jos3:JOS3.tr",
+  "pythermalcomfort.models.jos3:JOS3.w",
+  "pythermalcomfort.models.jos3:JOS3.w_mean",
+  "pythermalcomfort.utilities:__dir__"
+ ],
+ "compiled_not_checked": [
+  "pythermalcomfort.environment.transpose_sharp_altitude:transpose_sharp_altitude",
+  "pythermalcomfort.models._pmv_ppd_optimized:_pmv_ppd_optimized",
+  "pythermalcomfort.models.cooling_effect:_p_sat_torr",
+  "pythermalcomfort.models.cooling_effect:_set_for_cooling_effect",
+  "pythermalcomfort.models.heat_index_lu:_bisect",
+  "pythermalcomfort.models.heat_index_lu:_find_eq_var",
+  "pythermalcomfort.models.heat_index_lu:_find_t",
+  "pythermalcomfort.models.heat_index_lu:_latent_heat_vap",
+  "pythermalcomfort.models.heat_index_lu:_lu_heat_index_optimized",
+  "pythermalcomfort.models.heat_index_lu:_pv_star",
+  "pythermalcomfort.models.heat_index_lu:_qv",
+  "pythermalcomfort.models.heat_index_lu:_ra",
+  "pythermalcomfort.models.heat_index_lu:_ra_bar",
+  "pythermalcomfort.models.heat_index_lu:_ra_un",
+  "pythermalcomfort.models.heat_index_lu:_residual",
+  "pythermalcomfort.models.heat_index_lu:_zs",
+  "pythermalcomfort.models.heat_index_rothfusz:_rothfusz_heat_index_optimized",
+  "pythermalcomfort.models.heat_index_schoen:_schoen_heat_index_optimized",
+  "pythermalcomfort.models.ireq:_clothing_constant_part",
+  "pythermalcomfort.models.ireq:_solve_single_criterion",
+  "pythermalcomfort.models.phs:_phs_nan_outputs",
+  "pythermalcomfort.models.phs:_phs_optimized_array",
+  "pythermalcomfort.models.phs:_phs_optimized_scalar",
+  "pythermalcomfort.models.solar_gain:_find_span",
+  "pythermalcomfort.models.solar_gain:_projected_area_factor",
+  "pythermalcomfort.models.solar_gain:_solar_gain_array",
+  "pythermalcomfort.models.solar_gain:_solar_gain_scalar",
+  "pythermalcomfort.models.two_nodes_gagge:_gagge_two_nodes_optimized",
+  "pythermalcomfort.models.two_nodes_gagge:_gagge_two_nodes_optimized_return_set",
+  "pythermalcomfort.models.two_nodes_gagge_ji:_two_nodes_ji_optimized_array",
+  "pythermalcomfort.models.two_nodes_gagge_ji:_two_nodes_ji_optimized_scalar",
+  "pythermalcomfort.models.two_nodes_gagge_sleep:_fnerre",
+  "pythermalcomfort.models.two_nodes_gagge_sleep:_fnerrs",
+  "pythermalcomfort.models.two_nodes_gagge_sleep:_fnsvp",
+  "pythermalcomfort.models.two_nodes_gagge_sleep:_sleep_set_optimized",
+  "pythermalcomfort.models.two_nodes_gagge_sleep:_two_nodes_gagge_sleep_optimized",
+  "pythermalcomfort.models.utci:_utci_optimized"
+ ],
+ "out_of_time": [
+  "pythermalcomfort._internal.validation:_as_flag",
+  "pythermalcomfort._internal.validation:_valid_range",
+  "pythermalcomfort._internal.validation:validate_type",
+  "pythermalcomfort.classes_input:BaseInputs._convert_series_to_list",
+  "pythermalcomfort.classes_return:AutoStrMixin.__getitem__",
+  "pythermalcomfort.environment.operative_tmp:operative_tmp",
+  "pythermalcomfort.models.cooling_effect:_cooling_effect_vectorised",
+  "pythermalcomfort.models.cooling_effect:cooling_effect",
+  "pythermalcomfort.models.phs:phs",
+  "pythermalcomfort.models.pmv_ppd_ashrae:pmv_ppd_ashrae",
+  "pythermalcomfort.models.pmv_ppd_iso:pmv_ppd_iso",
+  "pythermalcomfort.models.set_tmp:set_tmp",
+  "pythermalcomfort.models.sports_heat_stress_risk:_calc_risk_single_value",
+  "pythermalcomfort.models.sports_heat_stress_risk:_phs_scalar",
+  "pythermalcomfort.models.two_nodes_gagge:two_nodes_gagge",
+  "pythermalcomfort.models.two_nodes_gagge_ji:two_nodes_gagge_ji",
+  "pythermalcomfort.plots.matplotlib._shared:_configure_regions",
+  "pythermalcomfort.plots.matplotlib._shared:_normalize_levels",
+  "pythermalcomfort.plots.matplotlib._shared:_plot_rc",
+  "pythermalcomfort.psychrometrics.p_sat:p_sat",
+  "pythermalcomfort.psychrometrics.p_sat_torr:p_sat_torr",
+  "pythermalcomfort.utilities:body_surface_area",
+  "pythermalcomfort.utilities:units_converter"
+ ]
+}

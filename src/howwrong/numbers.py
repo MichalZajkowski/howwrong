@@ -41,7 +41,10 @@ def scaled(value, factor: float, _depth: int = 0):
     if package == "xarray":
         return _scaled_xarray(value, factor)
     if isinstance(value, tuple) and hasattr(value, "_fields"):
-        return kind(*(scaled(v, factor, _depth + 1) for v in value))
+        out = tuple.__new__(kind, [scaled(v, factor, _depth + 1) for v in value])  # results of scipy.stats refuse a plain call
+        for name, item in getattr(value, "__dict__", {}).items():
+            out.__dict__[name] = scaled(item, factor, _depth + 1)
+        return out
     if kind in (list, tuple):
         return kind(scaled(v, factor, _depth + 1) for v in value)
     if isinstance(value, dict):
@@ -56,7 +59,7 @@ def scaled(value, factor: float, _depth: int = 0):
         try:
             return value * factor
         except Exception:
-            return value
+            pass
     if dataclasses.is_dataclass(value) and not isinstance(value, type):
         try:
             out = copy.copy(value)
@@ -72,12 +75,17 @@ def _scaled_pandas(value, factor):
     kind = type(value).__name__
     if kind == "DataFrame":
         out = value.copy()
-        for position, dtype in enumerate(value.dtypes):
-            if getattr(dtype, "kind", "O") in "fc":
-                out.isetitem(position, value.iloc[:, position] * factor)
+        for position in range(value.shape[1]):
+            column = value.iloc[:, position]
+            changed = _scaled_pandas(column, factor)
+            if changed is not column:
+                out.isetitem(position, changed)
         return out
-    if kind in ("Series", "Index") and getattr(value.dtype, "kind", "O") in "fc":
-        return value * factor
+    if kind in ("Series", "Index"):
+        if getattr(value.dtype, "kind", "O") in "fc":
+            return value * factor
+        if value.dtype == object:  # text and numbers in one column, for example the result of a statistical test
+            return value.map(lambda item: scaled(item, factor, 1)).astype(object)
     return value
 
 

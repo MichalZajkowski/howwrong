@@ -1,5 +1,5 @@
 """One cheap model reads only the text of each pull request. It does not know the way of working, the version or the mistake."""
-import concurrent.futures as cf, json, re, sys, threading, time, urllib.request
+import concurrent.futures as cf, json, os, re, sys, threading, time, urllib.request
 import ask, lab
 JUDGE = "openai/gpt-6-luna"
 OUT = lab.HERE / ("judged" if ask.OUT.name == "answers" else "judged_" + ask.OUT.name); OUT.mkdir(exist_ok=True)
@@ -26,7 +26,7 @@ def verdict(tag, item):
         body = {"model": JUDGE, "messages": [{"role": "user", "content": QUESTION.format(name=item["name"], text=text[:3000])}], "reasoning": {"effort": "low"}, "max_tokens": 2000, "usage": {"include": True}}
         for attempt in range(4):
             try:
-                request = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(), {"Authorization": "Bearer dummy", "Content-Type": "application/json"})
+                request = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(), {"Authorization": "Bearer " + os.environ.get("OPENROUTER_API_KEY", ""), "Content-Type": "application/json"})
                 data = json.load(urllib.request.urlopen(request, timeout=90))
                 word = re.search(r"\b(YES|EDGE|NO)\b", data["choices"][0]["message"]["content"] or "")
                 if word:

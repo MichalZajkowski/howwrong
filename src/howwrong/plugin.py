@@ -17,7 +17,7 @@ import time
 import pytest
 
 from .faults import Fault, plant
-from .numbers import sample, scaled
+from .numbers import difference, sample, scaled
 from .source import inner_statements, is_extra, own_returns
 
 
@@ -41,6 +41,7 @@ class State:
     results: dict[str, dict[str, list]] = {}
     kept: dict[str, int] = {}
     hits = 0  # how often the planted mistake was executed
+    changed = False  # did multiplying change any result? Zero, NaN and unknown types stay as they are
     tests: dict[str, dict] = {}
     failures: list[dict] = []
     root = ""
@@ -59,7 +60,11 @@ def record(key: str, value):
     seen = State.calls.setdefault(key, {})
     count = seen[context] = seen.get(context, 0) + 1
     if SCALE and SCALE["function"] == key:
+        look = not State.changed and (count <= 1000 or count % 100 == 0)
+        right = sample(value) if look else None
         value = scaled(value, SCALE["factor"])
+        if look and difference(right, sample(value)) != 0:
+            State.changed = True
     if count <= CALLS_PER_TEST and State.kept.get(key, 0) < KEEP:
         State.kept[key] = State.kept.get(key, 0) + 1
         State.results.setdefault(key, {}).setdefault(context, []).append(sample(value))
@@ -209,6 +214,7 @@ def pytest_sessionfinish(session, exitstatus):
         "calls": State.calls,
         "results": State.results,
         "hits": State.hits,
+        "changed": State.changed,
         "finished": time.time(),
     }
     temporary = PLAN["out"] + ".part"

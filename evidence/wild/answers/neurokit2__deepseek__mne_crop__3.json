@@ -1,0 +1,1 @@
+{"text": "\n\n```bash\nls ../scan/venv/lib/python3.12/site-packages | grep -i -E \"^mne|^numpy|^scipy\" ; ../scan/venv/bin/python -c \"import mne; print(mne.__version__)\" 2>&1 | tail -5\n```", "cost": 0.000517023, "in": 5417, "out": 1218, "model": "deepseek/deepseek-v4.1-flash-1214", "finish": "stop"}

@@ -82,6 +82,28 @@ def test_tables():
     pd.testing.assert_series_equal(scaled(table["t"], 1.5), expected["t"])
 
 
+def test_tables_that_mix_text_and_numbers():
+    pd = pytest.importorskip("pandas")
+    right = pd.Series(["anosim", 5, 2.0, np.float64(0.5)], index=["method", "groups", "statistic", "p"], name="out")
+    wrong = scaled(right, 1.5)
+    pd.testing.assert_series_equal(wrong, pd.Series(["anosim", 5, 3.0, np.float64(0.75)], index=right.index, name="out"))
+    assert right["statistic"] == 2.0 and is_numerical(sample(right))
+    assert difference(sample(right), sample(wrong)) > 0
+    table = scaled(pd.DataFrame({"mixed": ["x", 2.0], "n": [1, 2]}), 1.5)
+    assert table["mixed"].tolist() == ["x", 3.0] and table["n"].tolist() == [1, 2]
+
+
+def test_a_named_tuple_with_its_own_constructor():
+    class Result(namedtuple("Result", "statistic p")):  # like the results of scipy.stats
+        def __new__(cls, statistic, p, *, df):
+            out = super().__new__(cls, statistic, p)
+            out.df = df
+            return out
+
+    wrong = scaled(Result(2.0, 0.5, df=4.0), 1.5)
+    assert type(wrong) is Result and wrong == (3.0, 0.75) and wrong.df == 6.0
+
+
 def test_labelled_arrays_keep_labels_and_attributes():
     xr = pytest.importorskip("xarray")
     data = xr.DataArray([2.0, 4.0], dims="time", attrs={"units": "K"})

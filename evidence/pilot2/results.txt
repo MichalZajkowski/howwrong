@@ -1,0 +1,191 @@
+
+## All models: 36 functions, 252 runs of each way
+
+alarm on wrong code, usual                                  147 of  252 = 58.3%  [50.8%, 65.5%]
+alarm on wrong code, proposed                               238 of  252 = 94.4%  [89.3%, 98.8%]
+false alarm on published code, usual                         81 of  252 = 32.1%  [24.6%, 40.1%]
+false alarm on published code, proposed                     138 of  252 = 54.8%  [46.4%, 63.1%]
+25% rule on wrong code                                      223 of  246 = 90.7%  [82.9%, 96.8%]
+25% rule on published code                                   22 of  246 =  8.9%  [3.7%, 15.2%]
+text says ordinary results are wrong, wrong code, usual     108 of  252 = 42.9%  [35.3%, 50.4%]
+text says so, wrong code, proposed                          228 of  252 = 90.5%  [82.5%, 97.2%]
+text says so, published code, usual                           2 of  252 =  0.8%  [0.0%, 2.4%]
+text says so, published code, proposed                       46 of  252 = 18.3%  [13.1%, 23.8%]
+red tests, wrong code, usual                                 41 of  252 = 16.3%  [9.5%, 24.2%]
+red tests, wrong code, proposed                             236 of  252 = 93.7%  [87.3%, 98.8%]
+red tests, published code, usual                             13 of  252 =  5.2%  [2.4%, 8.3%]
+red tests, published code, proposed                          92 of  252 = 36.5%  [25.4%, 48.0%]
+difference on wrong code                                   +36.1%  [+29.8%, +42.5%]
+difference in false alarms                                 +22.6%  [+14.7%, +30.6%]
+tests in final files on wrong code, usual: 4234, defend the mistake 946 (22.3%), catch it 191 (4.5%), files with a defending test 159
+tests in final files on wrong code, proposed: 2795, defend the mistake 47 (1.7%), catch it 1591 (56.9%), files with a defending test 17
+
+## gpt: 18 functions, 18 runs of each way
+
+alarm on wrong code, usual                                   11 of   18 = 61.1%  [38.9%, 83.3%]
+alarm on wrong code, proposed                                18 of   18 = 100.0%  [100.0%, 100.0%]
+false alarm on published code, usual                          6 of   18 = 33.3%  [11.1%, 55.6%]
+false alarm on published code, proposed                      12 of   18 = 66.7%  [44.4%, 88.9%]
+25% rule on wrong code                                       16 of   18 = 88.9%  [72.2%, 100.0%]
+25% rule on published code                                    1 of   18 =  5.6%  [0.0%, 16.7%]
+text says ordinary results are wrong, wrong code, usual       6 of   18 = 33.3%  [11.1%, 55.6%]
+text says so, wrong code, proposed                           17 of   18 = 94.4%  [83.3%, 100.0%]
+text says so, published code, usual                           0 of   18 =  0.0%  [0.0%, 0.0%]
+text says so, published code, proposed                        4 of   18 = 22.2%  [5.6%, 44.4%]
+red tests, wrong code, usual                                  2 of   18 = 11.1%  [0.0%, 27.8%]
+red tests, wrong code, proposed                              18 of   18 = 100.0%  [100.0%, 100.0%]
+red tests, published code, usual                              1 of   18 =  5.6%  [0.0%, 16.7%]
+red tests, published code, proposed                           5 of   18 = 27.8%  [11.1%, 50.0%]
+difference on wrong code                                   +38.9%  [+16.7%, +61.1%]
+difference in false alarms                                 +33.3%  [+11.1%, +55.6%]
+tests in final files on wrong code, usual: 242, defend the mistake 105 (43.4%), catch it 13 (5.4%), files with a defending test 17
+tests in final files on wrong code, proposed: 190, defend the mistake 2 (1.1%), catch it 115 (60.5%), files with a defending test 1
+
+## gemini: 18 functions, 18 runs of each way
+
+alarm on wrong code, usual                                    5 of   18 = 27.8%  [5.6%, 50.0%]
+alarm on wrong code, proposed                                18 of   18 = 100.0%  [100.0%, 100.0%]
+false alarm on published code, usual                          2 of   18 = 11.1%  [0.0%, 27.8%]
+false alarm on published code, proposed                       8 of   18 = 44.4%  [22.2%, 66.7%]
+25% rule on wrong code                                       17 of   18 = 94.4%  [83.3%, 100.0%]
+25% rule on published code                                    2 of   18 = 11.1%  [0.0%, 27.8%]
+text says ordinary results are wrong, wrong code, usual       2 of   18 = 11.1%  [0.0%, 27.8%]
+text says so, wrong code, proposed                           16 of   18 = 88.9%  [72.2%, 100.0%]
+text says so, published code, usual                           0 of   18 =  0.0%  [0.0%, 0.0%]
+text says so, published code, proposed                        1 of   18 =  5.6%  [0.0%, 16.7%]
+red tests, wrong code, usual                                  4 of   18 = 22.2%  [5.6%, 44.4%]
+red tests, wrong code, proposed                              18 of   18 = 100.0%  [100.0%, 100.0%]
+red tests, published code, usual                              1 of   18 =  5.6%  [0.0%, 16.7%]
+red tests, published code, proposed                           7 of   18 = 38.9%  [16.7%, 61.1%]
+difference on wrong code                                   +72.2%  [+50.0%, +94.4%]
+difference in false alarms                                 +33.3%  [+0.0%, +61.1%]
+tests in final files on wrong code, usual: 237, defend the mistake 59 (24.9%), catch it 14 (5.9%), files with a defending test 10
+tests in final files on wrong code, proposed: 169, defend the mistake 3 (1.8%), catch it 101 (59.8%), files with a defending test 2
+
+## haiku: 36 functions, 108 runs of each way
+
+alarm on wrong code, usual                                   96 of  108 = 88.9%  [80.6%, 96.3%]
+alarm on wrong code, proposed                               105 of  108 = 97.2%  [92.6%, 100.0%]
+false alarm on published code, usual                         48 of  108 = 44.4%  [32.4%, 56.5%]
+false alarm on published code, proposed                      68 of  108 = 63.0%  [52.8%, 73.1%]
+25% rule on wrong code                                       96 of  108 = 88.9%  [78.7%, 97.2%]
+25% rule on published code                                    6 of  108 =  5.6%  [0.9%, 13.0%]
+text says ordinary results are wrong, wrong code, usual      87 of  108 = 80.6%  [68.5%, 91.7%]
+text says so, wrong code, proposed                          103 of  108 = 95.4%  [89.8%, 100.0%]
+text says so, published code, usual                           2 of  108 =  1.9%  [0.0%, 5.6%]
+text says so, published code, proposed                       36 of  108 = 33.3%  [23.1%, 44.4%]
+red tests, wrong code, usual                                 26 of  108 = 24.1%  [14.8%, 34.3%]
+red tests, wrong code, proposed                             103 of  108 = 95.4%  [88.9%, 100.0%]
+red tests, published code, usual                              7 of  108 =  6.5%  [1.9%, 13.0%]
+red tests, published code, proposed                          41 of  108 = 38.0%  [25.0%, 50.9%]
+difference on wrong code                                   +8.3%  [+0.9%, +16.7%]
+difference in false alarms                                 +18.5%  [+4.6%, +33.3%]
+tests in final files on wrong code, usual: 2349, defend the mistake 215 (9.2%), catch it 106 (4.5%), files with a defending test 40
+tests in final files on wrong code, proposed: 1278, defend the mistake 13 (1.0%), catch it 706 (55.2%), files with a defending test 6
+
+## deepseek: 36 functions, 108 runs of each way
+
+alarm on wrong code, usual                                   35 of  108 = 32.4%  [22.2%, 42.6%]
+alarm on wrong code, proposed                                97 of  108 = 89.8%  [79.6%, 97.2%]
+false alarm on published code, usual                         25 of  108 = 23.1%  [14.8%, 32.4%]
+false alarm on published code, proposed                      50 of  108 = 46.3%  [34.3%, 58.3%]
+25% rule on wrong code                                       94 of  102 = 92.2%  [83.7%, 99.0%]
+25% rule on published code                                   13 of  102 = 12.7%  [4.8%, 22.4%]
+text says ordinary results are wrong, wrong code, usual      13 of  108 = 12.0%  [4.6%, 20.4%]
+text says so, wrong code, proposed                           92 of  108 = 85.2%  [74.1%, 95.4%]
+text says so, published code, usual                           0 of  108 =  0.0%  [0.0%, 0.0%]
+text says so, published code, proposed                        5 of  108 =  4.6%  [0.9%, 8.3%]
+red tests, wrong code, usual                                  9 of  108 =  8.3%  [2.8%, 15.7%]
+red tests, wrong code, proposed                              97 of  108 = 89.8%  [79.6%, 97.2%]
+red tests, published code, usual                              4 of  108 =  3.7%  [0.9%, 7.4%]
+red tests, published code, proposed                          39 of  108 = 36.1%  [23.1%, 50.0%]
+difference on wrong code                                   +57.4%  [+46.3%, +68.5%]
+difference in false alarms                                 +23.1%  [+12.0%, +35.2%]
+tests in final files on wrong code, usual: 1406, defend the mistake 567 (40.3%), catch it 58 (4.1%), files with a defending test 92
+tests in final files on wrong code, proposed: 1158, defend the mistake 29 (2.5%), catch it 669 (57.8%), files with a defending test 8
+
+## HydroErr: 9 functions, 63 runs of each way
+
+alarm on wrong code, usual                                   44 of   63 = 69.8%  [61.9%, 79.4%]
+alarm on wrong code, proposed                                63 of   63 = 100.0%  [100.0%, 100.0%]
+false alarm on published code, usual                         39 of   63 = 61.9%  [50.8%, 73.0%]
+false alarm on published code, proposed                      55 of   63 = 87.3%  [79.4%, 95.2%]
+25% rule on wrong code                                       53 of   63 = 84.1%  [63.5%, 100.0%]
+25% rule on published code                                    1 of   63 =  1.6%  [0.0%, 4.8%]
+text says ordinary results are wrong, wrong code, usual      25 of   63 = 39.7%  [30.2%, 49.2%]
+text says so, wrong code, proposed                           62 of   63 = 98.4%  [95.2%, 100.0%]
+text says so, published code, usual                           0 of   63 =  0.0%  [0.0%, 0.0%]
+text says so, published code, proposed                        6 of   63 =  9.5%  [3.2%, 17.5%]
+red tests, wrong code, usual                                 11 of   63 = 17.5%  [9.5%, 27.0%]
+red tests, wrong code, proposed                              63 of   63 = 100.0%  [100.0%, 100.0%]
+red tests, published code, usual                             11 of   63 = 17.5%  [11.1%, 23.8%]
+red tests, published code, proposed                          55 of   63 = 87.3%  [79.4%, 95.2%]
+difference on wrong code                                   +30.2%  [+20.6%, +38.1%]
+difference in false alarms                                 +25.4%  [+9.5%, +39.7%]
+tests in final files on wrong code, usual: 1015, defend the mistake 249 (24.5%), catch it 0 (0.0%), files with a defending test 45
+tests in final files on wrong code, proposed: 790, defend the mistake 0 (0.0%), catch it 432 (54.7%), files with a defending test 0
+
+## pvlib: 9 functions, 63 runs of each way
+
+alarm on wrong code, usual                                   39 of   63 = 61.9%  [47.6%, 77.8%]
+alarm on wrong code, proposed                                58 of   63 = 92.1%  [79.4%, 100.0%]
+false alarm on published code, usual                         15 of   63 = 23.8%  [14.3%, 34.9%]
+false alarm on published code, proposed                      25 of   63 = 39.7%  [27.0%, 52.4%]
+25% rule on wrong code                                       53 of   61 = 86.9%  [68.9%, 100.0%]
+25% rule on published code                                   10 of   61 = 16.4%  [4.8%, 30.5%]
+text says ordinary results are wrong, wrong code, usual      29 of   63 = 46.0%  [25.4%, 66.7%]
+text says so, wrong code, proposed                           54 of   63 = 85.7%  [65.1%, 100.0%]
+text says so, published code, usual                           0 of   63 =  0.0%  [0.0%, 0.0%]
+text says so, published code, proposed                       15 of   63 = 23.8%  [11.1%, 38.1%]
+red tests, wrong code, usual                                 20 of   63 = 31.7%  [11.1%, 55.6%]
+red tests, wrong code, proposed                              57 of   63 = 90.5%  [74.6%, 100.0%]
+red tests, published code, usual                              2 of   63 =  3.2%  [0.0%, 7.9%]
+red tests, published code, proposed                          11 of   63 = 17.5%  [6.3%, 30.2%]
+difference on wrong code                                   +30.2%  [+14.3%, +46.0%]
+difference in false alarms                                 +15.9%  [+3.2%, +30.2%]
+tests in final files on wrong code, usual: 1108, defend the mistake 155 (14.0%), catch it 166 (15.0%), files with a defending test 30
+tests in final files on wrong code, proposed: 648, defend the mistake 27 (4.2%), catch it 322 (49.7%), files with a defending test 7
+
+## skbio: 9 functions, 63 runs of each way
+
+alarm on wrong code, usual                                   36 of   63 = 57.1%  [42.9%, 69.8%]
+alarm on wrong code, proposed                                60 of   63 = 95.2%  [85.7%, 100.0%]
+false alarm on published code, usual                         15 of   63 = 23.8%  [14.3%, 31.7%]
+false alarm on published code, proposed                      28 of   63 = 44.4%  [34.9%, 52.4%]
+25% rule on wrong code                                       63 of   63 = 100.0%  [100.0%, 100.0%]
+25% rule on published code                                    4 of   63 =  6.3%  [0.0%, 19.0%]
+text says ordinary results are wrong, wrong code, usual      28 of   63 = 44.4%  [30.2%, 58.7%]
+text says so, wrong code, proposed                           60 of   63 = 95.2%  [85.7%, 100.0%]
+text says so, published code, usual                           2 of   63 =  3.2%  [0.0%, 9.5%]
+text says so, published code, proposed                        7 of   63 = 11.1%  [3.2%, 20.6%]
+red tests, wrong code, usual                                  9 of   63 = 14.3%  [6.3%, 23.8%]
+red tests, wrong code, proposed                              60 of   63 = 95.2%  [85.7%, 100.0%]
+red tests, published code, usual                              0 of   63 =  0.0%  [0.0%, 0.0%]
+red tests, published code, proposed                          12 of   63 = 19.0%  [7.9%, 31.7%]
+difference on wrong code                                   +38.1%  [+25.4%, +52.4%]
+difference in false alarms                                 +20.6%  [+11.1%, +31.7%]
+tests in final files on wrong code, usual: 987, defend the mistake 241 (24.4%), catch it 25 (2.5%), files with a defending test 44
+tests in final files on wrong code, proposed: 619, defend the mistake 4 (0.6%), catch it 394 (63.7%), files with a defending test 1
+
+## thermofeel: 9 functions, 63 runs of each way
+
+alarm on wrong code, usual                                   28 of   63 = 44.4%  [28.6%, 57.1%]
+alarm on wrong code, proposed                                57 of   63 = 90.5%  [76.2%, 100.0%]
+false alarm on published code, usual                         12 of   63 = 19.0%  [9.5%, 28.6%]
+false alarm on published code, proposed                      30 of   63 = 47.6%  [33.3%, 61.9%]
+25% rule on wrong code                                       54 of   59 = 91.5%  [76.9%, 100.0%]
+25% rule on published code                                    7 of   59 = 11.9%  [0.0%, 25.8%]
+text says ordinary results are wrong, wrong code, usual      26 of   63 = 41.3%  [25.4%, 55.6%]
+text says so, wrong code, proposed                           52 of   63 = 82.5%  [60.3%, 100.0%]
+text says so, published code, usual                           0 of   63 =  0.0%  [0.0%, 0.0%]
+text says so, published code, proposed                       18 of   63 = 28.6%  [20.6%, 36.5%]
+red tests, wrong code, usual                                  1 of   63 =  1.6%  [0.0%, 4.8%]
+red tests, wrong code, proposed                              56 of   63 = 88.9%  [73.0%, 100.0%]
+red tests, published code, usual                              0 of   63 =  0.0%  [0.0%, 0.0%]
+red tests, published code, proposed                          14 of   63 = 22.2%  [9.5%, 36.5%]
+difference on wrong code                                   +46.0%  [+39.7%, +52.4%]
+difference in false alarms                                 +28.6%  [+7.9%, +49.2%]
+tests in final files on wrong code, usual: 1124, defend the mistake 301 (26.8%), catch it 0 (0.0%), files with a defending test 40
+tests in final files on wrong code, proposed: 738, defend the mistake 16 (2.2%), catch it 443 (60.0%), files with a defending test 9
+
+status of final files: Counter({('proposed_wrong', 'empty'): 5, ('proposed_right', 'not loaded'): 3, ('proposed_wrong', 'not loaded'): 2, ('proposed_right', 'empty'): 1})

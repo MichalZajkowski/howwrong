@@ -229,6 +229,84 @@ def test_functions_that_numba_compiles_are_listed_not_checked(project, capsys):
     assert data["tests_failing_before_any_change"] == []
 
 
+def test_a_file_that_numba_refuses_twice_is_left_out_as_a_whole(project, capsys, monkeypatch):
+    pytest.importorskip("numba")
+    project({
+        "deep/__init__.py": "from deep.plain import double\nfrom deep.fast import compiled\n",
+        "deep/plain.py": "def double(x):\n    return x * 2.0\n",
+        "deep/fast.py": """
+            from importlib import import_module
+            fast = getattr(import_module("numba"), "njit")  # decided at run time, as in pvlib/spa.py
+
+            @fast
+            def second(x):
+                return x * 1.5
+
+            @fast
+            def third(x):
+                return x + 0.5
+
+            @fast
+            def fourth(x):
+                return x - 0.5
+
+            @fast
+            def compiled(x):
+                return second(x) + third(x) + fourth(x)
+        """,
+        "tests/test_deep.py": """
+            from deep import compiled, double
+
+            def test_double():
+                assert double(3.0) == 6.0
+
+            def test_compiled():
+                assert compiled(1.0) == 3.5
+        """,
+    })
+    whole = []
+    plain_run = runner.Bench.run
+    monkeypatch.setattr(runner.Bench, "run", lambda self, plan, *a, **k: (whole.append(1) if set(plan) == {"watch"} else None) or plain_run(self, plan, *a, **k))
+    _, _, data = run(capsys, "deep", "--mistakes", "0")
+    assert noticed(data) == {"double": (0.001, None)}
+    assert data["compiled_not_checked"] == ["deep.fast:compiled", "deep.fast:fourth", "deep.fast:second", "deep.fast:third"]
+    assert len(whole) <= 3
+
+
+def test_a_result_that_cannot_be_changed_is_not_called_unnoticed(project, capsys):
+    project({
+        "lock.py": """
+            from dataclasses import dataclass
+
+            @dataclass
+            class Handle:
+                value: float
+
+                def __copy__(self):
+                    raise TypeError("a handle cannot be copied")
+
+            def handle(x):
+                return Handle(x * 2.0)
+
+            def double(x):
+                return x * 2.0
+        """,
+        "tests/test_lock.py": """
+            from lock import double, handle
+
+            def test_handle():
+                assert handle(3.0)
+
+            def test_double():
+                assert double(3.0)
+        """,
+    })
+    _, page, data = run(capsys, "lock", "--mistakes", "0")
+    assert noticed(data) == {"double": (None, 1.0), "handle": (None, None)}
+    assert data["result_could_not_be_changed"] == ["lock:handle"]
+    assert "could not multiply, so nothing is known about them: `handle`" in page
+
+
 def test_numba_messages_with_a_relative_path_are_understood():
     known = {"fast:inner": SimpleNamespace(file="/data/pkg/fast.py", line=3, end_line=9), "fast:other": SimpleNamespace(file="/data/pkg/fast.py", line=11, end_line=12)}
     check = SimpleNamespace(watch=list(known), package=SimpleNamespace(functions=known))

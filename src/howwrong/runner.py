@@ -35,6 +35,7 @@ class FunctionResult:
     seconds: float = 0.0
     errors: dict[float, bool | None] = field(default_factory=dict)  # error size -> noticed
     noticed_by: str | None = None
+    unchanged: bool = False  # multiplying had no effect on any result, so nothing can be said
     faults: list[dict] = field(default_factory=list)
     available: int = 0
 
@@ -162,6 +163,7 @@ class Check:
         self.untested: list[str] = []
         self.compiled: list[str] = []
         self.unchecked: list[str] = []
+        self.unchanged: list[str] = []
         self.failing: list[str] = []
         self.unsteady: list[str] = []
         self.overlooked: list[str] = []
@@ -178,7 +180,11 @@ class Check:
         self._control()
         self._error_sizes()
         self._planted()
-        self.unchecked = sorted(k for k, f in self.functions.items() if (f.numerical and not f.errors) or (not f.numerical and f.available and not f.faults))
+        self.unchanged = sorted(k for k, f in self.functions.items() if f.unchanged)
+        for key in self.unchanged:  # "every test passed" says nothing when the result stayed the same
+            self.functions[key].errors.clear()
+        waiting = lambda f: (f.numerical and not f.errors and not f.unchanged) or (not f.numerical and f.available and not f.faults)
+        self.unchecked = sorted(k for k, f in self.functions.items() if waiting(f))
         self.seconds = time.monotonic() - started
         return self
 
@@ -188,7 +194,11 @@ class Check:
         self.watch = watch
         self.say(f"Running the tests once to see which of {len(watch)} functions they reach.")
         base = self.bench.run({"watch": watch}, stop=False)
+        files_seen: set[str] = set()
         while hidden := self._compiled_after_all(base):  # numba refuses the functions we watch
+            files = {known[key].file for key in hidden}
+            hidden |= {k for k in watch if known[k].file in files & files_seen}  # the same file again: leave it out as a whole
+            files_seen |= files
             for key in hidden:
                 known[key].compiled = True
             self.watch = watch = [k for k in watch if k not in hidden]
@@ -307,6 +317,9 @@ class Check:
                 plan = {"watch": [result.key], "select": result.tests, "scale": {"function": result.key, "factor": 1 + size}, "keep": 1}
                 run = self._attempt(result, plan)
                 answer = self._noticed(run)
+                if answer is False and not run.get("changed", True):
+                    result.unchanged = True
+                    return None
                 if answer and run["failures"]:
                     result.noticed_by = run["failures"][0]["test"]
                 result.errors[size] = answer

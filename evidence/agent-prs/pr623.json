@@ -1,0 +1,182 @@
+{
+ "package": "pythermalcomfort",
+ "tests_passing": 30,
+ "tests_failing_before_any_change": [],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 51.8,
+ "runs": 18,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 1,
+ "functions_that_may_be_10_percent_wrong": 0,
+ "planted": {
+  "noticed": 8,
+  "crashed": 2,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {
+  "tests/test_adaptive_ashrae.py::test_cooling_effect_is_applied_per_band": {
+   "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae": [
+    "sum(+17.8,+mul(0.31,v))"
+   ]
+  },
+  "tests/test_adaptive_ashrae.py::test_cooling_effect_steps_where_band_upper_limit_crosses_25": {
+   "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae": [
+    "sum(+17.8,+mul(0.31,v))"
+   ]
+  }
+ },
+ "functions": {
+  "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae": {
+   "tests": 24,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_adaptive_ashrae.py::test_ip_temperature_rounding_preserves_acceptability[True]",
+   "planted": [
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 54,
+     "action": "swap_arguments",
+     "kind": "arguments",
+     "line": 130,
+     "before": "adaptive_cooling_effect(v, to)",
+     "after": "adaptive_cooling_effect(to, v)",
+     "change": 0.045231813041839396,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_cooling_effect_is_applied_per_band",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 56,
+     "action": "drop_right",
+     "kind": "missing term",
+     "line": 132,
+     "before": "SLOPE * t_running_mean + INTERCEPT",
+     "after": "SLOPE * t_running_mean",
+     "change": 0.6334519572953736,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_ip_scalar_comfort_temperatures_round_to_one_decimal",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 135,
+     "action": "flip_operator",
+     "kind": "operator",
+     "line": 132,
+     "before": "SLOPE * t_running_mean",
+     "after": "SLOPE / t_running_mean",
+     "change": 0.26635456110154904,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_issue_500_example_is_not_acceptable_for_either_rounding",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 146,
+     "action": "swap_arguments",
+     "kind": "arguments",
+     "line": 147,
+     "before": "np.where(all_valid, t_cmf, np.nan)",
+     "after": "np.where(t_cmf, all_valid, np.nan)",
+     "change": 0.8450946643717728,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_ip_scalar_comfort_temperatures_round_to_one_decimal",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 63,
+     "action": "drop_right",
+     "kind": "missing term",
+     "line": 149,
+     "before": "t_cmf - 3.5",
+     "after": "t_cmf",
+     "change": 0.12455516014234874,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_ip_scalar_comfort_temperatures_round_to_one_decimal",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 150,
+     "action": "swap_digits",
+     "kind": "constant",
+     "line": 149,
+     "before": "3.5",
+     "after": "5.3",
+     "change": 0.06405693950177938,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_issue_500_example_is_not_acceptable_for_either_rounding",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 69,
+     "action": "flip_operator",
+     "kind": "sign",
+     "line": 155,
+     "before": "t_cmf + 2.5",
+     "after": "t_cmf - 2.5",
+     "change": 0.1779359430604982,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_ip_scalar_comfort_temperatures_round_to_one_decimal",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 73,
+     "action": "flip_operator",
+     "kind": "sign",
+     "line": 157,
+     "before": "tmp_cmf_90_up + np.where(tmp_cmf_90_up >= 25.0, ce, 0.0)",
+     "after": "tmp_cmf_90_up - np.where(tmp_cmf_90_up >= 25.0, ce, 0.0)",
+     "change": 0.08822523903525696,
+     "outcome": "noticed",
+     "test": "tests/test_adaptive_ashrae.py::test_cooling_effect_steps_where_band_upper_limit_crosses_25[0.6-1.2-2.5-tmp_cmf_90_up]",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 301,
+     "action": "flip_compare",
+     "kind": "condition",
+     "line": 164,
+     "before": "to <= tmp_cmf_80_up",
+     "after": "to > tmp_cmf_80_up",
+     "change": 0.03759398496240601,
+     "outcome": "crashed",
+     "test": "tests/test_adaptive_ashrae.py::test_adaptive_ashrae",
+     "error": "RuntimeError"
+    },
+    {
+     "function": "pythermalcomfort.models.adaptive_ashrae:adaptive_ashrae",
+     "node": 306,
+     "action": "flip_compare",
+     "kind": "condition",
+     "line": 167,
+     "before": "to <= tmp_cmf_90_up",
+     "after": "to > tmp_cmf_90_up",
+     "change": 0.03802281368821293,
+     "outcome": "crashed",
+     "test": "tests/test_adaptive_ashrae.py::test_adaptive_ashrae",
+     "error": "RuntimeError"
+    }
+   ]
+  }
+ },
+ "no_test_runs": [],
+ "compiled_not_checked": [],
+ "result_could_not_be_changed": [],
+ "out_of_time": []
+}

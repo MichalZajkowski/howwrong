@@ -1,0 +1,158 @@
+{
+ "package": "pythermalcomfort",
+ "tests_passing": 27,
+ "tests_failing_before_any_change": [],
+ "tests_not_repeatable": [],
+ "test_files_not_run": [],
+ "test_files_not_loaded": [],
+ "seconds": 25.0,
+ "runs": 17,
+ "error_sizes_tried": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "functions_measured": 1,
+ "functions_that_may_be_10_percent_wrong": 0,
+ "planted": {
+  "noticed": 9,
+  "crashed": 0,
+  "missed": 0,
+  "not run": 0,
+  "no effect": 0
+ },
+ "tests_that_repeat_the_formula": {},
+ "functions": {
+  "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces": {
+   "tests": 14,
+   "numerical": true,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+   "planted": [
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 30,
+     "action": "drop_right",
+     "kind": "missing term",
+     "line": 35,
+     "before": "np.power(np.sum(view_factors * np.power(t_surfaces + c_to_k, 4), axis=-1), 0.25) - c_to_k",
+     "after": "np.power(np.sum(view_factors * np.power(t_surfaces + c_to_k, 4), axis=-1), 0.25)",
+     "change": 10.003663003663002,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 30,
+     "action": "flip_operator",
+     "kind": "sign",
+     "line": 35,
+     "before": "np.power(np.sum(view_factors * np.power(t_surfaces + c_to_k, 4), axis=-1), 0.25) - c_to_k",
+     "after": "np.power(np.sum(view_factors * np.power(t_surfaces + c_to_k, 4), axis=-1), 0.25) + c_to_k",
+     "change": 20.010989010989015,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 102,
+     "action": "swap_call",
+     "kind": "statistic",
+     "line": 36,
+     "before": "np.sum(view_factors * np.power(t_surfaces + c_to_k, 4), axis=-1)",
+     "after": "np.mean(view_factors * np.power(t_surfaces + c_to_k, 4), axis=-1)",
+     "change": 2.6446886446886446,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 134,
+     "action": "drop_right",
+     "kind": "missing term",
+     "line": 36,
+     "before": "view_factors * np.power(t_surfaces + c_to_k, 4)",
+     "after": "view_factors",
+     "change": 10.97069597069597,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 134,
+     "action": "flip_operator",
+     "kind": "operator",
+     "line": 36,
+     "before": "view_factors * np.power(t_surfaces + c_to_k, 4)",
+     "after": "view_factors / np.power(t_surfaces + c_to_k, 4)",
+     "change": 11.003663003663005,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 171,
+     "action": "drop_right",
+     "kind": "missing term",
+     "line": 36,
+     "before": "t_surfaces + c_to_k",
+     "after": "t_surfaces",
+     "change": 9.908424908424909,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 171,
+     "action": "flip_operator",
+     "kind": "sign",
+     "line": 36,
+     "before": "t_surfaces + c_to_k",
+     "after": "t_surfaces - c_to_k",
+     "change": 1.9743589743589745,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 172,
+     "action": "slip",
+     "kind": "constant",
+     "line": 36,
+     "before": "4",
+     "after": "5",
+     "change": 34.83150183150183,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    },
+    {
+     "function": "pythermalcomfort.environment.mean_radiant_tmp_surfaces:mean_radiant_tmp_surfaces",
+     "node": 103,
+     "action": "swap_digits",
+     "kind": "constant",
+     "line": 37,
+     "before": "0.25",
+     "after": "0.52",
+     "change": 5208.168498168498,
+     "outcome": "noticed",
+     "test": "tests/test_mean_radiant_tmp_surfaces.py::test_scalar_reference_value",
+     "error": "AssertionError"
+    }
+   ]
+  }
+ },
+ "no_test_runs": [],
+ "compiled_not_checked": [],
+ "result_could_not_be_changed": [],
+ "out_of_time": []
+}

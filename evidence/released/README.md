@@ -4,13 +4,13 @@
 
 | Package | Version | Passing tests | Minutes | Functions measured | A result 10% wrong would pass | Not reached in time |
 |---|---|---:|---:|---:|---:|---:|
-| [fluids](fluids.md) | 1.3.1 | 1,232 | 12 | 456 | 12 | 406 |
-| [pvlib](pvlib.md) | 0.16.2 | 1,428 | 12 | 210 | 7 | 181 |
-| [pyet](pyet.md) | 1.5.0 | 41 | 2 | 49 | 5 | 0 |
-| [pythermalcomfort](pythermalcomfort.md) | 4.9.1 | 1,012 | 12 | 137 | 12 | 23 |
-| [scikit-bio (part)](skbio.md) | 0.7.4 | 784 | 12 | 215 | 16 | 9 |
+| [fluids](fluids.md) | 1.3.1 | 1,232 | 12 | 554 | 12 | 308 |
+| [pvlib](pvlib.md) | 0.16.2 | 1,428 | 12 | 316 | 11 | 75 |
+| [pyet](pyet.md) | 1.5.0 | 41 | 1 | 49 | 5 | 0 |
+| [pythermalcomfort](pythermalcomfort.md) | 4.9.1 | 1,012 | 12 | 158 | 13 | 2 |
+| [scikit-bio (part)](skbio.md) | 0.7.4 | 784 | 12 | 190 | 7 | 14 |
 | [thermofeel](thermofeel.md) | 2.3.0 | 106 | 1 | 60 | 0 | 0 |
-| **Together** | | | | **1,127** | **52** | |
+| **Together** | | | | **1,327** | **48** | |
 
 A function is measured when a passing test runs it and it returns real numbers. Functions that no test runs are listed in the JSON files and are not part of the count.
 
@@ -18,7 +18,7 @@ A function is measured when a passing test runs it and it returns real numbers. 
 
 ## One example where it mattered
 
-In pyet the check lists five functions whose results could double. The only test that runs all five checks that a table comes back. Two of the five, `fao_24` and `kimberly_penman`, differ from the published equations. [Pull request 111](https://github.com/pyet-org/pyet/pull/111) by another user, opened on 23 December 2026, corrects both. `pyet_year.py` takes a made-up year of weather, close to that of the Netherlands, and calculates it with the released code and with the published equations:
+In pyet the check lists five functions whose results could double. The only test that runs all five checks that a table comes back. Two of the five, `fao_24` and `kimberly_penman`, differ from the published equations. [Pull request 111](https://github.com/pyet-org/pyet/pull/111) by another user, opened on 23 December 2026, corrects both, and `penman` too. `pyet_year.py` takes a made-up year of weather, close to that of the Netherlands, and calculates it with the released code and with the published equations:
 
 | Function | pyet 1.5.0 | Published equation | Difference |
 |---|---:|---:|---:|
@@ -34,8 +34,10 @@ python -m pip install pyet==1.5.0 pandas pytest
 python pyet_year.py
 ```
 
-For a whole package, unpack its source archive from PyPI, change into the folder and run for example `howwrong check pyet --tests tests --budget 4m --mistakes 0`. scikit-bio is large, so only the tests of `diversity`, `stats.composition` and `stats.distance` were run.
+For a whole package, unpack its source archive from PyPI, change into the folder and run for example `howwrong check pyet --tests tests --budget 4m --mistakes 0`. scikit-bio is large, so only the functions of `skbio.diversity`, `skbio.stats.composition` and `skbio.stats.distance` were checked, with the tests of these three parts (`--only skbio.diversity skbio.stats.composition skbio.stats.distance`).
 
 pvlib was tested without its optional dependency numba and without the tests in `tests/iotools`, which load data from the internet. Where the last column is not 0, the package is large and the time limit came first.
+
+One later change made the search for tests that repeat a formula faster. It gives the same lists for these six packages.
 
 **One file was rebuilt.** The archive of pythermalcomfort on PyPI does not contain the reference file that `test_jos3_class` reads. Without it the test cannot run and many parts of the JOS-3 model look unprotected although the project does test them. `make_jos3_reference.py` writes the file again from the released code.

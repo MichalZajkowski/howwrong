@@ -5,16 +5,16 @@
  "tests_not_repeatable": [],
  "test_files_not_run": [],
  "test_files_not_loaded": [],
- "seconds": 723.1,
- "runs": 627,
+ "seconds": 723.8,
+ "runs": 562,
  "error_sizes_tried": [
   0.001,
   0.01,
   0.1,
   1.0
  ],
- "functions_measured": 215,
- "functions_that_may_be_10_percent_wrong": 16,
+ "functions_measured": 190,
+ "functions_that_may_be_10_percent_wrong": 7,
  "planted": {
   "noticed": 0,
   "crashed": 0,
@@ -23,24 +23,23 @@
   "no effect": 0
  },
  "tests_that_repeat_the_formula": {
-  "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_inv_simpson": {
+  "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_inv_simpson": {
    "skbio.diversity.alpha._base:dominance": [
     "sum(pow(div(v,sum(v)),2))",
-    "pow(div(v,sum(v)),2)",
-    "div(v,sum(v))"
+    "pow(div(v,sum(v)),2)"
    ]
   },
-  "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_kempton_taylor_q": {
+  "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_kempton_taylor_q": {
    "skbio.diversity.alpha._base:kempton_taylor_q": [
     "log(div(v,v))"
    ]
   },
-  "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson_e": {
+  "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson_e": {
    "skbio.diversity.alpha._base:simpson_e": [
     "div(1,mul(v,v))"
    ]
   },
-  "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permanova.py::PermanovaGpuHostTests::test_assemble_fp_matches_cython": {
+  "skbio/stats/distance/tests/test_permanova.py::PermanovaGpuHostTests::test_assemble_fp_matches_cython": {
    "skbio.stats.distance._permanova:permanova": [
     "div(sum(pow(v,2)),v)",
     "sum(pow(v,2))"
@@ -48,62 +47,6 @@
   }
  },
  "functions": {
-  "skbio._config:_resolve_engine": {
-   "tests": 137,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio._config:get_config": {
-   "tests": 113,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.binaries._distance:permanova_available": {
-   "tests": 30,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.binaries._ordination:pcoa_fsvd_available": {
-   "tests": 3,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.binaries._util:_get_new_skbb_dll": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.binaries._util:get_api_version": {
-   "tests": 33,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.binaries._util:get_dll": {
-   "tests": 33,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
   "skbio.diversity._block:_block_compute": {
    "tests": 2,
    "numerical": false,
@@ -157,7 +100,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/tests/test_driver.py::AlphaDiversityTests::test_faith_pd",
+   "first_test_to_notice": "skbio/diversity/tests/test_driver.py::AlphaDiversityTests::test_faith_pd",
    "planted": []
   },
   "skbio.diversity._driver:beta_diversity": {
@@ -237,7 +180,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
    "planted": []
   },
   "skbio.diversity.alpha._ace:_number_rare": {
@@ -269,7 +212,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_ace.py::AceTests::test_ace",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_ace.py::AceTests::test_ace",
    "planted": []
   },
   "skbio.diversity.alpha._base:_entropy": {
@@ -277,7 +220,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:_perplexity": {
@@ -285,7 +228,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:_validate_alpha": {
@@ -301,7 +244,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_berger_parker_d",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_berger_parker_d",
    "planted": []
   },
   "skbio.diversity.alpha._base:brillouin_d": {
@@ -309,7 +252,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_brillouin_d",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_brillouin_d",
    "planted": []
   },
   "skbio.diversity.alpha._base:dominance": {
@@ -317,7 +260,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_dominance",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_dominance",
    "planted": []
   },
   "skbio.diversity.alpha._base:doubles": {
@@ -333,7 +276,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_enspie",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_enspie",
    "planted": []
   },
   "skbio.diversity.alpha._base:esty_ci": {
@@ -341,7 +284,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_esty_ci",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_esty_ci",
    "planted": []
   },
   "skbio.diversity.alpha._base:fisher_alpha": {
@@ -349,7 +292,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_fisher_alpha",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_fisher_alpha",
    "planted": []
   },
   "skbio.diversity.alpha._base:goods_coverage": {
@@ -357,7 +300,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_goods_coverage",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_goods_coverage",
    "planted": []
   },
   "skbio.diversity.alpha._base:heip_e": {
@@ -365,7 +308,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:hill": {
@@ -373,7 +316,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_hill",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_hill",
    "planted": []
   },
   "skbio.diversity.alpha._base:inv_simpson": {
@@ -381,7 +324,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_hill",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_hill",
    "planted": []
   },
   "skbio.diversity.alpha._base:kempton_taylor_q": {
@@ -389,7 +332,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_kempton_taylor_q",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_kempton_taylor_q",
    "planted": []
   },
   "skbio.diversity.alpha._base:margalef": {
@@ -397,7 +340,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_margalef",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_margalef",
    "planted": []
   },
   "skbio.diversity.alpha._base:mcintosh_d": {
@@ -405,7 +348,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_mcintosh_d",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_mcintosh_d",
    "planted": []
   },
   "skbio.diversity.alpha._base:mcintosh_e": {
@@ -413,7 +356,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_mcintosh_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_mcintosh_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:menhinick": {
@@ -421,7 +364,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_menhinick",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_menhinick",
    "planted": []
   },
   "skbio.diversity.alpha._base:michaelis_menten_fit": {
@@ -429,7 +372,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_michaelis_menten_fit",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_michaelis_menten_fit",
    "planted": []
   },
   "skbio.diversity.alpha._base:observed_features": {
@@ -453,7 +396,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_pielou_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_pielou_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:renyi": {
@@ -461,7 +404,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_renyi",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_renyi",
    "planted": []
   },
   "skbio.diversity.alpha._base:robbins": {
@@ -469,7 +412,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_robbins",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_robbins",
    "planted": []
   },
   "skbio.diversity.alpha._base:shannon": {
@@ -477,7 +420,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_heip_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:simpson": {
@@ -485,7 +428,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson",
    "planted": []
   },
   "skbio.diversity.alpha._base:simpson_d": {
@@ -493,7 +436,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson_d",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson_d",
    "planted": []
   },
   "skbio.diversity.alpha._base:simpson_e": {
@@ -501,7 +444,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson_e",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_simpson_e",
    "planted": []
   },
   "skbio.diversity.alpha._base:singles": {
@@ -525,7 +468,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_strong",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_strong",
    "planted": []
   },
   "skbio.diversity.alpha._base:tsallis": {
@@ -533,7 +476,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_base.py::BaseTests::test_tsallis",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_base.py::BaseTests::test_tsallis",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao1_var": {
@@ -541,7 +484,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.01,
    "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao1_var_bias_corrected": {
@@ -549,7 +492,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.01,
    "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao1_var_no_doubletons": {
@@ -557,7 +500,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.01,
    "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao1_var_no_singletons": {
@@ -565,7 +508,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.1,
    "largest_error_missed": 0.01,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_var",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao1_var_uncorrected": {
@@ -573,7 +516,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.1,
    "largest_error_missed": 0.01,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao_confidence_no_singletons": {
@@ -581,7 +524,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.1,
    "largest_error_missed": 0.01,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:_chao_confidence_with_singletons": {
@@ -589,7 +532,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.01,
    "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:chao1": {
@@ -597,7 +540,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1",
    "planted": []
   },
   "skbio.diversity.alpha._chao1:chao1_ci": {
@@ -605,7 +548,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.01,
    "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_chao1.py::Chao1Tests::test_chao1_ci",
    "planted": []
   },
   "skbio.diversity.alpha._gini:_lorenz_curve": {
@@ -613,7 +556,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_gini.py::GiniTests::test_gini_index",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_gini.py::GiniTests::test_gini_index",
    "planted": []
   },
   "skbio.diversity.alpha._gini:_lorenz_curve_integrator": {
@@ -621,7 +564,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_gini.py::GiniTests::test_gini_index",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_gini.py::GiniTests::test_gini_index",
    "planted": []
   },
   "skbio.diversity.alpha._gini:gini_index": {
@@ -629,7 +572,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_gini.py::GiniTests::test_gini_index",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_gini.py::GiniTests::test_gini_index",
    "planted": []
   },
   "skbio.diversity.alpha._lladser:_expand_counts": {
@@ -645,7 +588,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_ci_from_r",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_ci_from_r",
    "planted": []
   },
   "skbio.diversity.alpha._lladser:_ul_confidence_bounds": {
@@ -653,7 +596,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_ci_from_r",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_ci_from_r",
    "planted": []
   },
   "skbio.diversity.alpha._lladser:lladser_ci": {
@@ -661,7 +604,7 @@
    "numerical": true,
    "smallest_error_noticed": 1.0,
    "largest_error_missed": 0.1,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_ci_f3",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_ci_f3",
    "planted": []
   },
   "skbio.diversity.alpha._lladser:lladser_pe": {
@@ -669,7 +612,7 @@
    "numerical": true,
    "smallest_error_noticed": 1.0,
    "largest_error_missed": 0.1,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_pe",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_lladser.py::LladserTests::test_lladser_pe",
    "planted": []
   },
   "skbio.diversity.alpha._pd:_faith_pd": {
@@ -677,7 +620,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
    "planted": []
   },
   "skbio.diversity.alpha._pd:_phydiv": {
@@ -685,7 +628,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::PhyDivTests::test_phydiv_rooted_unweighted",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_pd.py::PhyDivTests::test_phydiv_rooted_unweighted",
    "planted": []
   },
   "skbio.diversity.alpha._pd:_setup_pd": {
@@ -693,7 +636,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
    "planted": []
   },
   "skbio.diversity.alpha._pd:faith_pd": {
@@ -701,7 +644,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
    "planted": []
   },
   "skbio.diversity.alpha._pd:phydiv": {
@@ -709,7 +652,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::PhyDivTests::test_phydiv_rooted_unweighted",
+   "first_test_to_notice": "skbio/diversity/alpha/tests/test_pd.py::PhyDivTests::test_phydiv_rooted_unweighted",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_get_tip_indices": {
@@ -725,7 +668,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/tests/test_driver.py::BetaDiversityTests::test_weighted_unifrac",
+   "first_test_to_notice": "skbio/diversity/tests/test_driver.py::BetaDiversityTests::test_weighted_unifrac",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_setup_multiple_unweighted_unifrac": {
@@ -749,7 +692,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_minimal_trees",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_minimal_trees",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_unweighted_unifrac": {
@@ -757,7 +700,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_unweighted_minimal_trees",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_unweighted_minimal_trees",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_unweighted_unifrac_pdist_numba": {
@@ -765,7 +708,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_unweighted_unifrac_engine_numba_larger_random",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_unweighted_unifrac_engine_numba_larger_random",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_weighted_unifrac": {
@@ -773,7 +716,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_minimal_trees",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_minimal_trees",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_weighted_unifrac_branch_correction": {
@@ -781,7 +724,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_normalized_root_not_observed",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_normalized_root_not_observed",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_weighted_unifrac_normalized": {
@@ -789,7 +732,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_normalized_root_not_observed",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_normalized_root_not_observed",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:_weighted_unifrac_pdist_numba": {
@@ -797,7 +740,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_unifrac_engine_numba_larger_random",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_unifrac_engine_numba_larger_random",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:unweighted_unifrac": {
@@ -805,7 +748,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_unweighted_minimal_trees",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_unweighted_minimal_trees",
    "planted": []
   },
   "skbio.diversity.beta._unifrac:weighted_unifrac": {
@@ -813,911 +756,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_minimal_trees",
-   "planted": []
-  },
-  "skbio.embedding._protein:_validate_protein": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._fileobject:CompressedMixin.closed": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._fileobject:is_binary_file": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:AutoCompressor.get_reader": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:BZ2Compressor.can_read": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:BufferedIOSource.can_read": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:BufferedIOSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:BufferedIOSource.get_reader": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:BytesIOSource.can_read": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:BytesIOSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:FilePathSource.can_read": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:FilePathSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:FilePathSource.get_reader": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:GzipCompressor.can_read": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:HTTPSource.can_read": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:IOSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:IterableSource.can_read": {
-   "tests": 16,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:IterableSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:IterableSource.get_reader": {
-   "tests": 16,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:IterableSource.get_writer": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:TextIOSource.can_read": {
-   "tests": 141,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:TextIOSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:TextIOSource.get_reader": {
-   "tests": 141,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:WrappedTemporaryFileSource.can_read": {
-   "tests": 16,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:WrappedTemporaryFileSource.can_write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:_compressors": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:get_compression_handler": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io._iosources:get_io_sources": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:Read.__get__": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:Read._make_docstring": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:Write.__get__": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:Write._generate_write_method": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:Write._make_docstring": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:_docstring_vars": {
-   "tests": 3,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.descriptors:_extra_kwargs_docs": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.binary_dm:_binary_dm_sniffer": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.lsmat:_find_header": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.lsmat:_lsmat_sniffer": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.lsmat:_lsmat_to_distance_matrix": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.lsmat:_lsmat_to_matrix": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.lsmat:_parse_header": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.newick:_newick_sniffer": {
-   "tests": 141,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.newick:_newick_to_tree_node": {
-   "tests": 141,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.format.phylip_dm:_phylip_dm_sniffer": {
-   "tests": 31,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format._pop_io_kwargs": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format._setup_file_args": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format._setup_locals": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.is_binary_format": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.name": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.reader": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.readers": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.sniffer": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.sniffer_function": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.writer": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:Format.writers": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._find_io_kwargs": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._find_matches": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._formats_for_docs": {
-   "tests": 3,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._get_rw": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._import_paths": {
-   "tests": 3,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._init_reader": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._read_ret": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry._reduce_formats": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.create_format": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.get_reader": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.get_writer": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.list_read_formats": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.list_write_formats": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.read": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.sniff": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:IORegistry.write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:create_format": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:read": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.registry:write": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.util:_munge_file": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.io.util:_resolve": {
-   "tests": 172,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.metadata._enan:_float_to_int": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.metadata._interval:IntervalMetadata._rebuild_tree": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.metadata._mixin:PositionalMetadataMixin._get_positional_metadata_index": {
-   "tests": 6,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._alphabet:_alphabet_to_hashes": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._alphabet:_encode_alphabet": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._dna:DNA.complement_map": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._dna:DNA.default_gap_char": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._dna:DNA.definite_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._dna:DNA.degenerate_map": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._dna:DNA.gap_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._genetic_code:GeneticCode._index_to_codon": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._grammared_sequence:GrammaredSequence._validation_mask": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._grammared_sequence:GrammaredSequence.alphabet": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._grammared_sequence:GrammaredSequence.degenerate_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._grammared_sequence:GrammaredSequenceMeta.__new__": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._protein:Protein.alphabet": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._protein:Protein.default_gap_char": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._protein:Protein.definite_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._protein:Protein.degenerate_map": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._protein:Protein.gap_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._protein:Protein.stop_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._rna:RNA.complement_map": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._rna:RNA.default_gap_char": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._rna:RNA.definite_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._rna:RNA.degenerate_map": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._rna:RNA.gap_chars": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._sequence:Sequence.__array_interface__": {
-   "tests": 3,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._sequence:Sequence.__len__": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._sequence:Sequence._positional_metadata_axis_len_": {
-   "tests": 6,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._sequence:Sequence.values": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence._substitution:_vector_to_matrix": {
-   "tests": 784,
-   "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence.distance:_build_dm": {
-   "tests": 3,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_from_iterable_skbio_hamming_metric_with_metadata",
-   "planted": []
-  },
-  "skbio.sequence.distance:_hamming": {
-   "tests": 3,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_from_iterable_skbio_hamming_metric_with_metadata",
-   "planted": []
-  },
-  "skbio.sequence.distance:_metric_specs": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.sequence.distance:hamming": {
-   "tests": 3,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_from_iterable_skbio_hamming_metric_with_metadata",
-   "planted": []
-  },
-  "skbio.stats._misc:_pprint_strs": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.stats._subsample:subsample_counts": {
-   "tests": 4,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_minimal_trees",
    "planted": []
   },
   "skbio.stats.composition._ancom:_log_compare": {
@@ -1725,7 +764,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.1,
    "largest_error_missed": 0.01,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancom.py::AncomTests::test_ancom_tau",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancom.py::AncomTests::test_ancom_tau",
    "planted": []
   },
   "skbio.stats.composition._ancom:ancom": {
@@ -1733,7 +772,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancom.py::AncomTests::test_ancom_alt_percentiles",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancom.py::AncomTests::test_ancom_alt_percentiles",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.__getitem__": {
@@ -1741,7 +780,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.__repr__": {
@@ -1757,7 +796,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult._posthoc_estimable": {
@@ -1781,7 +820,7 @@
    "numerical": true,
    "smallest_error_noticed": 1.0,
    "largest_error_missed": 0.1,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.dunnett_test": {
@@ -1789,7 +828,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.global_test": {
@@ -1797,7 +836,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.pairwise_test": {
@@ -1805,7 +844,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.result": {
@@ -1813,7 +852,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ANCOMBCResult.trend_test": {
@@ -1821,7 +860,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_ancombc_core": {
@@ -1837,7 +876,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_apply_pinv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_apply_pinv",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_covariance": {
@@ -1845,7 +884,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_covariance",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_covariance",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_grouped_var_cov": {
@@ -1853,7 +892,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_pvalues": {
@@ -1861,7 +900,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_pvalues",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_pvalues",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_residual_sparse": {
@@ -1869,7 +908,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_residual_sparse",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_residual_sparse",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_statistics": {
@@ -1877,7 +916,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_var_cov": {
@@ -1885,7 +924,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_var_cov",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_var_cov",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_calc_variance": {
@@ -1893,7 +932,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_var_cov",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_var_cov",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_coef_estimable": {
@@ -1909,7 +948,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_constrain_est_identity": {
@@ -1917,7 +956,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::PostHocTests::test_constrain_est_identity",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::PostHocTests::test_constrain_est_identity",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_dunn_global": {
@@ -1925,7 +964,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::PostHocTests::test_dunn_bootstrap_counts",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::PostHocTests::test_dunn_bootstrap_counts",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_dunnett_test": {
@@ -1933,7 +972,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_estimate_bias_em": {
@@ -1941,7 +980,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_estimate_bias_var": {
@@ -1949,7 +988,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_estimate_params": {
@@ -1957,7 +996,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_dense_corrected",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_dense_corrected",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_estimate_params_dense": {
@@ -1965,7 +1004,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_estimate_params_sparse": {
@@ -1973,7 +1012,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_global_stats": {
@@ -1981,7 +1020,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_statistical_helpers",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_statistical_helpers",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_global_test": {
@@ -1989,7 +1028,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::AncombcTests::test_ancombc_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_group_covmat": {
@@ -1997,7 +1036,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_statistical_helpers",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_statistical_helpers",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_init_bias_params": {
@@ -2005,7 +1044,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_invert_singular": {
@@ -2013,7 +1052,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_l_infty": {
@@ -2021,7 +1060,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_lstsq_dense": {
@@ -2029,7 +1068,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_calc_statistics",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_lstsq_sparse": {
@@ -2037,7 +1076,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_sparse_direct",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_sparse_direct",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_lstsq_sparse_batch": {
@@ -2045,7 +1084,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_mdfdr_dunnett": {
@@ -2053,7 +1092,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_rank_deficient_posthoc",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_rank_deficient_posthoc",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_mdfdr_pairwise": {
@@ -2061,7 +1100,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_rank_deficient_posthoc",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_rank_deficient_posthoc",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_pairwise_test": {
@@ -2069,7 +1108,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_prep_trend_projection": {
@@ -2077,7 +1116,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::PostHocTests::test_constrain_est_identity",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::PostHocTests::test_constrain_est_identity",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_r_fit_info": {
@@ -2093,7 +1132,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_numerical_fallbacks",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_numerical_fallbacks",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_sample_fractions": {
@@ -2101,7 +1140,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_sample_bias",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_sample_bias",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_solve_sparse": {
@@ -2109,7 +1148,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_sparse_direct",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_sparse_direct",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_solve_sparse_batch": {
@@ -2117,7 +1156,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_sparse_direct",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_params_sparse_direct",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_solve_sparse_iter": {
@@ -2125,7 +1164,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_transform_data": {
@@ -2133,7 +1172,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_transform_data",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_transform_data",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_trend_test": {
@@ -2141,7 +1180,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::Ancombc2Tests::test_ancombc2_atlas",
    "planted": []
   },
   "skbio.stats.composition._ancombc:_validate_grouping": {
@@ -2157,7 +1196,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_statistical_helpers",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_statistical_helpers",
    "planted": []
   },
   "skbio.stats.composition._ancombc:ancombc": {
@@ -2189,7 +1228,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr",
    "planted": []
   },
   "skbio.stats.composition._base:_alr_inv": {
@@ -2197,7 +1236,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:_closure": {
@@ -2205,7 +1244,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:_closure_two": {
@@ -2221,7 +1260,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._base:_clr_inv": {
@@ -2229,7 +1268,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_clr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_clr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:_gram_schmidt_basis": {
@@ -2237,7 +1276,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr",
    "planted": []
   },
   "skbio.stats.composition._base:_ilr": {
@@ -2245,7 +1284,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr",
    "planted": []
   },
   "skbio.stats.composition._base:_ilr_inv": {
@@ -2253,7 +1292,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr_basis_isomorphism",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr_basis_isomorphism",
    "planted": []
   },
   "skbio.stats.composition._base:_not_centered": {
@@ -2269,7 +1308,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::VLRTests::test_pairwise_vlr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::VLRTests::test_pairwise_vlr",
    "planted": []
   },
   "skbio.stats.composition._base:_rclr": {
@@ -2277,7 +1316,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._base:_rclr_inv": {
@@ -2285,7 +1324,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::RCLRTests::test_rclr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::RCLRTests::test_rclr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:_robust_vlr": {
@@ -2293,7 +1332,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::VLRTests::test_robust_vlr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::VLRTests::test_robust_vlr",
    "planted": []
   },
   "skbio.stats.composition._base:_swap_axis": {
@@ -2309,7 +1348,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::VLRTests::test_vlr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::VLRTests::test_vlr",
    "planted": []
   },
   "skbio.stats.composition._base:alr": {
@@ -2317,7 +1356,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr",
    "planted": []
   },
   "skbio.stats.composition._base:alr_inv": {
@@ -2325,7 +1364,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:centralize": {
@@ -2333,7 +1372,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_centralize",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_centralize",
    "planted": []
   },
   "skbio.stats.composition._base:closure": {
@@ -2341,7 +1380,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_closure",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_closure",
    "planted": []
   },
   "skbio.stats.composition._base:clr": {
@@ -2349,7 +1388,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._base:clr_inv": {
@@ -2357,7 +1396,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_clr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_clr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:ilr": {
@@ -2365,7 +1404,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr",
    "planted": []
   },
   "skbio.stats.composition._base:ilr_inv": {
@@ -2373,7 +1412,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr_basis_isomorphism",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_ilr_basis_isomorphism",
    "planted": []
   },
   "skbio.stats.composition._base:inner": {
@@ -2381,7 +1420,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_inner",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_inner",
    "planted": []
   },
   "skbio.stats.composition._base:multi_replace": {
@@ -2389,7 +1428,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_multi_replace",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_multi_replace",
    "planted": []
   },
   "skbio.stats.composition._base:pairwise_vlr": {
@@ -2405,7 +1444,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_perturb",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_perturb",
    "planted": []
   },
   "skbio.stats.composition._base:perturb_inv": {
@@ -2413,7 +1452,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_centralize",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_centralize",
    "planted": []
   },
   "skbio.stats.composition._base:power": {
@@ -2421,7 +1460,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_power",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_power",
    "planted": []
   },
   "skbio.stats.composition._base:rclr": {
@@ -2429,7 +1468,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_estimate_bias_em",
    "planted": []
   },
   "skbio.stats.composition._base:rclr_inv": {
@@ -2437,7 +1476,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::RCLRTests::test_rclr_inv",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::RCLRTests::test_rclr_inv",
    "planted": []
   },
   "skbio.stats.composition._base:sbp_basis": {
@@ -2445,7 +1484,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_sbp_basis_elementwise",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::CompositionTests::test_sbp_basis_elementwise",
    "planted": []
   },
   "skbio.stats.composition._base:tree_basis": {
@@ -2461,7 +1500,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::VLRTests::test_robust_vlr",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_base.py::VLRTests::test_robust_vlr",
    "planted": []
   },
   "skbio.stats.composition._dirmult:_dirmult_draw": {
@@ -2469,7 +1508,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultTTestTests::test_dirmult_ttest_demo",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultTTestTests::test_dirmult_ttest_demo",
    "planted": []
   },
   "skbio.stats.composition._dirmult:dirmult_lme": {
@@ -2477,7 +1516,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_p_adjust",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_p_adjust",
    "planted": []
   },
   "skbio.stats.composition._dirmult:dirmult_ttest": {
@@ -2485,7 +1524,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultTTestTests::test_dirmult_ttest_demo",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultTTestTests::test_dirmult_ttest_demo",
    "planted": []
   },
   "skbio.stats.composition._lme:_RandIntDesign._grid_point": {
@@ -2493,7 +1532,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_toy_data_depth",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_toy_data_depth",
    "planted": []
   },
   "skbio.stats.composition._lme:_RandIntDesign.summarize": {
@@ -2501,7 +1540,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
    "planted": []
   },
   "skbio.stats.composition._lme:_randint_applicable": {
@@ -2517,7 +1556,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
    "planted": []
   },
   "skbio.stats.composition._lme:_randint_fit_block": {
@@ -2525,7 +1564,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
    "planted": []
   },
   "skbio.stats.composition._lme:_randint_llf": {
@@ -2533,7 +1572,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
    "planted": []
   },
   "skbio.stats.composition._lme:_randint_profile": {
@@ -2541,7 +1580,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
    "planted": []
   },
   "skbio.stats.composition._lme:_randint_scan": {
@@ -2557,7 +1596,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
+   "first_test_to_notice": "skbio/stats/composition/tests/test_dirmult.py::DirMultLMETests::test_dirmult_lme_randint_matches_mixedlm",
    "planted": []
   },
   "skbio.stats.composition._utils:_adjust_pvalues": {
@@ -2571,9 +1610,9 @@
   "skbio.stats.composition._utils:_build_dmatrix": {
    "tests": 32,
    "numerical": true,
-   "smallest_error_noticed": 0.001,
+   "smallest_error_noticed": null,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_ancombc.py::CoreTests::test_core_estimability_guards",
+   "first_test_to_notice": null,
    "planted": []
   },
   "skbio.stats.composition._utils:_check_grouping": {
@@ -2587,9 +1626,9 @@
   "skbio.stats.composition._utils:_check_metadata": {
    "tests": 34,
    "numerical": true,
-   "smallest_error_noticed": 0.001,
+   "smallest_error_noticed": null,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_utils.py::UtilsTests::test_check_metadata",
+   "first_test_to_notice": null,
    "planted": []
   },
   "skbio.stats.composition._utils:_check_sig_test": {
@@ -2621,15 +1660,15 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_anosim.py::TestANOSIM::test_no_permutations",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_anosim.py::TestANOSIM::test_no_permutations",
    "planted": []
   },
   "skbio.stats.distance._anosim:anosim": {
    "tests": 6,
    "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "skbio/stats/distance/tests/test_anosim.py::TestANOSIM::test_no_permutations",
    "planted": []
   },
   "skbio.stats.distance._base:DistanceMatrix._copy": {
@@ -2661,7 +1700,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::DistanceMatrixTests::test_to_series_2x2",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::DistanceMatrixTests::test_to_series_2x2",
    "planted": []
   },
   "skbio.stats.distance._base:PairwiseMatrix.T": {
@@ -2693,7 +1732,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_getitem_by_id",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_getitem_by_id",
    "planted": []
   },
   "skbio.stats.distance._base:PairwiseMatrix.__ne__": {
@@ -2781,7 +1820,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_between",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_between",
    "planted": []
   },
   "skbio.stats.distance._base:PairwiseMatrix.between": {
@@ -2789,7 +1828,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_between",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_between",
    "planted": []
   },
   "skbio.stats.distance._base:PairwiseMatrix.copy": {
@@ -2861,7 +1900,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_filter_asymmetric",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_filter_asymmetric",
    "planted": []
   },
   "skbio.stats.distance._base:PairwiseMatrix.shape": {
@@ -2885,7 +1924,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_to_data_frame_3x3",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_to_data_frame_3x3",
    "planted": []
   },
   "skbio.stats.distance._base:PairwiseMatrix.transpose": {
@@ -2901,7 +1940,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_within",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_within",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix.T": {
@@ -2917,7 +1956,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/tests/test_driver.py::BetaDiversityTests::test_braycurtis",
+   "first_test_to_notice": "skbio/diversity/tests/test_driver.py::BetaDiversityTests::test_braycurtis",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix._copy": {
@@ -2933,7 +1972,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_filter_scalar_uniform_diagonal_preserved",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_filter_scalar_uniform_diagonal_preserved",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix._init_data": {
@@ -2965,7 +2004,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_matrix_from_matrix",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_matrix_from_matrix",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix._subset_to_dataframe": {
@@ -2973,7 +2012,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_subset_to_dataframe",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_subset_to_dataframe",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix.as_condensed": {
@@ -3013,7 +2052,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_filter_scalar_uniform_diagonal_preserved",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_filter_scalar_uniform_diagonal_preserved",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix.from_iterable": {
@@ -3029,7 +2068,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::DistanceMatrixTests::test_permute_condensed",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::DistanceMatrixTests::test_permute_condensed",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix.redundant_form": {
@@ -3037,7 +2076,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_getitem_ndarray_indexing",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_getitem_ndarray_indexing",
    "planted": []
   },
   "skbio.stats.distance._base:SymmetricMatrix.transpose": {
@@ -3075,9 +2114,9 @@
   "skbio.stats.distance._base:_expand_condensed": {
    "tests": 95,
    "numerical": true,
-   "smallest_error_noticed": 0.001,
+   "smallest_error_noticed": 0.01,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_unifrac_engine_numba_normalized_matches_cython",
+   "first_test_to_notice": "skbio/diversity/beta/tests/test_unifrac.py::UnifracTests::test_weighted_unifrac_engine_numba_normalized_matches_cython",
    "planted": []
   },
   "skbio.stats.distance._base:_get_element_from_condensed": {
@@ -3085,7 +2124,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_getitem_by_id_pair",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_getitem_by_id_pair",
    "planted": []
   },
   "skbio.stats.distance._base:_get_keys": {
@@ -3101,7 +2140,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_get_row_from_condensed",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_get_row_from_condensed",
    "planted": []
   },
   "skbio.stats.distance._base:_preprocess_input": {
@@ -3109,7 +2148,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::CategoricalStatsHelperFunctionTests::test_preprocess_input_with_valid_input",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::CategoricalStatsHelperFunctionTests::test_preprocess_input_with_valid_input",
    "planted": []
   },
   "skbio.stats.distance._base:_preprocess_input_sng": {
@@ -3123,9 +2162,9 @@
   "skbio.stats.distance._base:_run_monte_carlo_stats": {
    "tests": 63,
    "numerical": true,
-   "smallest_error_noticed": 0.01,
+   "smallest_error_noticed": null,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_anosim.py::TestANOSIM::test_no_permutations",
+   "first_test_to_notice": null,
    "planted": []
   },
   "skbio.stats.distance._base:_vec_to_shape": {
@@ -3141,7 +2180,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_filter_missing_ids_strict_false",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::SymmetricMatrixTests::test_filter_missing_ids_strict_false",
    "planted": []
   },
   "skbio.stats.distance._base:randdm": {
@@ -3155,17 +2194,17 @@
   "skbio.stats.distance._bioenv:_scale": {
    "tests": 10,
    "numerical": true,
-   "smallest_error_noticed": 0.001,
+   "smallest_error_noticed": null,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_bioenv.py::BIOENVTests::test_scale_multiple_columns",
+   "first_test_to_notice": null,
    "planted": []
   },
   "skbio.stats.distance._bioenv:bioenv": {
    "tests": 8,
    "numerical": true,
-   "smallest_error_noticed": 0.001,
+   "smallest_error_noticed": 0.01,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_bioenv.py::BIOENVTests::test_bioenv_all_columns_explicit",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_bioenv.py::BIOENVTests::test_bioenv_all_columns_explicit",
    "planted": []
   },
   "skbio.stats.distance._mantel:_device": {
@@ -3181,7 +2220,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_mantel.py::InternalMantelTests::test_pearsonr_full",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_mantel.py::InternalMantelTests::test_pearsonr_full",
    "planted": []
   },
   "skbio.stats.distance._mantel:_mantel_stats_pearson_flat": {
@@ -3189,7 +2228,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_mantel.py::InternalMantelTests::test_pearsonr_full",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_mantel.py::InternalMantelTests::test_pearsonr_full",
    "planted": []
   },
   "skbio.stats.distance._mantel:_mantel_stats_pearson_xp": {
@@ -3197,7 +2236,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_mantel.py::MantelArrayAPITests::test_mantel_stats_pearson_xp_numpy_backend",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_mantel.py::MantelArrayAPITests::test_mantel_stats_pearson_xp_numpy_backend",
    "planted": []
   },
   "skbio.stats.distance._mantel:_mantel_stats_spearman": {
@@ -3205,7 +2244,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_mantel.py::InternalMantelTests::test_spearmanr_full",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_mantel.py::InternalMantelTests::test_spearmanr_full",
    "planted": []
   },
   "skbio.stats.distance._mantel:_order_dms": {
@@ -3245,7 +2284,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_mantel.py::MantelTests::test_comparing_same_matrices",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_mantel.py::MantelTests::test_comparing_same_matrices",
    "planted": []
   },
   "skbio.stats.distance._mantel:pwmantel": {
@@ -3253,7 +2292,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_mantel.py::PairwiseMantelTests::test_duplicate_dms",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_mantel.py::PairwiseMantelTests::test_duplicate_dms",
    "planted": []
   },
   "skbio.stats.distance._mantel_gpu:_perm_order": {
@@ -3277,15 +2316,15 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permanova.py::PERMANOVATests::test_call_no_permutations",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permanova.py::PERMANOVATests::test_call_no_permutations",
    "planted": []
   },
   "skbio.stats.distance._permanova:_permanova_array_api": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permanova.py::PermanovaArrayAPITests::test_permanova_array_api_numpy_backend",
    "planted": []
   },
   "skbio.stats.distance._permanova:_permanova_sW_xp": {
@@ -3293,7 +2332,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permanova.py::PermanovaArrayAPITests::test_permanova_array_api_numpy_backend",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permanova.py::PermanovaArrayAPITests::test_permanova_array_api_numpy_backend",
    "planted": []
   },
   "skbio.stats.distance._permanova:_run_permanova_rowtile_nb": {
@@ -3301,15 +2340,15 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permanova.py::InternalPERMANOVATests::test_permanova_condensed_nb_matches_cython",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permanova.py::InternalPERMANOVATests::test_permanova_condensed_nb_matches_cython",
    "planted": []
   },
   "skbio.stats.distance._permanova:permanova": {
    "tests": 32,
    "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
+   "smallest_error_noticed": 0.001,
+   "largest_error_missed": null,
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permanova.py::PERMANOVATests::test_call_no_permutations",
    "planted": []
   },
   "skbio.stats.distance._permanova_gpu:_assemble_fp": {
@@ -3317,7 +2356,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permanova.py::PermanovaGpuHostTests::test_assemble_fp_matches_cython",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permanova.py::PermanovaGpuHostTests::test_assemble_fp_matches_cython",
    "planted": []
   },
   "skbio.stats.distance._permanova_gpu:_permutation_batch": {
@@ -3331,9 +2370,9 @@
   "skbio.stats.distance._permdisp:_compute_groups": {
    "tests": 30,
    "numerical": true,
-   "smallest_error_noticed": 0.001,
+   "smallest_error_noticed": null,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permdisp.py::PERMDISPTests::test_centroid_normal",
+   "first_test_to_notice": null,
    "planted": []
   },
   "skbio.stats.distance._permdisp:_run_permdisp_numba": {
@@ -3341,14 +2380,14 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permdisp.py::PERMDISPEngineTests::test_centroid_matches_cython",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_permdisp.py::PERMDISPEngineTests::test_centroid_matches_cython",
    "planted": []
   },
   "skbio.stats.distance._permdisp:permdisp": {
    "tests": 26,
    "numerical": true,
    "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
+   "largest_error_missed": null,
    "first_test_to_notice": null,
    "planted": []
   },
@@ -3357,7 +2396,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_filter_asymmetric",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::PairwiseMatrixTests::test_filter_asymmetric",
    "planted": []
   },
   "skbio.stats.distance._utils:distmat_reorder_condensed": {
@@ -3365,7 +2404,7 @@
    "numerical": true,
    "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::DistanceMatrixTests::test_permute_condensed",
+   "first_test_to_notice": "skbio/stats/distance/tests/test_base.py::DistanceMatrixTests::test_permute_condensed",
    "planted": []
   },
   "skbio.stats.distance._utils:is_hollow": {
@@ -3391,1342 +2430,15 @@
    "largest_error_missed": null,
    "first_test_to_notice": null,
    "planted": []
-  },
-  "skbio.stats.ordination._principal_coordinate_analysis:_encapsulate_pcoa_result": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.stats.ordination._principal_coordinate_analysis:_fsvd": {
-   "tests": 3,
-   "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.stats.ordination._principal_coordinate_analysis:_host_partial_eigh": {
-   "tests": 18,
-   "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.stats.ordination._principal_coordinate_analysis:center_distance_matrix": {
-   "tests": 32,
-   "numerical": true,
-   "smallest_error_noticed": 0.01,
-   "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permdisp.py::PERMDISPTests::test_median_identical_samples_within_group",
-   "planted": []
-  },
-  "skbio.stats.ordination._principal_coordinate_analysis:pcoa": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.stats.ordination._utils:center_distance_matrix": {
-   "tests": 32,
-   "numerical": true,
-   "smallest_error_noticed": 0.01,
-   "largest_error_missed": 0.001,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_permdisp.py::PERMDISPTests::test_median_identical_samples_within_group",
-   "planted": []
-  },
-  "skbio.table._base:_table_to_numpy": {
-   "tests": 6,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/tests/test_driver.py::BetaDiversityTests::test_input_types",
-   "planted": []
-  },
-  "skbio.table._tabular:_aggregate_features": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.table._tabular:_create_table": {
-   "tests": 32,
-   "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.table._tabular:_create_table_1d": {
-   "tests": 32,
-   "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.table._tabular:_extract_row_ids": {
-   "tests": 32,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.table._tabular:_ingest_table": {
-   "tests": 141,
-   "numerical": true,
-   "smallest_error_noticed": 0.1,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/tests/test_driver.py::BetaDiversityTests::test_input_types",
-   "planted": []
-  },
-  "skbio.table._tabular:_to_host": {
-   "tests": 32,
-   "numerical": true,
-   "smallest_error_noticed": null,
-   "largest_error_missed": 1.0,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.__getitem__": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.__len__": {
-   "tests": 69,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.__str__": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode._copy": {
-   "tests": 7,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode._is_rooted": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode._node_label": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.copy": {
-   "tests": 7,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.find": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.index_tree": {
-   "tests": 69,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.is_tip": {
-   "tests": 22,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.prune": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.remove": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.root": {
-   "tests": 74,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.shear": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.siblings": {
-   "tests": 1,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.subset": {
-   "tests": 2,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.to_array": {
-   "tests": 69,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/diversity/alpha/tests/test_pd.py::FaithPDTests::test_faith_pd",
-   "planted": []
-  },
-  "skbio.tree._tree:TreeNode.traverse": {
-   "tests": 70,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._array:_get_array": {
-   "tests": 97,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
-   "planted": []
-  },
-  "skbio.util._array:_get_backend_name": {
-   "tests": 28,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._array:_move_to_device": {
-   "tests": 41,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv_backends",
-   "planted": []
-  },
-  "skbio.util._array:_to_numpy": {
-   "tests": 51,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::RCLRTests::test_rclr_backends",
-   "planted": []
-  },
-  "skbio.util._array:copy_array": {
-   "tests": 17,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/distance/tests/test_base.py::RandomDistanceMatrixTests::test_large_matrix_for_symmetry",
-   "planted": []
-  },
-  "skbio.util._array:ingest_array": {
-   "tests": 97,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv",
-   "planted": []
-  },
-  "skbio.util._decorator:aliased": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:array_api_doc": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:classonlymethod.__get__": {
-   "tests": 37,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:classproperty.__get__": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:deprecated": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:overrides": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:params_aliased": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._decorator:register_aliases": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._docstring:_array_api_compat_section": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._docstring:_deprecation_note": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._docstring:_insert_into_notes_section": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._docstring:_note_into_doc": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._docstring:_note_into_doc_param": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._docstring:_renaming_note": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:MiniRegistry.__call__": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:MiniRegistry.copy": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:MiniRegistry.formatted_listing": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:find_duplicates": {
-   "tests": 420,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:find_sentinels": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:make_sentinel": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._misc:resolve_key": {
-   "tests": 3,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._random:get_rng": {
-   "tests": 190,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._testing:ArrayAPITestMixin.make_array": {
-   "tests": 41,
-   "numerical": true,
-   "smallest_error_noticed": 0.001,
-   "largest_error_missed": null,
-   "first_test_to_notice": "venv/lib/python3.12/site-packages/skbio/stats/composition/tests/test_base.py::CompositionTests::test_alr_inv_backends",
-   "planted": []
-  },
-  "skbio.util._testing:_get_array_backends": {
-   "tests": 784,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._testing:_read_env": {
-   "tests": 41,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._testing:_should_run": {
-   "tests": 41,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._testing:array_backends": {
-   "tests": 382,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._testing:get_data_path": {
-   "tests": 65,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._testing:numba_code": {
-   "tests": 211,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
-  },
-  "skbio.util._warning:_deprecation_message": {
-   "tests": 11,
-   "numerical": false,
-   "smallest_error_noticed": null,
-   "largest_error_missed": null,
-   "first_test_to_notice": null,
-   "planted": []
   }
  },
  "no_test_runs": [
-  "skbio._base:ElasticLines.to_str",
-  "skbio.alignment._distance:_get_preset",
-  "skbio.alignment._distance:align_dists",
-  "skbio.alignment._indexing:TabularMSAILoc._get_sequence",
-  "skbio.alignment._indexing:TabularMSAILoc._slice_sequences",
-  "skbio.alignment._indexing:TabularMSAILoc.is_scalar",
-  "skbio.alignment._indexing:TabularMSALoc._get_sequence",
-  "skbio.alignment._indexing:TabularMSALoc._has_fancy_index",
-  "skbio.alignment._indexing:TabularMSALoc._slice_sequences",
-  "skbio.alignment._indexing:TabularMSALoc.is_scalar",
-  "skbio.alignment._indexing:_Indexing.__call__",
-  "skbio.alignment._indexing:_Indexing.__getitem__",
-  "skbio.alignment._indexing:_Indexing._assert_bool_vector_right_size",
-  "skbio.alignment._indexing:_Indexing._convert_ellipsis",
-  "skbio.alignment._indexing:_Indexing._convert_iterable_of_slices",
-  "skbio.alignment._indexing:_Indexing._get_position",
-  "skbio.alignment._indexing:_Indexing._handle_both_axes",
-  "skbio.alignment._indexing:_Indexing._slice_on_first_axis",
-  "skbio.alignment._indexing:_Indexing._slice_on_second_axis",
-  "skbio.alignment._indexing:_Indexing._slice_positions",
-  "skbio.alignment._multi:_align_pair",
-  "skbio.alignment._multi:_merge_align",
-  "skbio.alignment._multi:_score_dist",
-  "skbio.alignment._multi:_score_dists",
-  "skbio.alignment._multi:multi_align",
-  "skbio.alignment._multi:multi_align_nucl",
-  "skbio.alignment._multi:multi_align_prot",
-  "skbio.alignment._pair:_affine_moves",
-  "skbio.alignment._pair:_all_stops",
-  "skbio.alignment._pair:_alloc_matrices",
-  "skbio.alignment._pair:_leading_gaps",
-  "skbio.alignment._pair:_linear_moves",
-  "skbio.alignment._pair:_one_stop",
-  "skbio.alignment._pair:_prep_free_ends",
-  "skbio.alignment._pair:_prep_mode",
-  "skbio.alignment._pair:_traceback_all",
-  "skbio.alignment._pair:_traceback_one",
-  "skbio.alignment._pair:_trailing_gaps",
-  "skbio.alignment._pair:pair_align",
-  "skbio.alignment._pair:pair_align_nucl",
-  "skbio.alignment._pair:pair_align_prot",
-  "skbio.alignment._pairwise:_coerce_alignment_input_type",
-  "skbio.alignment._pairwise:_compute_score_and_traceback_matrices",
-  "skbio.alignment._pairwise:_compute_substitution_score",
-  "skbio.alignment._pairwise:_first_largest",
-  "skbio.alignment._pairwise:_init_matrices_nw",
-  "skbio.alignment._pairwise:_init_matrices_nw_no_terminal_gap_penalty",
-  "skbio.alignment._pairwise:_init_matrices_sw",
-  "skbio.alignment._pairwise:_traceback",
-  "skbio.alignment._pairwise:global_pairwise_align",
-  "skbio.alignment._pairwise:global_pairwise_align_nucleotide",
-  "skbio.alignment._pairwise:global_pairwise_align_protein",
-  "skbio.alignment._pairwise:local_pairwise_align",
-  "skbio.alignment._pairwise:local_pairwise_align_nucleotide",
-  "skbio.alignment._pairwise:local_pairwise_align_protein",
-  "skbio.alignment._path:AlignPath.__repr__",
-  "skbio.alignment._path:AlignPath.__str__",
-  "skbio.alignment._path:AlignPath._to_bits",
-  "skbio.alignment._path:AlignPath._to_matrices",
-  "skbio.alignment._path:AlignPath._to_sizes",
-  "skbio.alignment._path:AlignPath.from_aligned",
-  "skbio.alignment._path:AlignPath.from_bits",
-  "skbio.alignment._path:AlignPath.from_coordinates",
-  "skbio.alignment._path:AlignPath.from_indices",
-  "skbio.alignment._path:AlignPath.from_tabular",
-  "skbio.alignment._path:AlignPath.lengths",
-  "skbio.alignment._path:AlignPath.ranges",
-  "skbio.alignment._path:AlignPath.shape",
-  "skbio.alignment._path:AlignPath.starts",
-  "skbio.alignment._path:AlignPath.states",
-  "skbio.alignment._path:AlignPath.stops",
-  "skbio.alignment._path:AlignPath.to_aligned",
-  "skbio.alignment._path:AlignPath.to_bits",
-  "skbio.alignment._path:AlignPath.to_coordinates",
-  "skbio.alignment._path:AlignPath.to_indices",
-  "skbio.alignment._path:PairAlignPath.__repr__",
-  "skbio.alignment._path:PairAlignPath.__str__",
-  "skbio.alignment._path:PairAlignPath.from_bits",
-  "skbio.alignment._path:PairAlignPath.from_cigar",
-  "skbio.alignment._path:PairAlignPath.to_cigar",
-  "skbio.alignment._path:_all_pair_paths",
-  "skbio.alignment._path:_encode_path",
-  "skbio.alignment._path:_merge_same_1d",
-  "skbio.alignment._path:_merge_same_2d",
-  "skbio.alignment._path:_parse_cigar",
-  "skbio.alignment._path:_rle_string",
-  "skbio.alignment._path:all_pair_paths",
-  "skbio.alignment._repr:_TabularMSAReprBuilder._format_sequences",
-  "skbio.alignment._repr:_TabularMSAReprBuilder._num_characters_after_ellipse",
-  "skbio.alignment._repr:_TabularMSAReprBuilder._num_characters_before_ellipse",
-  "skbio.alignment._repr:_TabularMSAReprBuilder._num_characters_to_display",
-  "skbio.alignment._score:align_score",
-  "skbio.alignment._tabular_msa:TabularMSA.__bool__",
-  "skbio.alignment._tabular_msa:TabularMSA.__contains__",
-  "skbio.alignment._tabular_msa:TabularMSA.__copy__",
-  "skbio.alignment._tabular_msa:TabularMSA.__deepcopy__",
-  "skbio.alignment._tabular_msa:TabularMSA.__eq__",
-  "skbio.alignment._tabular_msa:TabularMSA.__getitem__",
-  "skbio.alignment._tabular_msa:TabularMSA.__iter__",
-  "skbio.alignment._tabular_msa:TabularMSA.__len__",
-  "skbio.alignment._tabular_msa:TabularMSA.__ne__",
-  "skbio.alignment._tabular_msa:TabularMSA.__repr__",
-  "skbio.alignment._tabular_msa:TabularMSA.__reversed__",
-  "skbio.alignment._tabular_msa:TabularMSA.__str__",
-  "skbio.alignment._tabular_msa:TabularMSA._build_inverse_shannon_uncertainty_f",
-  "skbio.alignment._tabular_msa:TabularMSA._constructor_",
-  "skbio.alignment._tabular_msa:TabularMSA._get_join_index",
-  "skbio.alignment._tabular_msa:TabularMSA._get_position_",
-  "skbio.alignment._tabular_msa:TabularMSA._get_sequence_for_join",
-  "skbio.alignment._tabular_msa:TabularMSA._get_sequence_iloc_",
-  "skbio.alignment._tabular_msa:TabularMSA._get_sequence_loc_",
-  "skbio.alignment._tabular_msa:TabularMSA._is_sequence_axis",
-  "skbio.alignment._tabular_msa:TabularMSA._positional_metadata_axis_len_",
-  "skbio.alignment._tabular_msa:TabularMSA._repr_stats",
-  "skbio.alignment._tabular_msa:TabularMSA._slice_positions_",
-  "skbio.alignment._tabular_msa:TabularMSA._slice_sequences_iloc_",
-  "skbio.alignment._tabular_msa:TabularMSA._slice_sequences_loc_",
-  "skbio.alignment._tabular_msa:TabularMSA.consensus",
-  "skbio.alignment._tabular_msa:TabularMSA.conservation",
-  "skbio.alignment._tabular_msa:TabularMSA.dtype",
-  "skbio.alignment._tabular_msa:TabularMSA.from_dict",
-  "skbio.alignment._tabular_msa:TabularMSA.from_path_seqs",
-  "skbio.alignment._tabular_msa:TabularMSA.gap_frequencies",
-  "skbio.alignment._tabular_msa:TabularMSA.iloc",
-  "skbio.alignment._tabular_msa:TabularMSA.index",
-  "skbio.alignment._tabular_msa:TabularMSA.iter_positions",
-  "skbio.alignment._tabular_msa:TabularMSA.join",
-  "skbio.alignment._tabular_msa:TabularMSA.loc",
-  "skbio.alignment._tabular_msa:TabularMSA.shape",
-  "skbio.alignment._tabular_msa:TabularMSA.to_dict",
-  "skbio.alignment._utils:_check_seqtype",
-  "skbio.alignment._utils:_get_align_path",
-  "skbio.alignment._utils:_get_seqids",
-  "skbio.alignment._utils:_map_chars",
-  "skbio.alignment._utils:_map_chars_ascii",
-  "skbio.alignment._utils:_mask_gaps",
-  "skbio.alignment._utils:_prep_atol",
-  "skbio.alignment._utils:encode_alignment",
-  "skbio.alignment._utils:encode_sequences",
-  "skbio.alignment._utils:prep_gapcost",
-  "skbio.alignment._utils:prep_identity_matrix",
-  "skbio.binaries._distance:permanova",
-  "skbio.binaries._ordination:pcoa_fsvd",
-  "skbio.binaries._util:available",
-  "skbio.binaries._util:py_to_bin_random_seed",
-  "skbio.embedding._embedding:Embedding.bytes",
-  "skbio.embedding._embedding:Embedding.embedding",
-  "skbio.embedding._embedding:Embedding.ids",
-  "skbio.embedding._embedding:EmbeddingVector.__str__",
-  "skbio.embedding._embedding:EmbeddingVector.embedding",
-  "skbio.embedding._embedding:EmbeddingVector.vector",
-  "skbio.embedding._embedding:SequenceEmbedding.__repr__",
-  "skbio.embedding._embedding:SequenceEmbedding.__str__",
-  "skbio.embedding._embedding:SequenceEmbedding.sequence",
-  "skbio.embedding._embedding:SequenceVector.__repr__",
-  "skbio.embedding._embedding:SequenceVector.sequence",
-  "skbio.embedding._embedding:_repr_helper",
-  "skbio.embedding._embedding:embed_vec_to_dataframe",
-  "skbio.embedding._embedding:embed_vec_to_distances",
-  "skbio.embedding._embedding:embed_vec_to_numpy",
-  "skbio.embedding._embedding:embed_vec_to_ordination",
-  "skbio.embedding._protein:ProteinEmbedding.__repr__",
-  "skbio.embedding._protein:ProteinEmbedding.residues",
-  "skbio.embedding._protein:ProteinVector.__repr__",
-  "skbio.io._iosources:AutoCompressor.get_writer",
-  "skbio.io._iosources:BZ2Compressor.get_reader",
-  "skbio.io._iosources:BZ2Compressor.get_writer",
-  "skbio.io._iosources:BufferedIOSource.get_writer",
-  "skbio.io._iosources:BytesIOSource.get_reader",
-  "skbio.io._iosources:BytesIOSource.get_writer",
-  "skbio.io._iosources:Compressor.can_write",
-  "skbio.io._iosources:FilePathSource.get_writer",
-  "skbio.io._iosources:GzipCompressor.get_reader",
-  "skbio.io._iosources:GzipCompressor.get_writer",
-  "skbio.io._iosources:HTTPSource.get_reader",
-  "skbio.io._iosources:IOSource.can_read",
-  "skbio.io._iosources:TextIOSource.get_writer",
-  "skbio.io._iosources:WrappedTemporaryFileSource.get_reader",
-  "skbio.io._iosources:WrappedTemporaryFileSource.get_writer",
-  "skbio.io.format._base:_decode_qual_to_phred",
-  "skbio.io.format._base:_encode_phred_to_qual",
-  "skbio.io.format._base:_get_nth_sequence",
-  "skbio.io.format._base:_get_phred_offset_and_range",
-  "skbio.io.format._base:_parse_fasta_like_header",
-  "skbio.io.format._base:_too_many_blanks",
-  "skbio.io.format._blast:_parse_blast_data",
-  "skbio.io.format._sequence_feature_vocabulary:_parse_feature_table",
-  "skbio.io.format._sequence_feature_vocabulary:_parse_loc_str",
-  "skbio.io.format._sequence_feature_vocabulary:_parse_section_default",
-  "skbio.io.format._sequence_feature_vocabulary:_serialize_location",
-  "skbio.io.format._sequence_feature_vocabulary:_serialize_qualifier",
-  "skbio.io.format._sequence_feature_vocabulary:_serialize_section_default",
-  "skbio.io.format._sequence_feature_vocabulary:_serialize_single_feature",
-  "skbio.io.format._sequence_feature_vocabulary:_vocabulary_change",
-  "skbio.io.format._sequence_feature_vocabulary:_vocabulary_skip",
-  "skbio.io.format._sequence_feature_vocabulary:_yield_section",
-  "skbio.io.format.binary_dm:_binary_dm_to_distance",
-  "skbio.io.format.binary_dm:_binary_dm_to_pairwise",
-  "skbio.io.format.binary_dm:_binary_dm_to_symmetric",
-  "skbio.io.format.binary_dm:_bytes_decoder",
-  "skbio.io.format.binary_dm:_distance_to_binary_dm",
-  "skbio.io.format.binary_dm:_get_header",
-  "skbio.io.format.binary_dm:_h5py_mat_to_skbio_mat",
-  "skbio.io.format.binary_dm:_h5py_mat_to_skbio_mat_stream",
-  "skbio.io.format.binary_dm:_pairwise_to_binary_dm",
-  "skbio.io.format.binary_dm:_parse_ids",
-  "skbio.io.format.binary_dm:_passthrough_decoder",
-  "skbio.io.format.binary_dm:_symmetric_to_binary_dm",
-  "skbio.io.format.binary_dm:_verify_dimensions",
-  "skbio.io.format.biom:_biom_sniffer",
-  "skbio.io.format.biom:_biom_to_table",
-  "skbio.io.format.biom:_biom_to_table_default",
-  "skbio.io.format.biom:_biom_to_table_into",
-  "skbio.io.format.blast6:_blast6_to_data_frame",
-  "skbio.io.format.blast7:_blast7_sniffer",
-  "skbio.io.format.blast7:_blast7_to_data_frame",
-  "skbio.io.format.blast7:_parse_fields",
-  "skbio.io.format.clustal:_check_length",
-  "skbio.io.format.clustal:_clustal_sniffer",
-  "skbio.io.format.clustal:_clustal_to_tabular_msa",
-  "skbio.io.format.clustal:_delete_trailing_number",
-  "skbio.io.format.clustal:_is_clustal_seq_line",
-  "skbio.io.format.clustal:_label_line_parser",
-  "skbio.io.format.embed:_embed_sniffer",
-  "skbio.io.format.embed:_embed_to_object",
-  "skbio.io.format.embed:_embed_to_protein",
-  "skbio.io.format.embed:_generator_to_embed",
-  "skbio.io.format.embed:_vector_to_protein",
-  "skbio.io.format.embl:_construct",
-  "skbio.io.format.embl:_embl_parse_feature_table",
-  "skbio.io.format.embl:_embl_parse_section_default",
-  "skbio.io.format.embl:_embl_sniffer",
-  "skbio.io.format.embl:_embl_to_dna",
-  "skbio.io.format.embl:_embl_to_rna",
-  "skbio.io.format.embl:_embl_to_sequence",
-  "skbio.io.format.embl:_embl_yield_section",
-  "skbio.io.format.embl:_get_embl_key",
-  "skbio.io.format.embl:_get_embl_section",
-  "skbio.io.format.embl:_get_embl_wrapper",
-  "skbio.io.format.embl:_parse_assembly",
-  "skbio.io.format.embl:_parse_date",
-  "skbio.io.format.embl:_parse_id",
-  "skbio.io.format.embl:_parse_reference",
-  "skbio.io.format.embl:_parse_sequence",
-  "skbio.io.format.embl:_parse_single_embl",
-  "skbio.io.format.embl:_parse_source",
-  "skbio.io.format.embl:_serialize_comment",
-  "skbio.io.format.embl:_serialize_date",
-  "skbio.io.format.embl:_serialize_dbsource",
-  "skbio.io.format.embl:_serialize_id",
-  "skbio.io.format.embl:_serialize_list",
-  "skbio.io.format.embl:_serialize_reference",
-  "skbio.io.format.embl:_serialize_source",
-  "skbio.io.format.embl:_translate_key",
-  "skbio.io.format.embl:_translate_keys",
-  "skbio.io.format.emptyfile:_empty_file_sniffer",
-  "skbio.io.format.fasta:_fasta_sniffer",
-  "skbio.io.format.fasta:_fasta_to_dna",
-  "skbio.io.format.fasta:_fasta_to_protein",
-  "skbio.io.format.fasta:_fasta_to_rna",
-  "skbio.io.format.fasta:_fasta_to_sequence",
-  "skbio.io.format.fasta:_fasta_to_tabular_msa",
-  "skbio.io.format.fasta:_parse_quality_scores",
-  "skbio.io.format.fasta:_parse_sequence_data",
-  "skbio.io.format.fasta:_sniffer_data_parser",
-  "skbio.io.format.fastq:_fastq_sniffer",
-  "skbio.io.format.fastq:_fastq_to_dna",
-  "skbio.io.format.fastq:_fastq_to_protein",
-  "skbio.io.format.fastq:_fastq_to_rna",
-  "skbio.io.format.fastq:_fastq_to_sequence",
-  "skbio.io.format.fastq:_fastq_to_tabular_msa",
-  "skbio.io.format.fastq:_parse_quality_scores",
-  "skbio.io.format.fastq:_parse_sequence_data",
-  "skbio.io.format.genbank:_construct",
-  "skbio.io.format.genbank:_genbank_sniffer",
-  "skbio.io.format.genbank:_genbank_to_dna",
-  "skbio.io.format.genbank:_genbank_to_protein",
-  "skbio.io.format.genbank:_genbank_to_rna",
-  "skbio.io.format.genbank:_genbank_to_sequence",
-  "skbio.io.format.genbank:_parse_locus",
-  "skbio.io.format.genbank:_parse_origin",
-  "skbio.io.format.genbank:_parse_reference",
-  "skbio.io.format.genbank:_parse_single_genbank",
-  "skbio.io.format.genbank:_parse_source",
-  "skbio.io.format.genbank:_serialize_locus",
-  "skbio.io.format.genbank:_serialize_source",
-  "skbio.io.format.gff3:_construct_seq",
-  "skbio.io.format.gff3:_gff3_sniffer",
-  "skbio.io.format.gff3:_gff3_to_dna",
-  "skbio.io.format.gff3:_gff3_to_interval_metadata",
-  "skbio.io.format.gff3:_gff3_to_sequence",
-  "skbio.io.format.gff3:_parse_attr",
-  "skbio.io.format.gff3:_parse_record",
-  "skbio.io.format.lsmat:_format_ids",
-  "skbio.io.format.lsmat:_lsmat_to_pairwise_matrix",
-  "skbio.io.format.lsmat:_lsmat_to_symmetric_matrix",
-  "skbio.io.format.ordination:_format_vector",
-  "skbio.io.format.ordination:_ordination_sniffer",
-  "skbio.io.format.ordination:_ordination_to_ordination_results",
-  "skbio.io.format.ordination:_parse_array_section",
-  "skbio.io.format.ordination:_parse_header",
-  "skbio.io.format.ordination:_parse_vector_section",
-  "skbio.io.format.phylip:_parse_phylip_raw",
-  "skbio.io.format.phylip:_phylip_sniffer",
-  "skbio.io.format.phylip:_phylip_to_tabular_msa",
-  "skbio.io.format.phylip:_validate_header",
-  "skbio.io.format.phylip:_validate_line",
-  "skbio.io.format.phylip_dm:_check_dtype",
-  "skbio.io.format.phylip_dm:_check_layout",
-  "skbio.io.format.phylip_dm:_parse_header",
-  "skbio.io.format.phylip_dm:_parse_line",
-  "skbio.io.format.phylip_dm:_phylip_dm_to_distance_matrix",
-  "skbio.io.format.phylip_dm:_phylip_dm_to_matrix",
-  "skbio.io.format.phylip_dm:_remove_whitespace",
-  "skbio.io.format.qseq:_qseq_sniffer",
-  "skbio.io.format.qseq:_qseq_to_dna",
-  "skbio.io.format.qseq:_qseq_to_protein",
-  "skbio.io.format.qseq:_qseq_to_rna",
-  "skbio.io.format.qseq:_qseq_to_sequence",
-  "skbio.io.format.qseq:_record_parser",
-  "skbio.io.format.sample_metadata:_sample_metadata_read",
-  "skbio.io.format.sample_metadata:_sample_metadata_sniffer",
-  "skbio.io.format.stockholm:_MSAData.build_tabular_msa",
-  "skbio.io.format.stockholm:_SeqData.build_sequence",
-  "skbio.io.format.stockholm:_SeqData.seq",
-  "skbio.io.format.stockholm:_format_positional_metadata",
-  "skbio.io.format.stockholm:_get_padding",
-  "skbio.io.format.stockholm:_is_footer",
-  "skbio.io.format.stockholm:_is_header",
-  "skbio.io.format.stockholm:_is_sequence_line",
-  "skbio.io.format.stockholm:_parse_gc_line",
-  "skbio.io.format.stockholm:_parse_gf_line",
-  "skbio.io.format.stockholm:_parse_gr_line",
-  "skbio.io.format.stockholm:_parse_gs_line",
-  "skbio.io.format.stockholm:_parse_sequence_line",
-  "skbio.io.format.stockholm:_stockholm_sniffer",
-  "skbio.io.format.stockholm:_stockholm_to_tabular_msa",
-  "skbio.io.format.taxdump:_taxdump_to_data_frame",
-  "skbio.io.registry:IORegistry._get_possible_readers",
-  "skbio.io.registry:IORegistry.get_sniffer",
-  "skbio.io.registry:sniff",
-  "skbio.io.util:open",
-  "skbio.metadata._enan:_int_to_float",
-  "skbio.metadata._enan:get_payload_from_nan",
-  "skbio.metadata._enan:make_nan_with_payload",
-  "skbio.metadata._interval:Interval.__eq__",
-  "skbio.metadata._interval:Interval.__ne__",
-  "skbio.metadata._interval:Interval.__repr__",
-  "skbio.metadata._interval:Interval.bounds",
-  "skbio.metadata._interval:Interval.dropped",
-  "skbio.metadata._interval:Interval.fuzzy",
-  "skbio.metadata._interval:Interval.metadata",
-  "skbio.metadata._interval:IntervalMetadata.__copy__",
-  "skbio.metadata._interval:IntervalMetadata.__deepcopy__",
-  "skbio.metadata._interval:IntervalMetadata.__eq__",
-  "skbio.metadata._interval:IntervalMetadata.__ne__",
-  "skbio.metadata._interval:IntervalMetadata.__repr__",
-  "skbio.metadata._interval:IntervalMetadata.__str__",
-  "skbio.metadata._interval:IntervalMetadata._copy",
-  "skbio.metadata._interval:IntervalMetadata.add",
-  "skbio.metadata._interval:IntervalMetadata.concat",
-  "skbio.metadata._interval:IntervalMetadata.lower_bound",
-  "skbio.metadata._interval:IntervalMetadata.num_interval_features",
-  "skbio.metadata._interval:IntervalMetadata.upper_bound",
-  "skbio.metadata._metadata:CategoricalMetadataColumn._is_supported_dtype",
-  "skbio.metadata._metadata:CategoricalMetadataColumn._normalize_",
-  "skbio.metadata._metadata:MetadataColumn.__eq__",
-  "skbio.metadata._metadata:MetadataColumn.__ne__",
-  "skbio.metadata._metadata:MetadataColumn.__repr__",
-  "skbio.metadata._metadata:MetadataColumn.drop_missing_values",
-  "skbio.metadata._metadata:MetadataColumn.filter_ids",
-  "skbio.metadata._metadata:MetadataColumn.get_ids",
-  "skbio.metadata._metadata:MetadataColumn.get_missing",
-  "skbio.metadata._metadata:MetadataColumn.get_value",
-  "skbio.metadata._metadata:MetadataColumn.has_missing_values",
-  "skbio.metadata._metadata:MetadataColumn.missing_scheme",
-  "skbio.metadata._metadata:MetadataColumn.name",
-  "skbio.metadata._metadata:MetadataColumn.to_dataframe",
-  "skbio.metadata._metadata:MetadataColumn.to_series",
-  "skbio.metadata._metadata:NumericMetadataColumn._is_supported_dtype",
-  "skbio.metadata._metadata:NumericMetadataColumn._normalize_",
-  "skbio.metadata._metadata:SampleMetadata.__eq__",
-  "skbio.metadata._metadata:SampleMetadata.__ne__",
-  "skbio.metadata._metadata:SampleMetadata.__repr__",
-  "skbio.metadata._metadata:SampleMetadata.__str__",
-  "skbio.metadata._metadata:SampleMetadata._metadata_column_factory",
-  "skbio.metadata._metadata:SampleMetadata._normalize_dataframe",
-  "skbio.metadata._metadata:SampleMetadata.column_count",
-  "skbio.metadata._metadata:SampleMetadata.columns",
-  "skbio.metadata._metadata:SampleMetadata.filter_columns",
-  "skbio.metadata._metadata:SampleMetadata.filter_ids",
-  "skbio.metadata._metadata:SampleMetadata.get_column",
-  "skbio.metadata._metadata:SampleMetadata.get_ids",
-  "skbio.metadata._metadata:SampleMetadata.load",
-  "skbio.metadata._metadata:SampleMetadata.merge",
-  "skbio.metadata._metadata:SampleMetadata.to_dataframe",
-  "skbio.metadata._metadata:_MetadataBase.__eq__",
-  "skbio.metadata._metadata:_MetadataBase.__ne__",
-  "skbio.metadata._metadata:_MetadataBase._filter_ids_helper",
-  "skbio.metadata._metadata:_MetadataBase.id_count",
-  "skbio.metadata._metadata:_MetadataBase.id_header",
-  "skbio.metadata._metadata:_MetadataBase.ids",
-  "skbio.metadata._metadata:_MetadataBase.save",
-  "skbio.metadata._mixin:IntervalMetadataMixin._copy_",
-  "skbio.metadata._mixin:IntervalMetadataMixin._deepcopy_",
-  "skbio.metadata._mixin:IntervalMetadataMixin._eq_",
-  "skbio.metadata._mixin:IntervalMetadataMixin._ne_",
-  "skbio.metadata._mixin:IntervalMetadataMixin.has_interval_metadata",
-  "skbio.metadata._mixin:IntervalMetadataMixin.interval_metadata",
-  "skbio.metadata._mixin:MetadataMixin._copy_",
-  "skbio.metadata._mixin:MetadataMixin._deepcopy_",
-  "skbio.metadata._mixin:MetadataMixin._eq_",
-  "skbio.metadata._mixin:MetadataMixin._ne_",
-  "skbio.metadata._mixin:MetadataMixin.has_metadata",
-  "skbio.metadata._mixin:MetadataMixin.metadata",
-  "skbio.metadata._mixin:PositionalMetadataMixin._copy_",
-  "skbio.metadata._mixin:PositionalMetadataMixin._deepcopy_",
-  "skbio.metadata._mixin:PositionalMetadataMixin._eq_",
-  "skbio.metadata._mixin:PositionalMetadataMixin._ne_",
-  "skbio.metadata._mixin:PositionalMetadataMixin.has_positional_metadata",
-  "skbio.metadata._mixin:PositionalMetadataMixin.positional_metadata",
-  "skbio.metadata._repr:_MetadataReprBuilder._format_key",
-  "skbio.metadata._repr:_MetadataReprBuilder._format_metadata_key_value",
-  "skbio.metadata._repr:_MetadataReprBuilder._format_positional_metadata_column",
-  "skbio.metadata._repr:_MetadataReprBuilder._sorted_keys_grouped_by_type",
-  "skbio.metadata._repr:_MetadataReprBuilder._type_sort_key",
-  "skbio.metadata._repr:_MetadataReprBuilder._wrap_text_with_indent",
-  "skbio.metadata._repr:_MetadataReprBuilder.build",
-  "skbio.metadata.base:is_id_header",
-  "skbio.metadata.io:MetadataReader._cast_column",
-  "skbio.metadata.io:MetadataReader._is_column_types_directive",
-  "skbio.metadata.io:MetadataReader._is_comment",
-  "skbio.metadata.io:MetadataReader._is_directive",
-  "skbio.metadata.io:MetadataReader._is_empty",
-  "skbio.metadata.io:MetadataReader._is_header",
-  "skbio.metadata.io:MetadataReader._is_missing_directive",
-  "skbio.metadata.io:MetadataReader._is_numeric",
-  "skbio.metadata.io:MetadataReader._match_header_len",
-  "skbio.metadata.io:MetadataReader._read_data",
-  "skbio.metadata.io:MetadataReader._read_directives",
-  "skbio.metadata.io:MetadataReader._read_header",
-  "skbio.metadata.io:MetadataReader._strip_cell_whitespace",
-  "skbio.metadata.io:MetadataReader._to_categorical",
-  "skbio.metadata.io:MetadataReader._to_numeric",
-  "skbio.metadata.io:MetadataReader.read",
-  "skbio.metadata.io:MetadataWriter._format",
-  "skbio.metadata.io:MetadataWriter._non_default_missing",
-  "skbio.metadata.missing:_encode_terms",
-  "skbio.metadata.missing:_handle_blank",
-  "skbio.metadata.missing:_handle_insdc_missing",
-  "skbio.metadata.missing:_handle_no_missing",
-  "skbio.metadata.missing:series_encode_missing",
-  "skbio.metadata.missing:series_extract_missing",
-  "skbio.sequence._alphabet:_indices_in_alphabet",
-  "skbio.sequence._alphabet:_indices_in_alphabet_ascii",
-  "skbio.sequence._alphabet:_indices_in_observed",
-  "skbio.sequence._dna:DNA._motifs",
-  "skbio.sequence._dna:DNA._repr_stats",
-  "skbio.sequence._dna:DNA.transcribe",
-  "skbio.sequence._dna:DNA.translate",
-  "skbio.sequence._dna:DNA.translate_six_frames",
-  "skbio.sequence._dna:DNA.wildcard_char",
-  "skbio.sequence._genetic_code:GeneticCode.__eq__",
-  "skbio.sequence._genetic_code:GeneticCode.__ne__",
-  "skbio.sequence._genetic_code:GeneticCode.__repr__",
-  "skbio.sequence._genetic_code:GeneticCode.__str__",
-  "skbio.sequence._genetic_code:GeneticCode._build_repr",
-  "skbio.sequence._genetic_code:GeneticCode._offset_table",
-  "skbio.sequence._genetic_code:GeneticCode.from_ncbi",
-  "skbio.sequence._genetic_code:GeneticCode.name",
-  "skbio.sequence._genetic_code:GeneticCode.reading_frames",
-  "skbio.sequence._genetic_code:GeneticCode.translate",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._canonical_codes",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._canonical_hash",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._constructor",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._definite_codes",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._definite_hash",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._degen_nonca_hash",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._degenerate_codes",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._degenerate_hash",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._gap_codes",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._gap_hash",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._motifs",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._noncanonical_codes",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._nongap_hash",
-  "skbio.sequence._grammared_sequence:GrammaredSequence._repr_stats",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.definites",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.degap",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.degenerates",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.find_motifs",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.gaps",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.has_definites",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.has_degenerates",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.has_gaps",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.has_nondegenerates",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.noncanonical_chars",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.nondegenerate_chars",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.nondegenerates",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.to_definites",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.to_regex",
-  "skbio.sequence._grammared_sequence:GrammaredSequence.wildcard_char",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin._complement_lookup",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin._gc_codes",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin._motifs",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin.complement",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin.gc_content",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin.gc_frequency",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin.is_reverse_complement",
-  "skbio.sequence._nucleotide_mixin:NucleotideMixin.reverse_complement",
-  "skbio.sequence._nucleotide_mixin:_motif_purine_run",
-  "skbio.sequence._nucleotide_mixin:_motif_pyrimidine_run",
-  "skbio.sequence._protein:Protein._motifs",
-  "skbio.sequence._protein:Protein._repr_stats",
-  "skbio.sequence._protein:Protein._stop_codes",
-  "skbio.sequence._protein:Protein.has_stops",
-  "skbio.sequence._protein:Protein.noncanonical_chars",
-  "skbio.sequence._protein:Protein.stops",
-  "skbio.sequence._protein:Protein.wildcard_char",
-  "skbio.sequence._protein:_motif_nitro_glycosylation",
-  "skbio.sequence._repr:_SequenceReprBuilder._compute_chunked_seq_line_len",
-  "skbio.sequence._repr:_SequenceReprBuilder._find_optimal_seq_chunking",
-  "skbio.sequence._repr:_SequenceReprBuilder._format_chunked_seq",
-  "skbio.sequence._rna:RNA._motifs",
-  "skbio.sequence._rna:RNA._repr_stats",
-  "skbio.sequence._rna:RNA.reverse_transcribe",
-  "skbio.sequence._rna:RNA.translate",
-  "skbio.sequence._rna:RNA.translate_six_frames",
-  "skbio.sequence._rna:RNA.wildcard_char",
-  "skbio.sequence._sequence:Sequence.__bool__",
-  "skbio.sequence._sequence:Sequence.__contains__",
-  "skbio.sequence._sequence:Sequence.__copy__",
-  "skbio.sequence._sequence:Sequence.__deepcopy__",
-  "skbio.sequence._sequence:Sequence.__eq__",
-  "skbio.sequence._sequence:Sequence.__getitem__",
-  "skbio.sequence._sequence:Sequence.__ne__",
-  "skbio.sequence._sequence:Sequence.__repr__",
-  "skbio.sequence._sequence:Sequence.__reversed__",
-  "skbio.sequence._sequence:Sequence.__str__",
-  "skbio.sequence._sequence:Sequence._chars_to_indices",
-  "skbio.sequence._sequence:Sequence._constructor",
-  "skbio.sequence._sequence:Sequence._copy",
-  "skbio.sequence._sequence:Sequence._interval_metadata_axis_len_",
-  "skbio.sequence._sequence:Sequence._munge_to_bytestring",
-  "skbio.sequence._sequence:Sequence._munge_to_index_array",
-  "skbio.sequence._sequence:Sequence._munge_to_self_type",
-  "skbio.sequence._sequence:Sequence._munge_to_sequence",
-  "skbio.sequence._sequence:Sequence._repr_stats",
-  "skbio.sequence._sequence:Sequence._slice_positional_metadata",
-  "skbio.sequence._sequence:Sequence._string",
-  "skbio.sequence._sequence:Sequence.concat",
-  "skbio.sequence._sequence:Sequence.count",
-  "skbio.sequence._sequence:Sequence.distance",
-  "skbio.sequence._sequence:Sequence.frequencies",
-  "skbio.sequence._sequence:Sequence.index",
-  "skbio.sequence._sequence:Sequence.kmer_frequencies",
-  "skbio.sequence._sequence:Sequence.lowercase",
-  "skbio.sequence._sequence:Sequence.match_frequency",
-  "skbio.sequence._sequence:Sequence.matches",
-  "skbio.sequence._sequence:Sequence.mismatch_frequency",
-  "skbio.sequence._sequence:Sequence.mismatches",
-  "skbio.sequence._sequence:Sequence.observed_chars",
-  "skbio.sequence._sequence:Sequence.replace",
-  "skbio.sequence._sequence:Sequence.to_indices",
-  "skbio.sequence._sequence:_as_slice_if_single_index",
-  "skbio.sequence._sequence:_is_single_index",
-  "skbio.sequence._sequence:_single_index_to_slice",
-  "skbio.sequence._substitution:SubstitutionMatrix.alphabet",
-  "skbio.sequence._substitution:SubstitutionMatrix.by_name",
-  "skbio.sequence._substitution:SubstitutionMatrix.copy",
-  "skbio.sequence._substitution:SubstitutionMatrix.from_dict",
-  "skbio.sequence._substitution:SubstitutionMatrix.get_names",
-  "skbio.sequence._substitution:SubstitutionMatrix.identity",
-  "skbio.sequence._substitution:SubstitutionMatrix.is_ascii",
-  "skbio.sequence._substitution:SubstitutionMatrix.scores",
-  "skbio.sequence._substitution:SubstitutionMatrix.to_dict",
-  "skbio.sequence._substitution:_matrix_to_vector",
-  "skbio.sequence.distance:_char_freqs",
-  "skbio.sequence.distance:_char_hash",
-  "skbio.sequence.distance:_char_index",
-  "skbio.sequence.distance:_check_freqs",
-  "skbio.sequence.distance:_f81",
-  "skbio.sequence.distance:_f84",
-  "skbio.sequence.distance:_jc69",
-  "skbio.sequence.distance:_k2p",
-  "skbio.sequence.distance:_logdet",
-  "skbio.sequence.distance:_logpara",
-  "skbio.sequence.distance:_nan_dm",
-  "skbio.sequence.distance:_paralin",
-  "skbio.sequence.distance:_pdist",
-  "skbio.sequence.distance:_tn93",
-  "skbio.sequence.distance:f81",
-  "skbio.sequence.distance:f84",
-  "skbio.sequence.distance:jc69",
-  "skbio.sequence.distance:jc69_correct",
-  "skbio.sequence.distance:k2p",
-  "skbio.sequence.distance:kmer_distance",
-  "skbio.sequence.distance:logdet",
-  "skbio.sequence.distance:paralin",
-  "skbio.sequence.distance:pdist",
-  "skbio.sequence.distance:tn93",
-  "skbio.sequence.transition:_check_d",
-  "skbio.sequence.transition:_check_dtype",
-  "skbio.sequence.transition:_check_kappa",
-  "skbio.sequence.transition:_f81",
-  "skbio.sequence.transition:_hky85",
-  "skbio.sequence.transition:_jc69",
-  "skbio.sequence.transition:_k2p",
-  "skbio.sequence.transition:_tn93",
-  "skbio.sequence.transition:_tpm_wrapper",
-  "skbio.sequence.transition:f81",
-  "skbio.sequence.transition:hky85",
-  "skbio.sequence.transition:jc69",
-  "skbio.sequence.transition:k2p",
-  "skbio.sequence.transition:tn93",
   "skbio.stats.distance._base:PairwiseMatrix._diagonal_kwargs",
   "skbio.stats.distance._gpu:_get_kernel",
   "skbio.stats.distance._gpu:_numba_gpu_module_for",
   "skbio.stats.distance._mantel_gpu:_build_kernel",
   "skbio.stats.distance._permanova_gpu:_build_kernel",
-  "skbio.stats.distance._permanova_gpu:_run_permanova_gpu",
-  "skbio.stats.evolve._hommola:_gen_lists",
-  "skbio.stats.evolve._hommola:_get_dist",
-  "skbio.stats.evolve._hommola:hommola_cospeciation",
-  "skbio.stats.gradient:AverageGradientANOVA._compute_trajectories_results",
-  "skbio.stats.gradient:FirstDifferenceGradientANOVA._compute_trajectories_results",
-  "skbio.stats.gradient:GradientANOVA._get_group_trajectories",
-  "skbio.stats.gradient:GradientANOVA.get_trajectories",
-  "skbio.stats.gradient:TrajectoryGradientANOVA._compute_trajectories_results",
-  "skbio.stats.gradient:WindowDifferenceGradientANOVA._compute_trajectories_results",
-  "skbio.stats.gradient:_ANOVA_trajectories",
-  "skbio.stats.gradient:_natural_sort_key",
-  "skbio.stats.gradient:_weight_by_vector",
-  "skbio.stats.ordination._canonical_correspondence_analysis:cca",
-  "skbio.stats.ordination._correspondence_analysis:ca",
-  "skbio.stats.ordination._mmvec:MMvec.__str__",
-  "skbio.stats.ordination._mmvec:MMvec._compute_logits",
-  "skbio.stats.ordination._mmvec:MMvec._get_probs",
-  "skbio.stats.ordination._mmvec:MMvec._predict",
-  "skbio.stats.ordination._mmvec:MMvec.fit",
-  "skbio.stats.ordination._mmvec:MMvec.get_params",
-  "skbio.stats.ordination._mmvec:MMvec.predict",
-  "skbio.stats.ordination._mmvec:MMvec.probs_",
-  "skbio.stats.ordination._mmvec:MMvec.ranks_",
-  "skbio.stats.ordination._mmvec:MMvec.score",
-  "skbio.stats.ordination._mmvec:MMvec.set_params",
-  "skbio.stats.ordination._mmvec:MMvecResult.__str__",
-  "skbio.stats.ordination._mmvec:MMvecResult.convergence",
-  "skbio.stats.ordination._mmvec:MMvecResult.predict",
-  "skbio.stats.ordination._mmvec:MMvecResult.probs",
-  "skbio.stats.ordination._mmvec:MMvecResult.ranks",
-  "skbio.stats.ordination._mmvec:MMvecResult.score",
-  "skbio.stats.ordination._mmvec:MMvecResult.x_embeddings",
-  "skbio.stats.ordination._mmvec:MMvecResult.y_embeddings",
-  "skbio.stats.ordination._mmvec:_MMvecModel.loss_and_grad",
-  "skbio.stats.ordination._mmvec:_MMvecModel.loss_and_grad_fb",
-  "skbio.stats.ordination._mmvec:_MMvecModel.pack_params",
-  "skbio.stats.ordination._mmvec:_adam_update",
-  "skbio.stats.ordination._mmvec:_clip_gradients",
-  "skbio.stats.ordination._mmvec:_train_adam",
-  "skbio.stats.ordination._mmvec:_train_lbfgs",
-  "skbio.stats.ordination._mmvec:mmvec",
-  "skbio.stats.ordination._mmvec:random_multimodal",
-  "skbio.stats.ordination._ordination_results:OrdinationResults.__str__",
-  "skbio.stats.ordination._ordination_results:OrdinationResults._add_id_line",
-  "skbio.stats.ordination._ordination_results:OrdinationResults._format_attribute",
-  "skbio.stats.ordination._ordination_results:OrdinationResults._get_plot_point_colors",
-  "skbio.stats.ordination._ordination_results:OrdinationResults.plot",
-  "skbio.stats.ordination._principal_component_analysis:pca",
-  "skbio.stats.ordination._principal_coordinate_analysis:e_matrix",
-  "skbio.stats.ordination._principal_coordinate_analysis:f_matrix",
-  "skbio.stats.ordination._principal_coordinate_analysis:pcoa_biplot",
-  "skbio.stats.ordination._redundancy_analysis:rda",
-  "skbio.stats.ordination._utils:_e_matrix_inplace",
-  "skbio.stats.ordination._utils:_f_matrix_inplace",
-  "skbio.stats.ordination._utils:corr",
-  "skbio.stats.ordination._utils:e_matrix",
-  "skbio.stats.ordination._utils:f_matrix",
-  "skbio.stats.ordination._utils:mean_and_std",
-  "skbio.stats.ordination._utils:scale",
-  "skbio.stats.ordination._utils:svd_rank",
-  "skbio.stats.power:_calculate_power",
-  "skbio.stats.power:_calculate_power_curve",
-  "skbio.stats.power:_check_nans",
-  "skbio.stats.power:_check_subsample_power_inputs",
-  "skbio.stats.power:_compare_distributions",
-  "skbio.stats.power:_draw_paired_samples",
-  "skbio.stats.power:_get_min_size",
-  "skbio.stats.power:_identify_sample_groups",
-  "skbio.stats.power:confidence_bound",
-  "skbio.stats.power:paired_subsamples",
-  "skbio.stats.power:subsample_paired_power",
-  "skbio.stats.power:subsample_power",
-  "skbio.table._augment:_aitchison_add",
-  "skbio.table._augment:_aitchison_multiply",
-  "skbio.table._augment:_all_pairs",
-  "skbio.table._augment:_format_input",
-  "skbio.table._augment:_format_output",
-  "skbio.table._augment:_indices_under_nodes",
-  "skbio.table._augment:_intra_class_pairs",
-  "skbio.table._augment:_make_aug_labels",
-  "skbio.table._augment:_normalize_matrix",
-  "skbio.table._augment:_validate_labels",
-  "skbio.table._augment:aitchison_mixup",
-  "skbio.table._augment:compos_cutmix",
-  "skbio.table._augment:mixup",
-  "skbio.table._augment:phylomix",
-  "skbio.tree._compare:_calc_dists",
-  "skbio.tree._compare:_check_dist_metric",
-  "skbio.tree._compare:_check_shuffler",
-  "skbio.tree._compare:_mapdiff",
-  "skbio.tree._compare:_path_dists",
-  "skbio.tree._compare:_setdiff",
-  "skbio.tree._compare:_topo_dists",
-  "skbio.tree._compare:path_dists",
-  "skbio.tree._compare:rf_dists",
-  "skbio.tree._compare:unitcorr",
-  "skbio.tree._compare:wrf_dists",
-  "skbio.tree._majority_rule:_build_trees",
-  "skbio.tree._majority_rule:_filter_clades",
-  "skbio.tree._majority_rule:_walk_clades",
-  "skbio.tree._majority_rule:majority_rule",
-  "skbio.tree._me:_bme",
-  "skbio.tree._me:_from_treenode",
-  "skbio.tree._me:_gme",
-  "skbio.tree._me:_root_from_treenode",
-  "skbio.tree._me:_to_treenode",
-  "skbio.tree._me:bme",
-  "skbio.tree._me:gme",
-  "skbio.tree._me:nni",
-  "skbio.tree._nj:_nj",
-  "skbio.tree._nj:_tree_from_linkmat",
-  "skbio.tree._nj:nj",
-  "skbio.tree._tree:TreeNode.__copy__",
-  "skbio.tree._tree:TreeNode.__deepcopy__",
-  "skbio.tree._tree:TreeNode.__iter__",
-  "skbio.tree._tree:TreeNode.__repr__",
-  "skbio.tree._tree:TreeNode._ascii_art",
-  "skbio.tree._tree:TreeNode._extract_support",
-  "skbio.tree._tree:TreeNode._path",
-  "skbio.tree._tree:TreeNode.ancestors",
-  "skbio.tree._tree:TreeNode.ascii_art",
-  "skbio.tree._tree:TreeNode.bifurcate",
-  "skbio.tree._tree:TreeNode.bipart",
-  "skbio.tree._tree:TreeNode.biparts",
-  "skbio.tree._tree:TreeNode.compare_biparts",
-  "skbio.tree._tree:TreeNode.compare_cophenet",
-  "skbio.tree._tree:TreeNode.compare_rfd",
-  "skbio.tree._tree:TreeNode.compare_subsets",
-  "skbio.tree._tree:TreeNode.compare_wrfd",
-  "skbio.tree._tree:TreeNode.cophenet",
-  "skbio.tree._tree:TreeNode.count",
-  "skbio.tree._tree:TreeNode.depth",
-  "skbio.tree._tree:TreeNode.distance",
-  "skbio.tree._tree:TreeNode.find_all",
-  "skbio.tree._tree:TreeNode.find_by_id",
-  "skbio.tree._tree:TreeNode.from_linkage_matrix",
-  "skbio.tree._tree:TreeNode.from_taxdump",
-  "skbio.tree._tree:TreeNode.from_taxonomy",
-  "skbio.tree._tree:TreeNode.has_caches",
-  "skbio.tree._tree:TreeNode.has_children",
-  "skbio.tree._tree:TreeNode.height",
-  "skbio.tree._tree:TreeNode.is_bifurcating",
-  "skbio.tree._tree:TreeNode.is_root",
-  "skbio.tree._tree:TreeNode.lca",
-  "skbio.tree._tree:TreeNode.maxdist",
-  "skbio.tree._tree:TreeNode.neighbors",
-  "skbio.tree._tree:TreeNode.observed_node_counts",
-  "skbio.tree._tree:TreeNode.path",
-  "skbio.tree._tree:TreeNode.pop",
-  "skbio.tree._tree:TreeNode.root_at",
-  "skbio.tree._tree:TreeNode.root_at_midpoint",
-  "skbio.tree._tree:TreeNode.root_by_outgroup",
-  "skbio.tree._tree:TreeNode.subsets",
-  "skbio.tree._tree:TreeNode.total_length",
-  "skbio.tree._tree:TreeNode.unroot",
-  "skbio.tree._tree:TreeNode.unrooted_copy",
-  "skbio.tree._upgma:upgma",
-  "skbio.tree._utils:_tree_to_lnkmat",
-  "skbio.util._array:ArrayWorkspace.get",
-  "skbio.util._gpu:cuda_avail",
-  "skbio.util._misc:cardinal_to_ordinal",
-  "skbio.util._misc:chunk_str",
-  "skbio.util._misc:safe_md5",
-  "skbio.util._optionals:_is_usable",
-  "skbio.util._optionals:get_package",
-  "skbio.util._plotting:PlottableMixin._figure_data",
-  "skbio.util._testing:_device_specs_match",
-  "skbio.util._testing:_normalize_signs",
-  "skbio.util._testing:_on_device",
-  "skbio.util._warning:_renaming_message",
-  "skbio.workflow:Exists.__contains__",
-  "skbio.workflow:NotExecuted.__call__",
-  "skbio.workflow:NotNone.__contains__",
-  "skbio.workflow:Workflow._all_wf_methods",
-  "skbio.workflow:Workflow._debug_trace_wrapper",
-  "skbio.workflow:method.__call__",
-  "skbio.workflow:requires.__call__"
+  "skbio.stats.distance._permanova_gpu:_run_permanova_gpu"
  ],
  "compiled_not_checked": [
   "skbio.diversity.beta._unifrac:_condensed_row_base",
@@ -4746,19 +2458,23 @@
   "skbio.stats.distance._permdisp:_permdisp_f_stat_centroid_nb",
   "skbio.stats.distance._permdisp:_permdisp_f_stat_median_nb",
   "skbio.stats.distance._permdisp:_permdisp_perm_stats_centroid_nb",
-  "skbio.stats.distance._permdisp:_permdisp_perm_stats_median_nb",
-  "skbio.stats.ordination._center_distance_matrix_numba:e_matrix_means_nb",
-  "skbio.stats.ordination._center_distance_matrix_numba:f_matrix_inplace_nb"
+  "skbio.stats.distance._permdisp:_permdisp_perm_stats_median_nb"
  ],
+ "result_could_not_be_changed": [],
  "out_of_time": [
-  "skbio.sequence._substitution:_vector_to_matrix",
   "skbio.stats.composition._utils:_adjust_pvalues",
+  "skbio.stats.composition._utils:_build_dmatrix",
+  "skbio.stats.composition._utils:_check_metadata",
   "skbio.stats.distance._base:DistanceMatrix._normalize_input",
   "skbio.stats.distance._base:PairwiseMatrix._init_data",
   "skbio.stats.distance._base:PairwiseMatrix._normalize_input",
   "skbio.stats.distance._base:PairwiseMatrix.data",
   "skbio.stats.distance._base:SymmetricMatrix._init_data",
   "skbio.stats.distance._base:SymmetricMatrix.condensed_form",
-  "skbio.stats.distance._base:_build_results"
+  "skbio.stats.distance._base:_build_results",
+  "skbio.stats.distance._base:_run_monte_carlo_stats",
+  "skbio.stats.distance._bioenv:_scale",
+  "skbio.stats.distance._permdisp:_compute_groups",
+  "skbio.stats.distance._permdisp:permdisp"
  ]
 }

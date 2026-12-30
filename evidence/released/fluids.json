@@ -15,15 +15,15 @@
  "test_files_not_loaded": [
   "tests/test_units.py"
  ],
- "seconds": 720.6,
- "runs": 1357,
+ "seconds": 720.8,
+ "runs": 1652,
  "error_sizes_tried": [
   0.001,
   0.01,
   0.1,
   1.0
  ],
- "functions_measured": 456,
+ "functions_measured": 554,
  "functions_that_may_be_10_percent_wrong": 12,
  "planted": {
   "noticed": 0,
@@ -39,11 +39,6 @@
     "div(sum(+v,-1),v)"
    ]
   },
-  "tests/test_compressible.py::test_isothermal_gas": {
-   "fluids.compressible:isothermal_gas": [
-    "div(mul(v,v),v)"
-   ]
-  },
   "tests/test_flow_meter.py::test_C_ISA_1932_nozzle": {
    "fluids.flow_meter:C_ISA_1932_nozzle": [
     "sum(+0.99,-mul(0.2262,pow(div(v,v),4.1)))",
@@ -51,19 +46,9 @@
     "mul(0.2262,pow(div(v,v),4.1))"
    ]
   },
-  "tests/test_geometry.py::test_SA_partial_vertical_ellipsoidal_head": {
-   "fluids.geometry:SA_from_h": [
-    "mul(sum(+v,-v),v,v)"
-   ]
-  },
   "tests/test_geometry.py::test_plate_enhancement_factor_fuzz": {
    "fluids.geometry:plate_enlargement_factor": [
     "div(mul(2,v),v)"
-   ]
-  },
-  "tests/test_numerics.py::test_fit_integral_linear_extrapolation": {
-   "fluids.numerics:poly_fit_integral_over_T_value": [
-    "mul(sum(+v,-v),v)"
    ]
   },
   "tests/test_numerics.py::test_exp_cheb_fit_ln_tau": {
@@ -71,20 +56,16 @@
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ],
-   "fluids.numerics:exp_cheb_ln_tau_and_der2": [
+   "fluids.numerics:exp_cheb_ln_tau": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ],
-   "fluids.numerics:exp_cheb_ln_tau": [
+   "fluids.numerics:exp_cheb_ln_tau_and_der2": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ]
   },
   "tests/test_numerics.py::test_chebval_ln_tau": {
-   "fluids.numerics:chebval_ln_tau_and_der2": [
-    "log(sum(+1,-div(v,v)))",
-    "sum(+1,-div(v,v))"
-   ],
    "fluids.numerics:chebval_ln_tau_and_der": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
@@ -96,29 +77,22 @@
    "fluids.numerics:chebval_ln_tau": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
-   ]
-  },
-  "tests/test_numerics.py::test_secant_cases_internet": {
-   "fluids.numerics:secant": [
-    "mul(sum(+v,-v),v)"
-   ]
-  },
-  "tests/test_numerics.py::test_newton_halley_cases_internet": {
-   "fluids.numerics:newton": [
-    "mul(sum(+v,-v),v)",
-    "sum(+v,-mul(v,v))"
+   ],
+   "fluids.numerics:chebval_ln_tau_and_der2": [
+    "log(sum(+1,-div(v,v)))",
+    "sum(+1,-div(v,v))"
    ]
   },
   "tests/test_numerics_polynomial_evaluation.py::test_stablepoly_ln_tau": {
-   "fluids.numerics.polynomial_evaluation:horner_stable_ln_tau": [
-    "log(sum(+1,-div(v,v)))",
-    "sum(+1,-div(v,v))"
-   ],
    "fluids.numerics.polynomial_evaluation:horner_stable_ln_tau_and_der3": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ],
    "fluids.numerics.polynomial_evaluation:horner_stable_ln_tau_and_der2": [
+    "log(sum(+1,-div(v,v)))",
+    "sum(+1,-div(v,v))"
+   ],
+   "fluids.numerics.polynomial_evaluation:horner_stable_ln_tau": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ],
@@ -128,7 +102,7 @@
    ]
   },
   "tests/test_numerics_polynomial_evaluation.py::test_exp_stablepoly_fit_ln_tau": {
-   "fluids.numerics.polynomial_evaluation:exp_horner_stable_ln_tau": [
+   "fluids.numerics.polynomial_evaluation:exp_horner_stable_ln_tau_and_der": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ],
@@ -136,14 +110,9 @@
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
    ],
-   "fluids.numerics.polynomial_evaluation:exp_horner_stable_ln_tau_and_der": [
+   "fluids.numerics.polynomial_evaluation:exp_horner_stable_ln_tau": [
     "log(sum(+1,-div(v,v)))",
     "sum(+1,-div(v,v))"
-   ]
-  },
-  "tests/test_numerics_special.py::test_py_catanh": {
-   "fluids.numerics.special:py_catanh": [
-    "sum(+mul(v,v),+v)"
    ]
   },
   "tests/test_packed_tower.py::test_dP_demister_wet_ElDessouky": {
@@ -156,23 +125,13 @@
     "pow(v,neg(0.28264))"
    ]
   },
-  "tests/test_particle_size_distribution.py::test_pdf_Rosin_Rammler_basis_integral_fuzz": {
-   "fluids.particle_size_distribution:pdf_Rosin_Rammler": [
-    "mul(pow(v,v),v)"
-   ],
-   "fluids.particle_size_distribution:pdf_Rosin_Rammler_basis_integral": [
-    "mul(pow(v,v),v)"
-   ]
-  },
   "tests/test_particle_size_distribution.py::test_PSD_lognormal_truncated_mean_size": {
    "fluids.particle_size_distribution:ParticleSizeDistributionContinuous.mean_size": [
     "pow(div(v,v),div(1,sum(+v,-v)))",
     "div(1,sum(+v,-v))"
    ],
    "fluids.particle_size_distribution:ParticleSizeDistributionContinuous.pdf": [
-    "mul(pow(v,sum(+v,-v)),v)",
-    "div(v,sum(+v,-v))",
-    "pow(v,sum(+v,-v))"
+    "mul(pow(v,sum(+v,-v)),v)"
    ]
   }
  },
@@ -348,9 +307,9 @@
   "fluids.compressible:P_isothermal_critical_flow": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_compressible.py::test_isothermal_gas",
    "planted": []
   },
   "fluids.compressible:P_stagnation": {
@@ -564,17 +523,17 @@
   "fluids.control_valve:Reynolds_factor": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_control_valve.py::test_control_valve",
    "planted": []
   },
   "fluids.control_valve:Reynolds_valve": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_control_valve.py::test_control_valve",
    "planted": []
   },
   "fluids.control_valve:cavitation_index": {
@@ -644,17 +603,17 @@
   "fluids.control_valve:loss_coefficient_piping": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_control_valve.py::test_control_valve",
    "planted": []
   },
   "fluids.control_valve:size_control_valve_g": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_control_valve.py::test_control_valve_size_g",
    "planted": []
   },
   "fluids.control_valve:size_control_valve_l": {
@@ -708,9 +667,9 @@
   "fluids.core:Bond": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_core.py::test_core_dimensionless",
    "planted": []
   },
   "fluids.core:C2F": {
@@ -852,9 +811,9 @@
   "fluids.core:Froude_densimetric": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_core.py::test_core_dimensionless",
    "planted": []
   },
   "fluids.core:Graetz_heat": {
@@ -1116,9 +1075,9 @@
   "fluids.core:Suratman": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_core.py::test_core_dimensionless",
    "planted": []
   },
   "fluids.core:Weber": {
@@ -1236,9 +1195,9 @@
   "fluids.drag:Barati_high": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_drag.py::test_drag",
    "planted": []
   },
   "fluids.drag:Ceylan": {
@@ -1332,17 +1291,17 @@
   "fluids.drag:Morsi_Alexander": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_drag.py::test_drag",
    "planted": []
   },
   "fluids.drag:Rouse": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_drag.py::test_drag",
    "planted": []
   },
   "fluids.drag:Song_Xu": {
@@ -1356,9 +1315,9 @@
   "fluids.drag:Stokes": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_drag.py::test_drag",
    "planted": []
   },
   "fluids.drag:Swamee_Ojha": {
@@ -1476,9 +1435,9 @@
   "fluids.fittings:Cv_to_K": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_valve_coefficients",
    "planted": []
   },
   "fluids.fittings:Cv_to_Kv": {
@@ -1644,17 +1603,17 @@
   "fluids.fittings:K_to_Cv": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_valve_coefficients",
    "planted": []
   },
   "fluids.fittings:K_to_Kv": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_valve_coefficients",
    "planted": []
   },
   "fluids.fittings:Kv_to_Cv": {
@@ -1668,9 +1627,9 @@
   "fluids.fittings:Kv_to_K": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_valve_coefficients",
    "planted": []
   },
   "fluids.fittings:Miller_bend_roughness_correction": {
@@ -1716,9 +1675,9 @@
   "fluids.fittings:bend_rounded_Crane": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_bend_rounded_Crane",
    "planted": []
   },
   "fluids.fittings:bend_rounded_Ito": {
@@ -1740,9 +1699,9 @@
   "fluids.fittings:change_K_basis": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_fittings",
    "planted": []
   },
   "fluids.fittings:contraction_beveled": {
@@ -1764,9 +1723,9 @@
   "fluids.fittings:contraction_conical_Crane": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_fittings.py::test_contraction_sharp",
    "planted": []
   },
   "fluids.fittings:contraction_round": {
@@ -1956,9 +1915,9 @@
   "fluids.flow_meter:C_eccentric_orifice_ISO_15377_1998": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_flow_meter.py::test_C_eccentric_orifice_ISO_15377_1998",
    "planted": []
   },
   "fluids.flow_meter:C_long_radius_nozzle": {
@@ -1972,9 +1931,9 @@
   "fluids.flow_meter:C_quarter_circle_orifice_ISO_15377_1998": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_flow_meter.py::test_C_quarter_circle_orifice_ISO_15377_1998",
    "planted": []
   },
   "fluids.flow_meter:C_venturi_nozzle": {
@@ -2196,25 +2155,25 @@
   "fluids.friction:Alshul_1952": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Avci_Karagoz_2009": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Barr_1981": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Blasius": {
@@ -2228,49 +2187,49 @@
   "fluids.friction:Brkic_2011_1": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Brkic_2011_2": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Buzzelli_2008": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Chen_1979": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Churchill_1973": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Churchill_1977": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Clamond": {
@@ -2292,161 +2251,161 @@
   "fluids.friction:Eck_1973": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Fang_2011": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Haaland": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Jain_1976": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Manadilli_1997": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Moody": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Papaevangelo_2010": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Prandtl_von_Karman_Nikuradse": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_Prandtl_von_Karman_Nikuradse",
    "planted": []
   },
   "fluids.friction:Rao_Kumar_2007": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Romeo_2002": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Round_1980": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Serghides_1": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Serghides_2": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Shacham_1980": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Sonnad_Goudar_2006": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Swamee_Jain_1976": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Tsal_1989": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Wood_1966": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Zigrang_Sylvester_1": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:Zigrang_Sylvester_2": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_friction_basic",
    "planted": []
   },
   "fluids.friction:friction_factor": {
@@ -2628,9 +2587,9 @@
   "fluids.friction:helical_turbulent_fd_Ju": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_friction.py::test_helical_turbulent_fd_Ju",
    "planted": []
   },
   "fluids.friction:helical_turbulent_fd_Mandal_Nigam": {
@@ -2660,7 +2619,7 @@
   "fluids.friction:helical_turbulent_fd_Schmidt": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": 0.1,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
    "first_test_to_notice": "tests/test_friction.py::test_helical_turbulent_fd_Schmidt",
    "planted": []
@@ -2852,17 +2811,17 @@
   "fluids.geometry:SA_partial_vertical_conical_head": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_geometry.py::test_SA_partial_vertical_conical_head",
    "planted": []
   },
   "fluids.geometry:SA_partial_vertical_ellipsoidal_head": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_geometry.py::test_SA_partial_vertical_ellipsoidal_head",
    "planted": []
   },
   "fluids.geometry:SA_partial_vertical_spherical_head": {
@@ -3244,17 +3203,17 @@
   "fluids.geometry:pitch_angle_solver": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_geometry.py::test_pitch_angle_solver",
    "planted": []
   },
   "fluids.geometry:plate_enlargement_factor": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_geometry.py::test_PlateExchanger",
    "planted": []
   },
   "fluids.geometry:sphericity": {
@@ -3844,9 +3803,9 @@
   "fluids.numerics.doubledouble:exp_dd": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_doubledouble.py::test_exp_dd",
    "planted": []
   },
   "fluids.numerics.doubledouble:ge_dd": {
@@ -3876,9 +3835,9 @@
   "fluids.numerics.doubledouble:intpow_dd": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_doubledouble.py::test_exp_dd",
    "planted": []
   },
   "fluids.numerics.doubledouble:le_dd": {
@@ -3916,9 +3875,9 @@
   "fluids.numerics.doubledouble:mul_imag_dd": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_doubledouble.py::test_mul_imag_dd",
    "planted": []
   },
   "fluids.numerics.doubledouble:mul_imag_noerrors_dd": {
@@ -3932,9 +3891,9 @@
   "fluids.numerics.doubledouble:mul_noerrors_dd": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_doubledouble.py::test_mul_noerrors_dd",
    "planted": []
   },
   "fluids.numerics.doubledouble:neq_dd": {
@@ -3964,9 +3923,9 @@
   "fluids.numerics.doubledouble:square_dd": {
    "tests": 4,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_doubledouble.py::test_div_imag_dd",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:exp_horner_backwards": {
@@ -4092,9 +4051,9 @@
   "fluids.numerics.polynomial_evaluation:horner_and_der": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_evaluation.py::test_exp_horner_backwards",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:horner_and_der2": {
@@ -4108,9 +4067,9 @@
   "fluids.numerics.polynomial_evaluation:horner_and_der3": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_evaluation.py::test_horner",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:horner_and_der4": {
@@ -4180,33 +4139,33 @@
   "fluids.numerics.polynomial_evaluation:horner_stable": {
    "tests": 5,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_evaluation.py::test_horner_stable",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:horner_stable_and_der": {
    "tests": 4,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_evaluation.py::test_horner_stable",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:horner_stable_and_der2": {
    "tests": 4,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_evaluation.py::test_horner_stable",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:horner_stable_and_der3": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_evaluation.py::test_horner_stable",
    "planted": []
   },
   "fluids.numerics.polynomial_evaluation:horner_stable_and_der4": {
@@ -4372,17 +4331,17 @@
   "fluids.numerics.polynomial_utils:polyint_over_x_stable": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_utils.py::test_polyint_over_x_stable_simple",
    "planted": []
   },
   "fluids.numerics.polynomial_utils:polyint_over_x_stable_helper": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics_polynomial_utils.py::test_polyint_over_x_stable_simple",
    "planted": []
   },
   "fluids.numerics.polynomial_utils:polyint_stable": {
@@ -4628,9 +4587,9 @@
   "fluids.numerics:bispev_inner": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.1,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics.py::test_bisplev",
    "planted": []
   },
   "fluids.numerics:bisplev": {
@@ -4980,9 +4939,9 @@
   "fluids.numerics:init_w": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.01,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics.py::test_bisplev",
    "planted": []
   },
   "fluids.numerics:interp": {
@@ -5196,9 +5155,9 @@
   "fluids.numerics:py_bisplev": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics.py::test_bisplev",
    "planted": []
   },
   "fluids.numerics:py_lambertw": {
@@ -5340,9 +5299,9 @@
   "fluids.numerics:zeros": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_numerics.py::test_full",
    "planted": []
   },
   "fluids.open_flow:C_Chezy_to_n_Manning": {
@@ -6620,9 +6579,9 @@
   "fluids.piping:Do_lookup": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_piping.py::test_piping",
    "planted": []
   },
   "fluids.piping:NPS_lookup": {
@@ -6652,9 +6611,9 @@
   "fluids.piping:nearest_pipe": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_piping.py::test_piping",
    "planted": []
   },
   "fluids.piping:t_from_gauge": {
@@ -6668,9 +6627,9 @@
   "fluids.pump:CSA_motor_efficiency": {
    "tests": 1,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_pump.py::test_CSA_motor_efficiency",
    "planted": []
   },
   "fluids.pump:Corripio_motor_efficiency": {
@@ -6948,17 +6907,17 @@
   "fluids.two_phase:Bankoff": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Bankoff",
    "planted": []
   },
   "fluids.two_phase:Baroczy_Chisholm": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Baroczy_Chisholm",
    "planted": []
   },
   "fluids.two_phase:Beggs_Brill": {
@@ -6972,73 +6931,73 @@
   "fluids.two_phase:Chen_Friedel": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Chen_Friedel",
    "planted": []
   },
   "fluids.two_phase:Chisholm": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Chisholm",
    "planted": []
   },
   "fluids.two_phase:Friedel": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Friedel",
    "planted": []
   },
   "fluids.two_phase:Gronnerud": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Gronnerud",
    "planted": []
   },
   "fluids.two_phase:Hwang_Kim": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Hwang_Kim",
    "planted": []
   },
   "fluids.two_phase:Jung_Radermacher": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Jung_Radermacher",
    "planted": []
   },
   "fluids.two_phase:Kim_Mudawar": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Kim_Mudawar",
    "planted": []
   },
   "fluids.two_phase:Lockhart_Martinelli": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Lockhart_Martinelli",
    "planted": []
   },
   "fluids.two_phase:Lombardi_Pedrocchi": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Lombardi_Pedrocchi",
    "planted": []
   },
   "fluids.two_phase:Mandhane_Gregory_Aziz_regime": {
@@ -7052,17 +7011,17 @@
   "fluids.two_phase:Mishima_Hibiki": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Mishima_Hibiki",
    "planted": []
   },
   "fluids.two_phase:Muller_Steinhagen_Heck": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Muller_Steinhagen_Heck",
    "planted": []
   },
   "fluids.two_phase:Taitel_Dukler_regime": {
@@ -7076,57 +7035,57 @@
   "fluids.two_phase:Theissing": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Theissing",
    "planted": []
   },
   "fluids.two_phase:Tran": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Tran",
    "planted": []
   },
   "fluids.two_phase:Wang_Chiang_Lu": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Wang_Chiang_Lu",
    "planted": []
   },
   "fluids.two_phase:Xu_Fang": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Xu_Fang",
    "planted": []
   },
   "fluids.two_phase:Yu_France": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Yu_France",
    "planted": []
   },
   "fluids.two_phase:Zhang_Hibiki_Mishima": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Zhang_Hibiki_Mishima",
    "planted": []
   },
   "fluids.two_phase:Zhang_Webb": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Zhang_Webb",
    "planted": []
   },
   "fluids.two_phase:_Beggs_Brill_holdup": {
@@ -7140,9 +7099,9 @@
   "fluids.two_phase:friction_factor_Kim_Mudawar": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase.py::test_Kim_Mudawar",
    "planted": []
   },
   "fluids.two_phase:two_phase_dP": {
@@ -7196,9 +7155,9 @@
   "fluids.two_phase_voidage:Armand": {
    "tests": 3,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase_voidage.py::test_Armand",
    "planted": []
   },
   "fluids.two_phase_voidage:Baroczy": {
@@ -7396,9 +7355,9 @@
   "fluids.two_phase_voidage:Smith": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": null,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
-   "first_test_to_notice": null,
+   "first_test_to_notice": "tests/test_two_phase_voidage.py::test_Smith",
    "planted": []
   },
   "fluids.two_phase_voidage:Steiner": {
@@ -7428,7 +7387,7 @@
   "fluids.two_phase_voidage:Thom": {
    "tests": 2,
    "numerical": true,
-   "smallest_error_noticed": 0.01,
+   "smallest_error_noticed": 0.001,
    "largest_error_missed": null,
    "first_test_to_notice": "tests/test_two_phase_voidage.py::test_Thom",
    "planted": []
@@ -7717,6 +7676,7 @@
   "fluids.numba:normalize",
   "fluids.optional.spa:solar_position_loop"
  ],
+ "result_could_not_be_changed": [],
  "out_of_time": [
   "fluids.atmosphere:ATMOSPHERE_1976.density",
   "fluids.atmosphere:ATMOSPHERE_1976.gravity",
@@ -7731,49 +7691,28 @@
   "fluids.atmosphere:solar_position",
   "fluids.atmosphere:to_int_airmass",
   "fluids.atmosphere:to_int_dP_ATMOSPHERE_1976",
-  "fluids.compressible:P_isothermal_critical_flow",
-  "fluids.control_valve:Reynolds_factor",
-  "fluids.control_valve:Reynolds_valve",
-  "fluids.control_valve:loss_coefficient_piping",
-  "fluids.control_valve:size_control_valve_g",
-  "fluids.core:Bond",
   "fluids.core:Confinement",
   "fluids.core:Dean",
   "fluids.core:Engauge_2d_parser",
   "fluids.core:Froude",
-  "fluids.core:Froude_densimetric",
   "fluids.core:Reynolds",
-  "fluids.core:Suratman",
   "fluids.core:Weber",
   "fluids.drag:Barati",
-  "fluids.drag:Barati_high",
-  "fluids.drag:Morsi_Alexander",
-  "fluids.drag:Rouse",
-  "fluids.drag:Stokes",
   "fluids.drag:_v_terminal_err",
   "fluids.drag:drag_sphere",
   "fluids.drag:integrate_drag_sphere",
   "fluids.drag:time_v_terminal_Stokes",
   "fluids.drag:v_terminal",
-  "fluids.fittings:Cv_to_K",
   "fluids.fittings:Cv_to_Kv",
-  "fluids.fittings:K_to_Cv",
-  "fluids.fittings:K_to_Kv",
   "fluids.fittings:Kv_to_Cv",
-  "fluids.fittings:Kv_to_K",
   "fluids.fittings:Miller_bend_roughness_correction",
   "fluids.fittings:Miller_bend_unimpeded_correction",
   "fluids.fittings:bend_miter_Miller",
-  "fluids.fittings:bend_rounded_Crane",
   "fluids.fittings:bend_rounded_Miller",
-  "fluids.fittings:change_K_basis",
-  "fluids.fittings:contraction_conical_Crane",
   "fluids.flow_meter:C_ISA_1932_nozzle",
   "fluids.flow_meter:C_Miller_1996",
   "fluids.flow_meter:C_Reader_Harris_Gallagher",
-  "fluids.flow_meter:C_eccentric_orifice_ISO_15377_1998",
   "fluids.flow_meter:C_long_radius_nozzle",
-  "fluids.flow_meter:C_quarter_circle_orifice_ISO_15377_1998",
   "fluids.flow_meter:C_venturi_nozzle",
   "fluids.flow_meter:C_wedge_meter_ISO_5167_6_2017",
   "fluids.flow_meter:cone_meter_expansibility_Stewart",
@@ -7789,41 +7728,11 @@
   "fluids.flow_meter:flow_meter_discharge",
   "fluids.flow_meter:nozzle_expansibility",
   "fluids.flow_meter:orifice_expansibility",
-  "fluids.friction:Alshul_1952",
-  "fluids.friction:Avci_Karagoz_2009",
-  "fluids.friction:Barr_1981",
-  "fluids.friction:Brkic_2011_1",
-  "fluids.friction:Brkic_2011_2",
-  "fluids.friction:Buzzelli_2008",
-  "fluids.friction:Chen_1979",
-  "fluids.friction:Churchill_1973",
-  "fluids.friction:Churchill_1977",
   "fluids.friction:Clamond",
   "fluids.friction:Colebrook",
-  "fluids.friction:Eck_1973",
-  "fluids.friction:Fang_2011",
-  "fluids.friction:Haaland",
-  "fluids.friction:Jain_1976",
-  "fluids.friction:Manadilli_1997",
-  "fluids.friction:Moody",
-  "fluids.friction:Papaevangelo_2010",
-  "fluids.friction:Prandtl_von_Karman_Nikuradse",
-  "fluids.friction:Rao_Kumar_2007",
-  "fluids.friction:Romeo_2002",
-  "fluids.friction:Round_1980",
-  "fluids.friction:Serghides_1",
-  "fluids.friction:Serghides_2",
-  "fluids.friction:Shacham_1980",
-  "fluids.friction:Sonnad_Goudar_2006",
-  "fluids.friction:Swamee_Jain_1976",
-  "fluids.friction:Tsal_1989",
-  "fluids.friction:Wood_1966",
-  "fluids.friction:Zigrang_Sylvester_1",
-  "fluids.friction:Zigrang_Sylvester_2",
   "fluids.friction:friction_factor",
   "fluids.friction:friction_laminar",
   "fluids.friction:ft_Crane",
-  "fluids.friction:helical_turbulent_fd_Ju",
   "fluids.geometry:A_partial_circle",
   "fluids.geometry:SA_conical_head",
   "fluids.geometry:SA_ellipsoidal_head",
@@ -7834,8 +7743,6 @@
   "fluids.geometry:SA_partial_horiz_guppy_head",
   "fluids.geometry:SA_partial_horiz_spherical_head",
   "fluids.geometry:SA_partial_horiz_torispherical_head",
-  "fluids.geometry:SA_partial_vertical_conical_head",
-  "fluids.geometry:SA_partial_vertical_ellipsoidal_head",
   "fluids.geometry:SA_tank",
   "fluids.geometry:SA_torispheroidal",
   "fluids.geometry:TANK.A_cross_sectional",
@@ -7864,8 +7771,6 @@
   "fluids.geometry:_SA_partial_horiz_torispherical_head_int_2",
   "fluids.geometry:_SA_partial_horiz_torispherical_head_int_3",
   "fluids.geometry:a_torispherical",
-  "fluids.geometry:pitch_angle_solver",
-  "fluids.geometry:plate_enlargement_factor",
   "fluids.geometry:tank_from_two_specs_err",
   "fluids.jet_pump:liquid_jet_pump",
   "fluids.jet_pump:liquid_jet_pump_ancillary",
@@ -7908,25 +7813,12 @@
   "fluids.numerics.arrays:transpose",
   "fluids.numerics.doubledouble:add_dd",
   "fluids.numerics.doubledouble:div_dd",
-  "fluids.numerics.doubledouble:exp_dd",
-  "fluids.numerics.doubledouble:intpow_dd",
   "fluids.numerics.doubledouble:mul_dd",
-  "fluids.numerics.doubledouble:mul_imag_dd",
-  "fluids.numerics.doubledouble:mul_noerrors_dd",
-  "fluids.numerics.doubledouble:square_dd",
   "fluids.numerics.polynomial_evaluation:horner",
-  "fluids.numerics.polynomial_evaluation:horner_and_der",
   "fluids.numerics.polynomial_evaluation:horner_and_der2",
-  "fluids.numerics.polynomial_evaluation:horner_and_der3",
   "fluids.numerics.polynomial_evaluation:horner_log",
-  "fluids.numerics.polynomial_evaluation:horner_stable",
-  "fluids.numerics.polynomial_evaluation:horner_stable_and_der",
-  "fluids.numerics.polynomial_evaluation:horner_stable_and_der2",
-  "fluids.numerics.polynomial_evaluation:horner_stable_and_der3",
   "fluids.numerics.polynomial_utils:polyint",
   "fluids.numerics.polynomial_utils:polyint_over_x",
-  "fluids.numerics.polynomial_utils:polyint_over_x_stable",
-  "fluids.numerics.polynomial_utils:polyint_over_x_stable_helper",
   "fluids.numerics.polynomial_utils:polynomial_offset_scale",
   "fluids.numerics.special:py_catanh",
   "fluids.numerics.special:py_hypot",
@@ -7943,7 +7835,6 @@
   "fluids.numerics:SolverInterface.solve",
   "fluids.numerics:aitken_delta_squared_accelerate",
   "fluids.numerics:anderson_step",
-  "fluids.numerics:bispev_inner",
   "fluids.numerics:bisplev",
   "fluids.numerics:brenth",
   "fluids.numerics:broyden2",
@@ -7972,7 +7863,6 @@
   "fluids.numerics:homotopy_function",
   "fluids.numerics:homotopy_solver",
   "fluids.numerics:implementation_optimize_tck",
-  "fluids.numerics:init_w",
   "fluids.numerics:interp",
   "fluids.numerics:jacobian",
   "fluids.numerics:lambertw",
@@ -7983,7 +7873,6 @@
   "fluids.numerics:newton",
   "fluids.numerics:newton_system",
   "fluids.numerics:poly_fit_integral_over_T_value",
-  "fluids.numerics:py_bisplev",
   "fluids.numerics:py_splev",
   "fluids.numerics:root",
   "fluids.numerics:secant",
@@ -7991,7 +7880,6 @@
   "fluids.numerics:solve_2_direct",
   "fluids.numerics:splev",
   "fluids.numerics:tck_interp2d_linear",
-  "fluids.numerics:zeros",
   "fluids.optional.irradiance:aoi",
   "fluids.optional.irradiance:aoi_projection",
   "fluids.optional.irradiance:get_absolute_airmass",
@@ -8093,36 +7981,10 @@
   "fluids.particle_size_distribution:pdf_lognormal",
   "fluids.particle_size_distribution:pdf_lognormal_basis_integral",
   "fluids.particle_size_distribution:psd_spacing",
-  "fluids.piping:Do_lookup",
-  "fluids.piping:nearest_pipe",
-  "fluids.pump:CSA_motor_efficiency",
   "fluids.safety_valve:API520_SH",
-  "fluids.two_phase:Bankoff",
-  "fluids.two_phase:Baroczy_Chisholm",
   "fluids.two_phase:Beggs_Brill",
-  "fluids.two_phase:Chen_Friedel",
-  "fluids.two_phase:Chisholm",
-  "fluids.two_phase:Friedel",
-  "fluids.two_phase:Gronnerud",
-  "fluids.two_phase:Hwang_Kim",
-  "fluids.two_phase:Jung_Radermacher",
-  "fluids.two_phase:Kim_Mudawar",
-  "fluids.two_phase:Lockhart_Martinelli",
-  "fluids.two_phase:Lombardi_Pedrocchi",
-  "fluids.two_phase:Mishima_Hibiki",
-  "fluids.two_phase:Muller_Steinhagen_Heck",
-  "fluids.two_phase:Theissing",
-  "fluids.two_phase:Tran",
-  "fluids.two_phase:Wang_Chiang_Lu",
-  "fluids.two_phase:Xu_Fang",
-  "fluids.two_phase:Yu_France",
-  "fluids.two_phase:Zhang_Hibiki_Mishima",
-  "fluids.two_phase:Zhang_Webb",
   "fluids.two_phase:_Beggs_Brill_holdup",
-  "fluids.two_phase:friction_factor_Kim_Mudawar",
-  "fluids.two_phase_voidage:Armand",
   "fluids.two_phase_voidage:Lockhart_Martinelli_Xtt",
-  "fluids.two_phase_voidage:Smith",
   "fluids.two_phase_voidage:homogeneous"
  ]
 }

@@ -1,6 +1,6 @@
 # How wrong could the results be before a test notices?
 
-`pyet`: 41 passing tests, 144 test runs in 2 min.
+`pyet`: 41 passing tests, 145 test runs in 66 s.
 
 **5 of 49 checked functions could return a result that is 10% wrong, and every test would still pass.**
 
@@ -28,9 +28,6 @@ If the formula is wrong, these tests are wrong in the same way. Take the expecte
 
 | Test | Function |
 |---|---|
-| `tests/testalternative.py::Testalternative::test_blaney_criddle` | `temperature.blaney_criddle` |
-| `tests/testalternative.py::Testalternative::test_blaney_criddle1` | `temperature.blaney_criddle` |
-| `tests/testfao56.py::TestFAO56::test_calc_rad_sol_in` | `rad_utils.calc_rad_sol_in` |
 | `tests/testfao56.py::TestFAO56::test_et_fao56` | `combination.pm_fao56` |
 
 ## Not checked

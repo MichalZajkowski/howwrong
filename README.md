@@ -102,11 +102,12 @@ The page appears in the summary of the job. Nothing leaves your runner.
 | Question | Answer | Data |
 |---|---|---|
 | Does the instruction change what an AI agent hands over? | In 36 functions with one planted mistake each, a failing test showed the mistake in 90% of the runs instead of 8%. The instruction and the order of the work did this: tests written before the model had seen the code or the check already showed the mistake in 91%. Our script held the code back until then, and in a real project the agent has to keep this order by itself. On right code a test failed for no good reason in 15% instead of 1%. Six mistakes that had really been published stayed hidden in 11 of 12 runs, because the descriptions do not say what is right. With the one-page template filled in, a test showed them in 6 of 12. | [`evidence/pilot2`](evidence/pilot2) |
-| What would the tests of released packages miss? | SURVEY | [`evidence/released`](evidence/released) |
+| What would the tests of released packages miss? | On six packages, 48 of 1,327 functions could return a result that is 10% wrong with every test green. For some helpers that is harmless. In pyet it was not: two of its functions do differ from the published equations, and over a year they come out about a quarter and a third too low. | [`evidence/released`](evidence/released) |
 | Is it any use for a pull request that waits for review? | We tried it on two that an AI agent had written for pythermalcomfort. The tests of both notice an error of 0.1%. In one, two new tests calculate the expected value with the code's own line, so a person knows which two numbers to compare with the standard. | [`evidence/agent-prs`](evidence/agent-prs) |
 | Does published code do what its description says? | In 22 of 135 functions the newest release does something else. | [`evidence/wild`](evidence/wild) |
 | Do projects tell agents where expected values should come from? | 4 of 168 packages do. The test template of one of them accepts an operator that returns twice the right value. | [`evidence/audit`](evidence/audit) |
 | Can careful tests have a blind spot? | PyLops tests its operators with a dot test and an inversion. We doubled one operator at a time, forward and adjoint, and for 12 of 63 every test stayed green. Two of these tests have an input that is zero everywhere. | [`evidence/pylops`](evidence/pylops) |
+| What does it say about its own tests? | The first run found two readers of its command line whose numbers no test looked at. They have tests now, and an error of 0.1% in any of its nine numerical functions is noticed. | [`tests/test_cli.py`](tests/test_cli.py) |
 
 ## Try it with your group
 

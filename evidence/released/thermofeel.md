@@ -1,6 +1,6 @@
 # How wrong could the results be before a test notices?
 
-`thermofeel`: 106 passing tests, 183 test runs in 89 s.
+`thermofeel`: 106 passing tests, 184 test runs in 63 s.
 
 **0 of 60 checked functions could return a result that is 10% wrong, and every test would still pass.**
 

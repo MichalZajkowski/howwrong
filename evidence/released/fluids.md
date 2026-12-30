@@ -1,12 +1,12 @@
 # How wrong could the results be before a test notices?
 
-`fluids`: 1232 passing tests, 1357 test runs in 12 min.
+`fluids`: 1232 passing tests, 1652 test runs in 12 min.
 
-**12 of 456 checked functions could return a result that is 10% wrong, and every test would still pass.**
+**12 of 554 checked functions could return a result that is 10% wrong, and every test would still pass.**
 
 | Smallest error in the result that a test notices | Functions |
 |---|---|
-| 0.1% | 442 |
+| 0.1% | 540 |
 | 1% | 1 |
 | 10% | 1 |
 | 100% (twice the right value) | 0 |
@@ -36,23 +36,23 @@ If the formula is wrong, these tests are wrong in the same way. Take the expecte
 | Test | Function |
 |---|---|
 | `tests/test_compressible.py::test_isentropic_T_rise_compression` | `compressible.isentropic_T_rise_compression` |
-| `tests/test_compressible.py::test_isothermal_gas` | `compressible.isothermal_gas` |
 | `tests/test_flow_meter.py::test_C_ISA_1932_nozzle` | `flow_meter.C_ISA_1932_nozzle` |
-| `tests/test_geometry.py::test_SA_partial_vertical_ellipsoidal_head` | `geometry.SA_from_h` |
 | `tests/test_geometry.py::test_plate_enhancement_factor_fuzz` | `geometry.plate_enlargement_factor` |
-| `tests/test_numerics.py::test_chebval_ln_tau` | `numerics.chebval_ln_tau_and_der2` |
 | `tests/test_numerics.py::test_chebval_ln_tau` | `numerics.chebval_ln_tau_and_der` |
 | `tests/test_numerics.py::test_chebval_ln_tau` | `numerics.chebval_ln_tau_and_der3` |
 | `tests/test_numerics.py::test_chebval_ln_tau` | `numerics.chebval_ln_tau` |
+| `tests/test_numerics.py::test_chebval_ln_tau` | `numerics.chebval_ln_tau_and_der2` |
 | `tests/test_numerics.py::test_exp_cheb_fit_ln_tau` | `numerics.exp_cheb_ln_tau_and_der` |
-| `tests/test_numerics.py::test_exp_cheb_fit_ln_tau` | `numerics.exp_cheb_ln_tau_and_der2` |
 | `tests/test_numerics.py::test_exp_cheb_fit_ln_tau` | `numerics.exp_cheb_ln_tau` |
-| ... and 17 more in the JSON file | |
+| `tests/test_numerics.py::test_exp_cheb_fit_ln_tau` | `numerics.exp_cheb_ln_tau_and_der2` |
+| `tests/test_numerics_polynomial_evaluation.py::test_exp_stablepoly_fit_ln_tau` | `numerics.polynomial_evaluation.exp_horner_stable_ln_tau_and_der` |
+| `tests/test_numerics_polynomial_evaluation.py::test_exp_stablepoly_fit_ln_tau` | `numerics.polynomial_evaluation.exp_horner_stable_ln_tau_and_der2` |
+| ... and 9 more in the JSON file | |
 
 ## Not checked
 
 - No test runs 176 functions: `design_climate.IntegratedSurfaceDatabaseStation.__repr__`, `design_climate.SimpleGeolocatorCache.cached_address`, `design_climate.StationDataGSOD.coldest_month`, `design_climate.StationDataGSOD.month_average_temperature`, `design_climate.StationDataGSOD.month_average_windspeed`, `design_climate.StationDataGSOD.warmest_month`, `design_climate.geocode`, `design_climate.geopy_cache`, `design_climate.geopy_geolocator`, `design_climate.get_closest_station`, `design_climate.get_kd_tree`, `design_climate.get_latlongs`, `design_climate.get_station_count`, `design_climate.get_station_year_text`, `design_climate.get_stations` and 161 more.
-- The time limit was reached before 406 functions: `atmosphere.ATMOSPHERE_1976.density`, `atmosphere.ATMOSPHERE_1976.gravity`, `atmosphere.ATMOSPHERE_1976.pressure_integral`, `atmosphere.ATMOSPHERE_1976.sonic_velocity`, `atmosphere.ATMOSPHERE_1976.thermal_conductivity`, `atmosphere.ATMOSPHERE_1976.viscosity`, `atmosphere.H_for_P_ATMOSPHERE_1976_err`, `atmosphere._get_extra_radiation_shim`, `atmosphere.airmass`, `atmosphere.solar_irradiation`, `atmosphere.solar_position`, `atmosphere.to_int_airmass`, `atmosphere.to_int_dP_ATMOSPHERE_1976`, `compressible.P_isothermal_critical_flow`, `control_valve.Reynolds_factor` and 391 more.
+- The time limit was reached before 308 functions: `atmosphere.ATMOSPHERE_1976.density`, `atmosphere.ATMOSPHERE_1976.gravity`, `atmosphere.ATMOSPHERE_1976.pressure_integral`, `atmosphere.ATMOSPHERE_1976.sonic_velocity`, `atmosphere.ATMOSPHERE_1976.thermal_conductivity`, `atmosphere.ATMOSPHERE_1976.viscosity`, `atmosphere.H_for_P_ATMOSPHERE_1976_err`, `atmosphere._get_extra_radiation_shim`, `atmosphere.airmass`, `atmosphere.solar_irradiation`, `atmosphere.solar_position`, `atmosphere.to_int_airmass`, `atmosphere.to_int_dP_ATMOSPHERE_1976`, `core.Confinement`, `core.Dean` and 293 more.
 - 7 functions are compiled with numba or similar and were not checked.
 - 1 test files could not be loaded: `tests/test_units.py`.
 - 7 tests fail on the code as it is and were left out. Either the test or the code is wrong. Check the expected value against its source before you change the test.

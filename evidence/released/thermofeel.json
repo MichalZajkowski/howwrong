@@ -32,8 +32,8 @@
  "tests_not_repeatable": [],
  "test_files_not_run": [],
  "test_files_not_loaded": [],
- "seconds": 88.7,
- "runs": 183,
+ "seconds": 63.0,
+ "runs": 184,
  "error_sizes_tried": [
   0.001,
   0.01,
@@ -549,5 +549,6 @@
  },
  "no_test_runs": [],
  "compiled_not_checked": [],
+ "result_could_not_be_changed": [],
  "out_of_time": []
 }

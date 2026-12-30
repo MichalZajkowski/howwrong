@@ -79,3 +79,5 @@ This shows which warnings people accept and what they cost. It does not show whe
 ## Money
 
 The budget has USD 1,000 for each group, as a fee to a person or a donation to the project, for example through its sponsor page. We agree on the way before the start, so that nobody has to go through a university contract for it.
+
+This page is a plan and not an offer. Without the grant there is no pilot and no payment. With it, we first agree on everything in writing.
